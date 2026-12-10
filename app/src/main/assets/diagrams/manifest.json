@@ -1,0 +1,506 @@
+{
+  "multi-single": {
+    "file": "data/diagrams/multi-single.png",
+    "w": 1200,
+    "h": 1120,
+    "at": "2026-12-10T09:56:49.814452+00:00",
+    "style": "v1"
+  },
+  "multi-three": {
+    "file": "data/diagrams/multi-three.png",
+    "w": 1200,
+    "h": 1120,
+    "at": "2026-12-10T09:56:49.870587+00:00",
+    "style": "v1"
+  },
+  "symbol-outlet": {
+    "file": "data/diagrams/symbol-outlet.png",
+    "w": 1200,
+    "h": 700,
+    "at": "2026-12-10T09:56:49.758847+00:00",
+    "style": "v1"
+  },
+  "multi-basic": {
+    "file": "data/diagrams/multi-basic.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:11.780353+00:00",
+    "style": "v1"
+  },
+  "multi-four": {
+    "file": "data/diagrams/multi-four.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:11.818394+00:00",
+    "style": "v1"
+  },
+  "multi-count": {
+    "file": "data/diagrams/multi-count.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:11.900790+00:00",
+    "style": "v1"
+  },
+  "drawing-notes": {
+    "file": "data/diagrams/drawing-notes.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:11.942138+00:00",
+    "style": "v1"
+  },
+  "drawing-route": {
+    "file": "data/diagrams/drawing-route.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:11.977584+00:00",
+    "style": "v1"
+  },
+  "drawing-tool": {
+    "file": "data/diagrams/drawing-tool.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.043804+00:00",
+    "style": "v1"
+  },
+  "drawing-count": {
+    "file": "data/diagrams/drawing-count.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.076590+00:00",
+    "style": "v1"
+  },
+  "drawing-review": {
+    "file": "data/diagrams/drawing-review.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.115327+00:00",
+    "style": "v1"
+  },
+  "symbol-light": {
+    "file": "data/diagrams/symbol-light.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.149305+00:00",
+    "style": "v1"
+  },
+  "symbol-switch": {
+    "file": "data/diagrams/symbol-switch.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.179968+00:00",
+    "style": "v1"
+  },
+  "symbol-machine": {
+    "file": "data/diagrams/symbol-machine.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.254712+00:00",
+    "style": "v1"
+  },
+  "symbol-wire": {
+    "file": "data/diagrams/symbol-wire.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.290292+00:00",
+    "style": "v1"
+  },
+  "polarity": {
+    "file": "data/diagrams/polarity.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.324476+00:00",
+    "style": "v1"
+  },
+  "tester": {
+    "file": "data/diagrams/tester.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.387925+00:00",
+    "style": "v1"
+  },
+  "megger": {
+    "file": "data/diagrams/megger.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.474870+00:00",
+    "style": "v1"
+  },
+  "kirchhoff": {
+    "file": "data/diagrams/kirchhoff.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.504251+00:00",
+    "style": "v1"
+  },
+  "switch-circuit": {
+    "file": "data/diagrams/switch-circuit.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.538064+00:00",
+    "style": "v1"
+  },
+  "service": {
+    "file": "data/diagrams/service.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.574570+00:00",
+    "style": "v1"
+  },
+  "branch-basic": {
+    "file": "data/diagrams/branch-basic.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.606067+00:00",
+    "style": "v1"
+  },
+  "breaker-wire": {
+    "file": "data/diagrams/breaker-wire.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.646454+00:00",
+    "style": "v1"
+  },
+  "outlet-rating": {
+    "file": "data/diagrams/outlet-rating.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.682561+00:00",
+    "style": "v1"
+  },
+  "dedicated": {
+    "file": "data/diagrams/dedicated.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.714299+00:00",
+    "style": "v1"
+  },
+  "motor": {
+    "file": "data/diagrams/motor.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.746621+00:00",
+    "style": "v1"
+  },
+  "mccb": {
+    "file": "data/diagrams/mccb.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.779276+00:00",
+    "style": "v1"
+  },
+  "switch-outlet": {
+    "file": "data/diagrams/switch-outlet.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.814483+00:00",
+    "style": "v1"
+  },
+  "iv": {
+    "file": "data/diagrams/iv.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.848722+00:00",
+    "style": "v1"
+  },
+  "connectors": {
+    "file": "data/diagrams/connectors.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.905875+00:00",
+    "style": "v1"
+  },
+  "boxes": {
+    "file": "data/diagrams/boxes.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.937431+00:00",
+    "style": "v1"
+  },
+  "crimper": {
+    "file": "data/diagrams/crimper.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:12.972338+00:00",
+    "style": "v1"
+  },
+  "meters": {
+    "file": "data/diagrams/meters.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.002912+00:00",
+    "style": "v1"
+  },
+  "splice": {
+    "file": "data/diagrams/splice.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.049111+00:00",
+    "style": "v1"
+  },
+  "sleeve-size": {
+    "file": "data/diagrams/sleeve-size.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.081011+00:00",
+    "style": "v1"
+  },
+  "terminal": {
+    "file": "data/diagrams/terminal.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.119544+00:00",
+    "style": "v1"
+  },
+  "cord": {
+    "file": "data/diagrams/cord.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.143760+00:00",
+    "style": "v1"
+  },
+  "waterproof": {
+    "file": "data/diagrams/waterproof.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.177893+00:00",
+    "style": "v1"
+  },
+  "metal-work": {
+    "file": "data/diagrams/metal-work.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.216318+00:00",
+    "style": "v1"
+  },
+  "plastic-work": {
+    "file": "data/diagrams/plastic-work.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.254274+00:00",
+    "style": "v1"
+  },
+  "flexible-work": {
+    "file": "data/diagrams/flexible-work.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.292693+00:00",
+    "style": "v1"
+  },
+  "duct-work": {
+    "file": "data/diagrams/duct-work.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.329127+00:00",
+    "style": "v1"
+  },
+  "d-earth": {
+    "file": "data/diagrams/d-earth.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.366364+00:00",
+    "style": "v1"
+  },
+  "c-earth": {
+    "file": "data/diagrams/c-earth.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.403576+00:00",
+    "style": "v1"
+  },
+  "earth-wire": {
+    "file": "data/diagrams/earth-wire.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.444812+00:00",
+    "style": "v1"
+  },
+  "earth-omit": {
+    "file": "data/diagrams/earth-omit.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.477113+00:00",
+    "style": "v1"
+  },
+  "leak-protection": {
+    "file": "data/diagrams/leak-protection.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.519324+00:00",
+    "style": "v1"
+  },
+  "shock": {
+    "file": "data/diagrams/shock.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.556156+00:00",
+    "style": "v1"
+  },
+  "visual": {
+    "file": "data/diagrams/visual.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.592151+00:00",
+    "style": "v1"
+  },
+  "continuity": {
+    "file": "data/diagrams/continuity.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.623358+00:00",
+    "style": "v1"
+  },
+  "current-measure": {
+    "file": "data/diagrams/current-measure.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.653603+00:00",
+    "style": "v1"
+  },
+  "sequence": {
+    "file": "data/diagrams/sequence.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.691352+00:00",
+    "style": "v1"
+  },
+  "megger-setup": {
+    "file": "data/diagrams/megger-setup.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.738878+00:00",
+    "style": "v1"
+  },
+  "megger-terminals": {
+    "file": "data/diagrams/megger-terminals.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.786680+00:00",
+    "style": "v1"
+  },
+  "fault-location": {
+    "file": "data/diagrams/fault-location.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.821595+00:00",
+    "style": "v1"
+  },
+  "earth-voltage": {
+    "file": "data/diagrams/earth-voltage.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.941115+00:00",
+    "style": "v1"
+  },
+  "earth-result": {
+    "file": "data/diagrams/earth-result.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:13.978376+00:00",
+    "style": "v1"
+  },
+  "phase-check": {
+    "file": "data/diagrams/phase-check.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:14.011385+00:00",
+    "style": "v1"
+  },
+  "troubleshoot": {
+    "file": "data/diagrams/troubleshoot.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:14.048074+00:00",
+    "style": "v1"
+  },
+  "minor-work": {
+    "file": "data/diagrams/minor-work.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:14.091846+00:00",
+    "style": "v1"
+  },
+  "technical-earth": {
+    "file": "data/diagrams/technical-earth.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:07:14.133111+00:00",
+    "style": "v1"
+  },
+  "drawing-material": {
+    "file": "data/diagrams/drawing-material.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.307890+00:00",
+    "style": "v1"
+  },
+  "metal-conduit": {
+    "file": "data/diagrams/metal-conduit.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.335103+00:00",
+    "style": "v1"
+  },
+  "symbol-route": {
+    "file": "data/diagrams/symbol-route.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.373509+00:00",
+    "style": "v1"
+  },
+  "voltage-measure": {
+    "file": "data/diagrams/voltage-measure.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.404079+00:00",
+    "style": "v1"
+  },
+  "clamp": {
+    "file": "data/diagrams/clamp.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.443148+00:00",
+    "style": "v1"
+  },
+  "earth-meter": {
+    "file": "data/diagrams/earth-meter.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.481328+00:00",
+    "style": "v1"
+  },
+  "earth-layout": {
+    "file": "data/diagrams/earth-layout.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:08:48.520106+00:00",
+    "style": "v1"
+  },
+  "multi-earth": {
+    "file": "data/diagrams/multi-earth.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T10:10:00.980745+00:00",
+    "style": "v1"
+  },
+  "series": {
+    "file": "data/diagrams/series.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T13:54:04.787425+00:00",
+    "style": "v1"
+  },
+  "parallel": {
+    "file": "data/diagrams/parallel.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T13:54:23.553016+00:00",
+    "style": "v1"
+  },
+  "impedance": {
+    "file": "data/diagrams/impedance.png",
+    "w": 1200,
+    "h": 800,
+    "at": "2026-12-10T13:54:35.168549+00:00",
+    "style": "v1"
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+.gradle/
+local.properties
+**/build/
+
+.kotlin/
+
+# 研究素材（公式PDF・法令XML等）は配布物ではない
+data/sources/
+# ビルド成果物
+artifacts/

@@ -1,0 +1,703 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "第二種電気工事士 学習データ",
+  "description": "ファイル単位でoneOfを適用。個別検証は$defs/concepts等を参照する。",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/concepts"
+    },
+    {
+      "$ref": "#/$defs/questions"
+    },
+    {
+      "$ref": "#/$defs/exams"
+    },
+    {
+      "$ref": "#/$defs/sources"
+    },
+    {
+      "$ref": "#/$defs/stats"
+    },
+    {
+      "$ref": "#/$defs/ui"
+    },
+    {
+      "$ref": "#/$defs/manifest"
+    }
+  ],
+  "$defs": {
+    "concept": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string",
+          "minLength": 150,
+          "maxLength": 400
+        },
+        "formulas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "authorship": {
+          "const": "独自解説"
+        },
+        "review_status": {
+          "enum": [
+            "draft",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "body",
+        "formulas",
+        "tags",
+        "source_ids",
+        "authorship",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "chapter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "concepts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/concept"
+          },
+          "minItems": 3,
+          "maxItems": 8
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "concepts"
+      ],
+      "additionalProperties": false
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/chapter"
+          },
+          "minItems": 3,
+          "maxItems": 6
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "chapters"
+      ],
+      "additionalProperties": false
+    },
+    "concepts": {
+      "type": "object",
+      "properties": {
+        "subjects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/subject"
+          },
+          "minItems": 7,
+          "maxItems": 7
+        }
+      },
+      "required": [
+        "subjects"
+      ],
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "exam_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2000
+        },
+        "session": {
+          "enum": [
+            "上期",
+            "下期"
+          ]
+        },
+        "variant": {
+          "anyOf": [
+            {
+              "enum": [
+                "午前",
+                "午後"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        },
+        "subject": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "concept_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "minItems": 0
+        },
+        "stem": {
+          "type": "string",
+          "minLength": 1
+        },
+        "figure": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "choice_figures": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "context_figures": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "answer": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "answer_label": {
+          "enum": [
+            "イ",
+            "ロ",
+            "ハ",
+            "ニ"
+          ]
+        },
+        "explanation": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answer_source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "answer_source_page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "text_quality": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modification_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "classification_method": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "exam_id",
+        "year",
+        "session",
+        "variant",
+        "number",
+        "subject",
+        "concept_ids",
+        "stem",
+        "figure",
+        "choices",
+        "choice_figures",
+        "context_figures",
+        "answer",
+        "answer_label",
+        "explanation",
+        "source_id",
+        "answer_source_id",
+        "source_page",
+        "answer_source_page",
+        "source_bbox",
+        "text_quality",
+        "attribution",
+        "modification_note",
+        "classification_method"
+      ],
+      "additionalProperties": false
+    },
+    "questions": {
+      "type": "object",
+      "properties": {
+        "questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/question"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "questions"
+      ],
+      "additionalProperties": false
+    },
+    "exam": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "session": {
+          "enum": [
+            "上期",
+            "下期"
+          ]
+        },
+        "variant": {
+          "anyOf": [
+            {
+              "enum": [
+                "午前",
+                "午後"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "question_count": {
+          "const": 50
+        },
+        "time_limit_seconds": {
+          "const": 7200
+        },
+        "points_per_question": {
+          "const": 2
+        },
+        "pass_score": {
+          "const": 60
+        },
+        "question_source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answer_source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "required": [
+        "id",
+        "year",
+        "session",
+        "variant",
+        "question_count",
+        "time_limit_seconds",
+        "points_per_question",
+        "pass_score",
+        "question_source_id",
+        "answer_source_id",
+        "source_url"
+      ],
+      "additionalProperties": false
+    },
+    "exams": {
+      "type": "object",
+      "properties": {
+        "exams": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exam"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "exams"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "local_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extraction_method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "index",
+            "question",
+            "answer",
+            "guide",
+            "reference"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pages": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "text_characters": {
+          "type": "integer"
+        },
+        "pypdf_text_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pypdf_text_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pdf_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ocr_result_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ocr_result_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "retrieved_at",
+        "sha256",
+        "local_path",
+        "media_type",
+        "extraction_method",
+        "kind",
+        "title"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "object",
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "public_inventory": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "format": {
+                "const": "PDF"
+              },
+              "index_source_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "title",
+              "url",
+              "format",
+              "index_source_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "sources",
+        "public_inventory"
+      ],
+      "additionalProperties": false
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "concept_count",
+        "question_count",
+        "by_subject",
+        "by_year",
+        "by_exam",
+        "extraction"
+      ],
+      "properties": {
+        "concept_count": {
+          "type": "integer",
+          "minimum": 120
+        },
+        "question_count": {
+          "type": "integer"
+        },
+        "by_subject": {
+          "type": "array"
+        },
+        "by_year": {
+          "type": "object"
+        },
+        "by_exam": {
+          "type": "array"
+        },
+        "extraction": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "assets": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "bbox": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 4,
+                "maxItems": 4
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "source_id",
+              "page",
+              "bbox",
+              "sha256"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "assets"
+      ],
+      "additionalProperties": false
+    },
+    "ui": {
+      "type": "object",
+      "properties": {
+        "locale": {
+          "const": "ja-JP"
+        },
+        "personal_use_notice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_notice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "labels": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "locale",
+        "personal_use_notice",
+        "source_notice",
+        "labels"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

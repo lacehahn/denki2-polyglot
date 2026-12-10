@@ -1,0 +1,904 @@
+{
+  "sources": [
+    {
+      "id": "official-index-1",
+      "url": "https://www.shiken.or.jp/construction/second/qa/",
+      "retrieved_at": "2026-12-10T07:54:19.393239+00:00",
+      "sha256": "25b21c32620befe03e55c18e3b2bd30431291aee02691d73121d2e6c1ed12e50",
+      "local_path": "data/sources/index-1.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 1",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "20251026_co_second_q01",
+      "url": "https://www.shiken.or.jp/construction/upload/20251026_co_second_q01.pdf",
+      "retrieved_at": "2026-12-10T07:54:20.906037+00:00",
+      "sha256": "127d4b6084db9cea6247428410fd734ae255acba56be18d03c2b5ee07a9c4499",
+      "local_path": "data/sources/20251026_co_second_q01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和7年度第二種電気工事士下期学科試験",
+      "pages": 16,
+      "text_characters": 19434,
+      "pypdf_text_path": "data/sources/20251026_co_second_q01.pypdf.txt",
+      "pypdf_text_sha256": "1a4af41994e085ab77d2cc23733d7e77152409fc93ade4f1f65ea0f4e5a5f613",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20251026_co_second_a01",
+      "url": "https://www.shiken.or.jp/construction/upload/20251026_co_second_a01.pdf",
+      "retrieved_at": "2026-12-10T07:54:21.085178+00:00",
+      "sha256": "e9ec83247fc97e8e315a8272bf53b75cdb45d6682502ab7120809cd337d91efd",
+      "local_path": "data/sources/20251026_co_second_a01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和7年度第二種電気工事士下期学科試験",
+      "pages": 1,
+      "text_characters": 305,
+      "pypdf_text_path": "data/sources/20251026_co_second_a01.pypdf.txt",
+      "pypdf_text_sha256": "53a5feff272b978df169dfdd8ac55ede6837feeafe84fada25e5c42fad03e9e5",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20250525_co_second_q01",
+      "url": "https://www.shiken.or.jp/construction/upload/20250525_co_second_q01.pdf",
+      "retrieved_at": "2026-12-10T07:54:22.144021+00:00",
+      "sha256": "e1a564f3c783d0c6c55356ab058937fa3a919c271d7ba43aeb258427c57d5bc3",
+      "local_path": "data/sources/20250525_co_second_q01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和7年度第二種電気工事士上期学科試験",
+      "pages": 16,
+      "text_characters": 20692,
+      "pypdf_text_path": "data/sources/20250525_co_second_q01.pypdf.txt",
+      "pypdf_text_sha256": "f794d09bb9ab1c24e4a3f122904142939c84d37c4a15a8b5da2dfd826a3b51ab",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20250525_co_second_a01",
+      "url": "https://www.shiken.or.jp/construction/upload/20250525_co_second_a01.pdf",
+      "retrieved_at": "2026-12-10T07:54:22.262918+00:00",
+      "sha256": "194e465b21806b6bc89865f08ee0a89bd4164a5fe4ce9405b29a8b53b2244ef6",
+      "local_path": "data/sources/20250525_co_second_a01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和7年度第二種電気工事士上期学科試験",
+      "pages": 1,
+      "text_characters": 304,
+      "pypdf_text_path": "data/sources/20250525_co_second_a01.pypdf.txt",
+      "pypdf_text_sha256": "168179d8e73182bd4e9b91c261727b2b6cdde92444a93e3e16f140750cfd9371",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20241027_co_second_q01",
+      "url": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+      "retrieved_at": "2026-12-10T07:54:23.178019+00:00",
+      "sha256": "24810bc348b169ac0acda3ba0ace038f3e7947772963bbdfe5b4dd550fb466cb",
+      "local_path": "data/sources/20241027_co_second_q01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和6年度第二種電気工事士下期学科試験",
+      "pages": 16,
+      "text_characters": 19561,
+      "pypdf_text_path": "data/sources/20241027_co_second_q01.pypdf.txt",
+      "pypdf_text_sha256": "83b493b99f19a4da431fefa6f8a540b7883eae1e195b9a841fb767222941def3",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20241027_co_second_a01",
+      "url": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf",
+      "retrieved_at": "2026-12-10T07:54:23.284719+00:00",
+      "sha256": "221233ea508b81be22cfa5c0e472477f054492bc2fa21ec01a664c54ebefc582",
+      "local_path": "data/sources/20241027_co_second_a01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和6年度第二種電気工事士下期学科試験",
+      "pages": 1,
+      "text_characters": 305,
+      "pypdf_text_path": "data/sources/20241027_co_second_a01.pypdf.txt",
+      "pypdf_text_sha256": "7537b0ef82b424020e7a899d22188922d4ffd0f8f4ba07159f3fe371fef91804",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "official-index-2",
+      "url": "https://www.shiken.or.jp/construction/second/qa/index_2.html",
+      "retrieved_at": "2026-12-10T07:54:23.468597+00:00",
+      "sha256": "efc2c8677a73687ad5e6b0ef160d621a85eda92bf81a49124f022147ee1670c3",
+      "local_path": "data/sources/index-2.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 2",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "20240526_co_second_q01",
+      "url": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+      "retrieved_at": "2026-12-10T07:54:24.506762+00:00",
+      "sha256": "75c63bb409cd18c0fd442f24478dd6920b7f95ba1864ff4ab1ebadc5a8d29e78",
+      "local_path": "data/sources/20240526_co_second_q01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和6年度第二種電気工事士上期学科試験",
+      "pages": 16,
+      "text_characters": 19876,
+      "pypdf_text_path": "data/sources/20240526_co_second_q01.pypdf.txt",
+      "pypdf_text_sha256": "5b48647032e4ce58e98c311d3b53e60de0e1aaf35a35a48f2def726044cce5ce",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20240526_co_second_a01",
+      "url": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf",
+      "retrieved_at": "2026-12-10T07:54:24.948720+00:00",
+      "sha256": "31b1b214ee98e4340f4a65708d9ab3f8e2482084ff9d168b5b0698116ebe5a4a",
+      "local_path": "data/sources/20240526_co_second_a01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和6年度第二種電気工事士上期学科試験",
+      "pages": 1,
+      "text_characters": 304,
+      "pypdf_text_path": "data/sources/20240526_co_second_a01.pypdf.txt",
+      "pypdf_text_sha256": "59188c9c726688f41650b236d3977693f740c3773b96cd43f01fb146bd19ce99",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20231029_co_second_q01",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+      "retrieved_at": "2026-12-10T07:54:29.487701+00:00",
+      "sha256": "d379ac0ba31a982f4d191d03f97b10bc294e2acc2227eda20d2e7b2e5860029d",
+      "local_path": "data/sources/20231029_co_second_q01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和5年度第二種電気工事士下期学科試験【午前】",
+      "pages": 16,
+      "text_characters": 18662,
+      "pypdf_text_path": "data/sources/20231029_co_second_q01.pypdf.txt",
+      "pypdf_text_sha256": "6d2eb64e1deb1eacdfa7f07c9969edc5f520793c0d12f4f8f7dfc2b7a86ad4d3",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20231029_co_second_a01",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf",
+      "retrieved_at": "2026-12-10T07:54:30.129301+00:00",
+      "sha256": "8bd1f25fddb4518f0e03e35bbfdcce1322ba4ba48a5b375fadc83354be45b4e3",
+      "local_path": "data/sources/20231029_co_second_a01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和5年度第二種電気工事士下期学科試験【午前】",
+      "pages": 1,
+      "text_characters": 309,
+      "pypdf_text_path": "data/sources/20231029_co_second_a01.pypdf.txt",
+      "pypdf_text_sha256": "e6651ef2ffcba24317764e4758dd07a4f4498620486bff4f297b71509efc456b",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20231029_co_second_q02",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+      "retrieved_at": "2026-12-10T07:54:32.424394+00:00",
+      "sha256": "1745a023d58fafd124e2cc3e69bee3d4f7513f8e2870d20c6ee65267ed8f9cca",
+      "local_path": "data/sources/20231029_co_second_q02.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和5年度第二種電気工事士下期学科試験【午後】",
+      "pages": 16,
+      "text_characters": 20572,
+      "pypdf_text_path": "data/sources/20231029_co_second_q02.pypdf.txt",
+      "pypdf_text_sha256": "17355b81c99ad37bd2a4e37bc1be5d79285315c6eb28e05317332bb602f276ef",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20231029_co_second_a02",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf",
+      "retrieved_at": "2026-12-10T07:54:32.616566+00:00",
+      "sha256": "54a1cc682a5021ae6d0c05a9dc5cbb427b631ad7533b17559741c0cfcfe13a9a",
+      "local_path": "data/sources/20231029_co_second_a02.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和5年度第二種電気工事士下期学科試験【午後】",
+      "pages": 1,
+      "text_characters": 309,
+      "pypdf_text_path": "data/sources/20231029_co_second_a02.pypdf.txt",
+      "pypdf_text_sha256": "d6886e50be14ec179c55408c5c0472a716615321e7e0f7c93146cfc63a62226f",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20230528_co_second_q01",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_q01.pdf",
+      "retrieved_at": "2026-12-10T07:54:33.671432+00:00",
+      "sha256": "9d266b8023a207f97c56ccf4b903a69cf37fba4d6a90a76b268e8e5f57d6f111",
+      "local_path": "data/sources/20230528_co_second_q01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和5年度第二種電気工事士上期学科試験【午前】",
+      "pages": 16,
+      "text_characters": 19296,
+      "pypdf_text_path": "data/sources/20230528_co_second_q01.pypdf.txt",
+      "pypdf_text_sha256": "fafc8d08bd15faddbc11281f5db4bf80ceb890251209a53d108c80ecb3fa199d",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20230528_co_second_a01",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_a01.pdf",
+      "retrieved_at": "2026-12-10T07:54:34.612572+00:00",
+      "sha256": "6d069b997806d57feb3cc9ad960d0583a78f335944088369cb962a3aa468faff",
+      "local_path": "data/sources/20230528_co_second_a01.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和5年度第二種電気工事士上期学科試験【午前】",
+      "pages": 1,
+      "text_characters": 308,
+      "pypdf_text_path": "data/sources/20230528_co_second_a01.pypdf.txt",
+      "pypdf_text_sha256": "24bd7ea32bebb852962704cb156d5a1cb656130f82330579395a116bcf945d0c",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20230528_co_second_q02",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_q02.pdf",
+      "retrieved_at": "2026-12-10T07:54:38.374003+00:00",
+      "sha256": "56fc0bc736d39a90e1ba08d617f9b293ed73aab43f829d022c398c72912dbf73",
+      "local_path": "data/sources/20230528_co_second_q02.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "question",
+      "title": "令和5年度第二種電気工事士上期学科試験【午後】",
+      "pages": 16,
+      "text_characters": 19919,
+      "pypdf_text_path": "data/sources/20230528_co_second_q02.pypdf.txt",
+      "pypdf_text_sha256": "e526a26da38cc99bf4433f211ae81f0ff3c7fbbc1948c559f53654595bf091b9",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "20230528_co_second_a02",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_a02.pdf",
+      "retrieved_at": "2026-12-10T07:54:38.960996+00:00",
+      "sha256": "3cbe3b1c567f9bd553612dd6c78e78897d0bd00c6fd5ef59d360b6e9c3ed3e7f",
+      "local_path": "data/sources/20230528_co_second_a02.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "answer",
+      "title": "令和5年度第二種電気工事士上期学科試験【午後】",
+      "pages": 1,
+      "text_characters": 308,
+      "pypdf_text_path": "data/sources/20230528_co_second_a02.pypdf.txt",
+      "pypdf_text_sha256": "b2a206d87b4032697389a1b999cd183b86024aebc2e7e3b655131a364ea4ec94",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "official-index-3",
+      "url": "https://www.shiken.or.jp/construction/second/qa/index_3.html",
+      "retrieved_at": "2026-12-10T07:54:39.267785+00:00",
+      "sha256": "494ce40be82c59755d7296709788e0821389a91ce3c9a45edc820d820436f614",
+      "local_path": "data/sources/index-3.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 3",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "official-index-4",
+      "url": "https://www.shiken.or.jp/construction/second/qa/index_4.html",
+      "retrieved_at": "2026-12-10T07:54:39.865977+00:00",
+      "sha256": "c7e069bfd851c29937508904954e16ace4f239d73a3ff861e745466fe2f0acc7",
+      "local_path": "data/sources/index-4.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 4",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "official-index-5",
+      "url": "https://www.shiken.or.jp/construction/second/qa/index_5.html",
+      "retrieved_at": "2026-12-10T07:54:40.230509+00:00",
+      "sha256": "493f813ce055582feaef754ccc50d729d839b068119832298138c49d53a8c48f",
+      "local_path": "data/sources/index-5.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 5",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "official-index-6",
+      "url": "https://www.shiken.or.jp/construction/second/qa/index_6.html",
+      "retrieved_at": "2026-12-10T07:54:40.637368+00:00",
+      "sha256": "dd64832242177698200c8139aebfa39a331199fb9f2320df02ed09b19a8e4043",
+      "local_path": "data/sources/index-6.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 6",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "official-index-7",
+      "url": "https://www.shiken.or.jp/construction/second/qa/index_7.html",
+      "retrieved_at": "2026-12-10T07:54:40.708023+00:00",
+      "sha256": "0c5607edb0fc7aede5721baad7ece66ada9aab84098ece641693f7b39f17cff8",
+      "local_path": "data/sources/index-7.html",
+      "media_type": "text/html",
+      "extraction_method": "html-index",
+      "kind": "index",
+      "title": "公式過去問一覧 7",
+      "pages": null,
+      "text_characters": 0
+    },
+    {
+      "id": "official-guide-2026-h2",
+      "url": "https://www.shiken.or.jp/construction/upload/r8kmousikomiannai2.pdf",
+      "retrieved_at": "2026-12-10T07:54:42.509783+00:00",
+      "sha256": "bd0be895a90899fad8b3793ce04269f53bcac51f37d7ff89d01db39ce95e706a",
+      "local_path": "data/sources/guide-2026-h2.pdf",
+      "media_type": "application/pdf",
+      "extraction_method": "pypdf-text + pymupdf-coordinate-crops",
+      "kind": "guide",
+      "title": "令和8年度下期受験案内",
+      "pages": 52,
+      "text_characters": 53705,
+      "pypdf_text_path": "data/sources/guide-2026-h2.pypdf.txt",
+      "pypdf_text_sha256": "f5f49560467e5b591a736bb4681d82b00e9041234cc19f6f0a15a84094510e8b",
+      "pdf_type": "テキストPDF（図形文字を含む）"
+    },
+    {
+      "id": "official-department",
+      "url": "https://www.shiken.or.jp/construction/second/department/",
+      "title": "第二種電気工事士の学科試験のポイント",
+      "kind": "reference",
+      "retrieved_at": "2026-12-10T08:07:22.400312+00:00",
+      "sha256": "c279763c0ac4bec7010a5c50bf82f0cf64b69b05677ba91074839cc3b8ee55a3",
+      "local_path": "data/sources/official-department.html",
+      "media_type": "text/html",
+      "extraction_method": "html"
+    },
+    {
+      "id": "official-qualification",
+      "url": "https://www.shiken.or.jp/shiken/qualification/",
+      "title": "電気工作物の概要",
+      "kind": "reference",
+      "retrieved_at": "2026-12-10T08:07:22.400682+00:00",
+      "sha256": "803411997ab082ab6e81a328e1dde80aff1d496715fdf12e9bb8f10233403c09",
+      "local_path": "data/sources/official-qualification.html",
+      "media_type": "text/html",
+      "extraction_method": "html"
+    },
+    {
+      "id": "law-denki-koujishi",
+      "url": "https://laws.e-gov.go.jp/api/1/lawdata/335AC0000000139",
+      "title": "電気工事士法",
+      "kind": "reference",
+      "retrieved_at": "2026-12-10T08:07:23.713829+00:00",
+      "sha256": "10a1d9a16dca983ab5289fc150bd984ff63724bb878dd9e9af70fbc56ce9cf8b",
+      "local_path": "data/sources/law-denki-koujishi.xml",
+      "media_type": "application/xml",
+      "extraction_method": "xml-lawtext"
+    },
+    {
+      "id": "law-denki-shourei",
+      "url": "https://laws.e-gov.go.jp/api/1/lawdata/409M50000400052",
+      "title": "電気設備に関する技術基準を定める省令",
+      "kind": "reference",
+      "retrieved_at": "2026-12-10T08:07:25.102528+00:00",
+      "sha256": "5df0475457af74465c899504c10544a19d08a21df224f581b89fe1e0d7cdfcc9",
+      "local_path": "data/sources/law-denki-shourei.xml",
+      "media_type": "application/xml",
+      "extraction_method": "xml-lawtext"
+    },
+    {
+      "id": "law-pse",
+      "url": "https://laws.e-gov.go.jp/api/1/lawdata/336AC0000000234",
+      "title": "電気用品安全法",
+      "kind": "reference",
+      "retrieved_at": "2026-12-10T08:07:26.544543+00:00",
+      "sha256": "f340c4bfadd6c51fad3fd0e9ceafb09cc3561d9795d1e8d1401371a10beedbd6",
+      "local_path": "data/sources/law-pse.xml",
+      "media_type": "application/xml",
+      "extraction_method": "xml-lawtext"
+    }
+  ],
+  "public_inventory": [
+    {
+      "title": "令和8年度第二種電気工事士下期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20261025_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和8年度第二種電気工事士下期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20261025_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和8年度第二種電気工事士上期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和8年度第二種電気工事士上期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和7年度第二種電気工事士下期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20251026_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和7年度第二種電気工事士下期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20251026_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和7年度第二種電気工事士上期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20250525_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和7年度第二種電気工事士上期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20250525_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和6年度第二種電気工事士下期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和6年度第二種電気工事士下期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-1"
+    },
+    {
+      "title": "令和6年度第二種電気工事士上期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和6年度第二種電気工事士上期学科試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士下期学科試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士下期学科試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士下期学科試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士下期学科試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士上期学科試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士上期学科試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士上期学科試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和5年度第二種電気工事士上期学科試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20230528_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士下期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20221030_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士下期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20221030_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士下期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20221030_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士下期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20221030_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士上期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20220529_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士上期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20220529_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士上期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20220529_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和4年度第二種電気工事士上期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20220529_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-2"
+    },
+    {
+      "title": "令和3年度第二種電気工事士下期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/220211024_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士下期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/220211024_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士下期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/220211024_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士下期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/220211024_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士上期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20210530_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士上期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20210530_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士上期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20210530_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和3年度第二種電気工事士上期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20210530_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和2年度第二種電気工事士下期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20201004_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和2年度第二種電気工事士下期筆記試験【午前】",
+      "url": "https://www.shiken.or.jp/construction/upload/20201004_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和2年度第二種電気工事士下期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20201004_co_second_q02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "令和2年度第二種電気工事士下期筆記試験【午後】",
+      "url": "https://www.shiken.or.jp/construction/upload/20201004_co_second_a02.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "2019年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20191006_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "2019年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20191006_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-3"
+    },
+    {
+      "title": "2019年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20190602_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "2019年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20190602_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成30年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20181007_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成30年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20181007_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成30年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20180603_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成30年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20180603_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成29年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20170930_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成29年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20170930_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成29年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20170604_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成29年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20170604_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成28年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20161001_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成28年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20161001_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-4"
+    },
+    {
+      "title": "平成28年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20160605_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成28年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20160605_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成27年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20151003_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成27年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20151003_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成27年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20150607_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成27年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20150607_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成26年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20141004_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成26年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20141004_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成26年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20140601_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成26年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20140601_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成25年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20131005_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成25年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20131005_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-5"
+    },
+    {
+      "title": "平成25年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20130602_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成25年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20130602_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成24年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20121006_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成24年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20121006_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成24年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20120603_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成24年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20120603_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成23年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20111001_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成23年度第二種電気工事士下期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20111001_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成23年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20110605_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成23年度第二種電気工事士上期筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20110605_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-6"
+    },
+    {
+      "title": "平成22年度第二種電気工事士筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20100606_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-7"
+    },
+    {
+      "title": "平成22年度第二種電気工事士筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20100606_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-7"
+    },
+    {
+      "title": "平成21年度第二種電気工事士筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20090607_co_second_q01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-7"
+    },
+    {
+      "title": "平成21年度第二種電気工事士筆記試験",
+      "url": "https://www.shiken.or.jp/construction/upload/20090607_co_second_a01.pdf",
+      "format": "PDF",
+      "index_source_id": "official-index-7"
+    }
+  ]
+}

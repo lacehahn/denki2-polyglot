@@ -1,0 +1,52 @@
+{
+  "exams": [
+    {
+      "id": "2025-h2",
+      "year": 2025,
+      "session": "下期",
+      "variant": null
+    },
+    {
+      "id": "2025-h1",
+      "year": 2025,
+      "session": "上期",
+      "variant": null
+    },
+    {
+      "id": "2024-h2",
+      "year": 2024,
+      "session": "下期",
+      "variant": null
+    },
+    {
+      "id": "2024-h1",
+      "year": 2024,
+      "session": "上期",
+      "variant": null
+    },
+    {
+      "id": "2023-h2-am",
+      "year": 2023,
+      "session": "下期",
+      "variant": "午前"
+    },
+    {
+      "id": "2023-h2-pm",
+      "year": 2023,
+      "session": "下期",
+      "variant": "午後"
+    },
+    {
+      "id": "2023-h1-am",
+      "year": 2023,
+      "session": "上期",
+      "variant": "午前"
+    },
+    {
+      "id": "2023-h1-pm",
+      "year": 2023,
+      "session": "上期",
+      "variant": "午後"
+    }
+  ]
+}

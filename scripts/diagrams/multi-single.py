@@ -1,0 +1,37 @@
+"""Equivalent single-line plan and two-conductor circuit, switch shown open."""
+from common import Drawing, RED
+
+def build():
+    d=Drawing('片切スイッチの結線')
+    d.header('片切スイッチの結線','非接地側 L を開閉する。接地側 N は電灯へ直接つなぐ。')
+    d.text(56,220,'単線図',34)
+    d.text(1144,220,'線1本は配線経路を表す',26,'end')
+    d.text(150,300,'電源',30,'middle')
+    d.path('M150 320 H920')
+    d.circle(470,320,7,'black',3)
+    d.line(470,320,470,422)
+    d.switch_mark(470,434)
+    d.lamp(920,320)
+    d.text(920,400,'電灯',30,'middle')
+    d.text(470,493,'片切スイッチ',30,'middle')
+    d.line(56,535,1144,535,width=3)
+    d.text(56,592,'複線図',34)
+    d.text(1144,592,'接点は「切」の状態（消灯）',26,'end')
+    d.text(60,674,'電源',30)
+    d.text(60,733,'L（非接地側）',26)
+    d.text(60,869,'N（接地側）',26)
+    # L -> open switch -> return conductor -> upper lamp terminal.
+    d.line(270,725,470,725)
+    d.path('M550 725 H920 V759',RED)
+    d.line(470,725,530,685,width=5)
+    d.contact(470,725); d.contact(550,725)
+    d.text(510,661,'片切スイッチ',28,'middle')
+    d.text(728,700,'返り線',28,'middle')
+    d.lamp(920,795)
+    d.path('M270 860 H920 V831')
+    d.text(1015,807,'電灯',30)
+    d.text(60,949,'L → スイッチ → 返り線 → 電灯 → N の順に電路を確認する。',28)
+    d.legend(1010)
+    return d.save('multi-single')
+
+if __name__=='__main__': build()

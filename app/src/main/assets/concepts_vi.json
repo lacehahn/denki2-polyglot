@@ -1,0 +1,794 @@
+{
+ "ohm-basic": {
+  "title": "Cơ bản về định luật Ôm",
+  "body": "Giữa điện áp V đặt vào điện trở và dòng điện I chạy qua có quan hệ V＝IR (điện áp bằng điện trở nhân với cường độ dòng điện). Khi đặt 100V vào điện trở 20Ω, dòng điện là 100÷20＝5A. Với cùng một điện trở, nếu nhân điện áp lên 2 lần thì dòng điện cũng tăng lên 2 lần. Tùy theo đại lượng cần tìm mà biến đổi thành I＝V/R hoặc R＝V/I.\nKhi giải mạch điện, trước tiên phải xác định đường đi của dòng điện phát ra từ nguồn điện. Tách phần nối tiếp (直列) và phần song song (並列) rồi mới lập công thức, quy đổi điện áp về V, cường độ dòng điện về A, điện trở về Ω rồi tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "直流回路と抵抗"
+ },
+ "series": {
+  "title": "【Tiêu đề】",
+  "body": "Nối tiếp điện trở (抵抗の直列接続)\n【Nội dung】\nKhi nối các điện trở thành một dãy, cùng một dòng điện sẽ chạy qua mỗi điện trở. Điện trở tổng hợp (合成抵抗) là tổng của các điện trở thành phần, ví dụ 10Ω và 20Ω thì bằng 30Ω. Mức giảm điện áp ở từng phần được tính bằng IR (điện trở × cường độ dòng điện), và tổng các mức giảm điện áp đó bằng điện áp nguồn. Vì điện áp được phân bố theo tỉ lệ với giá trị điện trở nên ta tận dụng điều kiện \"dòng điện bằng nhau\".\nKhi giải mạch điện, trước tiên cần xác định đường đi của dòng điện phát ra từ nguồn điện. Tách phần nối tiếp và phần song song ra rồi mới lập công thức, đồng thời thống nhất đơn vị: điện áp là V, cường độ dòng điện là A, điện trở là Ω rồi mới tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "直流回路と抵抗"
+ },
+ "parallel": {
+  "title": "【Tiêu đề】",
+  "body": "抵抗の並列接続 (Nối song song điện trở)\n【Nội dung】\nKhi nối hai đầu của điện trở vào cùng hai điểm, điện áp ở mỗi nhánh sẽ bằng nhau. Nghịch đảo của điện trở tổng hợp (合成抵抗) bằng tổng nghịch đảo của các điện trở, nếu có 2 điện trở thì lấy tích chia cho tổng là tìm được. Khi nối song song 10Ω và 20Ω thì khoảng 6.67Ω, nhỏ hơn điện trở nhánh nhỏ nhất. Tổng dòng điện các nhánh (枝電流) chính là toàn bộ dòng điện.\nKhi giải mạch điện, trước tiên phải xác định đường đi của dòng điện phát ra từ nguồn điện. Tách phần nối tiếp (直列) và phần song song (並列) ra rồi mới lập công thức, đồng thời thống nhất điện áp là V, dòng điện là A, điện trở là Ω để tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "直流回路と抵抗"
+ },
+ "wire-resistance": {
+  "title": "【Tiêu đề】",
+  "body": "導体 (dẫn thể) の抵抗と寸法 — Điện trở và kích thước của dẫn thể\n【Bài dịch】\n導体 (dẫn thể) の抵抗 (điện trở) thì tỉ lệ thuận với 抵抗率ρ (điện trở suất ρ) và 長さl (chiều dài l), đồng thời tỉ lệ nghịch với 断面積A (diện tích mặt cắt A). Cùng một vật liệu, nếu gấp đôi chiều dài thì điện trở sẽ gấp đôi. 断面積 (Diện tích mặt cắt) của dây dẫn tròn tỉ lệ thuận với bình phương đường kính, do đó nếu gấp đôi đường kính thì điện trở sẽ bằng một phần tư. Không nhầm lẫn giữa đường kính và diện tích mặt cắt.\nKhi giải mạch điện, trước tiên cần xác định đường đi của dòng điện xuất phát từ nguồn. Tách phần 直列 (nối tiếp) và phần 並列 (song song) ra rồi mới lập công thức, tính toán với điện áp là V, dòng điện là A, điện trở là Ω cho thống nhất.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "直流回路と抵抗"
+ },
+ "kirchhoff": {
+  "title": "【Tiêu đề】",
+  "body": "接続点 (điểm nối) の電流と閉回路 (mạch kín) の電圧\n【Nội dung】\nTại điểm mà dòng điện phân nhánh, tổng dòng điện chảy vào và tổng dòng điện chảy ra bằng nhau. Khi đi hết một vòng quanh mạch kín, điện áp của nguồn điện và điện áp giảm ở từng phần phải cân bằng nhau. Nếu 5A tách thành 2A ở một nhánh khác thì phần còn lại là 3A. Giả định chiều mũi tên và thống nhất dấu thì có thể sắp xếp được cả mạch phức tạp.\nKhi giải mạch, trước tiên hãy xác định đường đi của dòng điện phát ra từ nguồn điện. Tách phần nối tiếp (mạch nối tiếp) và phần song song (mạch song song) ra rồi mới lập công thức, đồng thời quy đổi điện áp về V, dòng điện về A, điện trở về Ω rồi mới tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "直流回路と抵抗"
+ },
+ "switch-circuit": {
+  "title": "【Tiêu đề】",
+  "body": "Điện trở tổng hợp chứa công tắc (switch)\n【Nội dung】\nNhánh có công tắc mở (開いたスイッチ) thì không có dòng điện chảy qua, và điện trở của công tắc lý tưởng ở trạng thái đóng (閉じた理想スイッチ) được xem là 0Ω. Khi hai đầu của một điện trở bị ngắn mạch (短絡) bởi dây dẫn thông qua mạch kín, thì không có hiệu điện thế đặt vào điện trở đó. Không phán đoán nối tiếp (直列) chỉ bằng mắt nhìn hình vẽ, mà phải gom các điểm có cùng điện vị (同電位) rồi vẽ lại mạch điện.\nKhi giải mạch điện, cần xác nhận trước đường đi của dòng điện xuất phát từ nguồn điện. Tách phần nối tiếp và phần song song (並列) ra rồi mới lập công thức, và quy đổi đơn vị về V (hiệu điện thế), A (dòng điện), Ω (điện trở) để tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "直流回路と抵抗"
+ },
+ "dc-power": {
+  "title": "Công suất của tải điện trở",
+  "body": "Công suất một chiều (直流の電力) được tính bằng tích của điện áp và cường độ dòng điện. Ở tải điện trở (抵抗負荷), thay thế theo định luật Ohm (オームの法則) thì cũng có thể biểu diễn bằng I²R hoặc V²/R. Công suất của thiết bị cho dòng 5A chạy ở 100V là 500W. Khi gấp đôi điện áp đặt vào cùng một điện trở, công suất trở thành 4 lần, nên không nên nghĩ đơn giản là tỉ lệ thuận.\n\nCông suất (電力) là tốc độ thực hiện công, còn điện lượng (電力量) là năng lượng sử dụng trong một khoảng thời gian nhất định. Phân biệt W và Wh, J, và không trộn lẫn công thức xử lý thời gian bằng giây với công thức xử lý thời gian bằng giờ — đó là cơ bản của việc tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "電力・電力量・発熱"
+ },
+ "energy": {
+  "title": "Điện năng lượng và Thời gian sử dụng",
+  "body": "Điện năng lượng (電力量) được tính bằng cách lấy điện công suất (電力) nhân với thời gian sử dụng. Nếu sử dụng một thiết bị 1kW trong 2 giờ thì được 2kWh, còn nếu sử dụng 500W trong 2 giờ thì được 1kWh. Đối với nhiều thiết bị, ta cộng các điện năng lượng của từng thiết bị lại. Kết quả tính toán nếu để nguyên ở đơn vị W thì sẽ là Wh, nên khi đổi sang kWh thì chia cho 1000.\nĐiện công suất là tốc độ thực hiện công, còn điện năng lượng là năng lượng đã sử dụng trong một khoảng thời gian nhất định. Phân biệt W và Wh, J (Jun), đồng thời không lẫn lộn giữa các công thức tính theo thời gian giây và công thức tính theo thời gian giờ — đó là cơ bản của việc tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "電力・電力量・発熱"
+ },
+ "joule": {
+  "title": "# 【タイトル】\nNhiệt Joule và tiếp xúc kém\n\n#",
+  "body": "Khi dòng điện chạy qua điện trở thì sinh ra nhiệt, lượng nhiệt phát sinh được xác định bằng công thức I²Rt. Khi cho dòng điện 10A chạy trong 1 giờ qua điện trở tiếp xúc (接触抵抗) 0,2Ω, ta có: 20W × 3600s = 72000J, tức là 72kJ. Ngay cả khi điện trở tiếp xúc nhỏ, nếu dòng điện lớn chạy qua thì vẫn phát sinh nhiệt tại局部 (điểm cục bộ), do đó độ tin cậy của mối nối (接続の確実さ) là rất quan trọng.\n\nĐiện năng công suất (電力) là tốc độ thực hiện công, điện năng lượng (電力量) là năng lượng tiêu thụ trong một khoảng thời gian nhất định. Phân biệt W và Wh, J, đồng thời không lẫn lộn giữa công thức tính theo giây và công thức tính theo giờ — đó là cơ bản của việc tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "電力・電力量・発熱"
+ },
+ "efficiency": {
+  "title": "Hiệu suất và Đầu vào – Đầu ra",
+  "body": "Hiệu suất (効率) là tỉ số lấy đầu ra chia cho đầu vào. Thiết bị có đầu vào 1 kW, hiệu suất 80 % thì đầu ra là 0,8 kW. Ngược lại, khi muốn tính đầu vào từ đầu ra thì chia cho hiệu suất. Khi xem công suất đầu ra ghi trên bảng tên (銘板) của động cơ điện (電動機) chính là điện năng tiêu thụ, thì cần chú ý vì sẽ đánh giá thấp dòng điện tải.\n\nĐiện năng tiêu thụ (電力) là tốc độ thực hiện công, còn lượng điện (電力量) là năng lượng sử dụng trong một khoảng thời gian nhất định. Phân biệt W và Wh, J, đồng thời không trộn lẫn công thức xử lý thời gian theo giây và công thức xử lý thời gian theo giờ — đó là cơ bản của việc tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "電力・電力量・発熱"
+ },
+ "heat-unit": {
+  "title": "Đổi đơn vị lượng nhiệt",
+  "body": "1W biểu thị sự chuyển đổi năng lượng 1J mỗi giây, nên 1Wh＝3600J. kJ (kilojoule) bằng 1000 lần J, kWh (kilowatt giờ) bằng 1000 lần Wh. Khi sử dụng 600W trong 5 phút, đổi thời gian ra 300 giây thì được 180kJ. Trước khi tính toán, hãy kiểm tra đơn vị của đáp số, và giữ nguyên đơn vị trong các bước tính trung gian.\n\n電力 (điện năng/công suất) là tốc độ thực hiện công, 電力量 (lượng điện) là năng lượng sử dụng trong một khoảng thời gian nhất định. Phân biệt W và Wh, J, và không trộn lẫn công thức xử lý thời gian bằng giây với công thức xử lý thời gian bằng giờ—that là cơ bản của việc tính toán.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "電力・電力量・発熱"
+ },
+ "loss": {
+  "title": "電線 (dây dẫn) の電力損失 (tổn thất công suất)",
+  "body": "電線にも抵抗 (điện trở) があって、負荷 (tải) へ電力 (công suất) を送る間に I²R の損失が生じる。ここで R は電流 (dòng điện) が通る電線全体の抵抗である。電流を2倍にすると損失は4倍になる。同じ電力を高い電圧 (điện áp) で送れば電流を減らせるため、送電損失 (tổn thất truyền tải) を小さくできる。\n\n電力は仕事をする速さ、電力量 (lượng điện) は一定時間 (thời gian) に使ったエネルギーである。W (oát) と Wh (oát giờ)、J (jun) を区別し、時間を秒 (giây) で扱う式と時間 (giờ) で扱う式を混ぜないことが計算の基本になる。",
+  "subject": "電気に関する基礎理論",
+  "chapter": "電力・電力量・発熱"
+ },
+ "rms": {
+  "title": "【Tiêu đề】",
+  "body": "値 (giá trị hiệu dụng) của dòng điện xoay chiều hình sin\n【Nội dung】\n値 (giá trị hiệu dụng) của dòng điện xoay chiều là giá trị tương đương với dòng điện một chiều tạo ra nhiệt lượng bằng nhau trên điện trở. Đối với sóng sin, chia 最大値 (giá trị cực đại) cho √2 sẽ được 実効値 (giá trị hiệu dụng). Giá trị cực đại của hiệu dụng 100V là khoảng 141V. Chỉ thị 100V dùng trong gia đình biểu thị giá trị hiệu dụng chứ không phải giá trị cực đại, và phép tính công suất thông thường cũng sử dụng giá trị này.\nTrong dòng điện xoay chiều, ngoài biên độ ra còn cần xét đến 位相 (pha). Phân biệt tính chất của 抵抗 (điện trở), コイル (cuộn cảm) và コンデンサ (tụ điện), rồi lựa chọn lại công thức công suất dùng cho 単相 (một pha) và 三相 (ba pha). Điện áp, dòng điện trong bài toán thường được biểu thị dưới dạng 実効値 (giá trị hiệu dụng).",
+  "subject": "電気に関する基礎理論",
+  "chapter": "交流回路と三相交流"
+ },
+ "frequency": {
+  "title": "周波数と周期 (Tần số và Chu kỳ)",
+  "body": "周波数f (tần số f) là số lần sóng lặp lại trong 1 giây, đơn vị là Hz. 周期T (chu kỳ T) là số giây cần thiết cho 1 lần lặp lại, và T＝1/f. Nếu 50Hz thì chu kỳ là 0,02 giây. 角周波数 (tần số góc) được biểu thị bằng 2πf, dùng để tính リアクタンス (cảm kháng) của コイル (cuộn cảm) và コンデンサ (tụ điện).\n\nTrong 交流 (dòng điện xoay chiều), ngoài giá trị lớn nhỏ ra còn cần xem xét 位相 (pha). Phân biệt tính chất của 抵抗 (điện trở), コイル (cuộn cảm), コンデンサ (tụ điện), và chọn lại công thức 電力 (công suất) dùng cho 単相 (một pha) và 三相 (ba pha). Điện áp・電流 (dòng điện) trong bài toán thường được biểu thị dưới dạng 実効値 (giá trị hiệu dụng).",
+  "subject": "電気に関する基礎理論",
+  "chapter": "交流回路と三相交流"
+ },
+ "reactance": {
+  "title": "リアクタンス của cuộn cảm và tụ điện",
+  "body": "誘導リアクタンス (reactance cảm kháng) của コイル (cuộn cảm) được tính bằng 2πfL, tức là tần số càng cao thì giá trị càng lớn. 容量リアクタンス (reactance dung kháng) của コンデンサ (tụ điện) được tính bằng 1/(2πfC), tức là tần số càng cao thì giá trị càng nhỏ. Ở 理想コイル (cuộn cảm lý tưởng), dòng điện chậm hơn điện áp 90 độ; ở 理想コンデンサ (tụ điện lý tưởng), dòng điện chạy trước điện áp 90 độ.\n\nTrong mạch 交流 (dòng điện xoay chiều), ngoài giá trị lớn nhỏ ra còn phải xét đến 位相 (lệ pha). Cần phân biệt tính chất của 抵抗 (điện trở), コイル (cuộn cảm) và コンデンサ (tụ điện), đồng thời chọn đúng công thức tính 電力 (công suất) dùng cho 単相 (một pha) và 三相 (ba pha). Điện áp và dòng điện trong bài toán thường được biểu thị dưới dạng 実効値 (giá trị hiệu dụng).",
+  "subject": "電気に関する基礎理論",
+  "chapter": "交流回路と三相交流"
+ },
+ "impedance": {
+  "title": "# 【タイトル】\nインピーダンス (trở kháng) と直列交流回路 (mạch xoay chiều nối tiếp)\n\n#",
+  "body": "抵抗R (điện trở R) とリアクタンスX (kháng kháng X) の直列回路では、インピーダンスの大きさは√(R²＋X²)となる。R＝3Ω、X＝4Ωなら5Ωであり、単純な和の7Ωにはならない。抵抗分とリアクタンス分の電圧も位相 (pha) が90度異なるので、直角三角形の関係で合成する。\n\n交流では大きさに加えて位相を考える。抵抗、コイル、コンデンサ (tụ điện) の性質を区別し、単相 (một pha) と三相 (ba pha) で用いる電力 (công suất) の式を選び直す。問題の電圧・電流は通常、実効値 (giá trị hiệu dụng) として示される。",
+  "subject": "電気に関する基礎理論",
+  "chapter": "交流回路と三相交流"
+ },
+ "power-factor": {
+  "title": "有効電力 (công suất tác dụng) và 力率 (hệ số công suất)",
+  "body": "有効電力 (công suất tác dụng) của 単相交流 (dòng điện xoay chiều một pha) được tính bằng VIcosφ. Tích của điện áp và dòng điện VI là 皮相電力 (công suất biểu kiến) với đơn vị là VA, cosφ là 力率 (hệ số công suất). Nếu điện áp 100V, dòng điện 10A, hệ số công suất 0.8 thì công suất tác dụng sẽ là 800W. Trong mạch nối tiếp gồm 抵抗 (điện trở) và リアクタンス (kháng kháng), hệ số công suất được tính bằng R/Z hoặc bằng điện áp trên điện trở chia cho điện áp nguồn.\nTrong dòng điện xoay chiều, ngoài giá trị lớn nhỏ ra còn phải xét đến 位相 (lệ pha). Cần phân biệt tính chất của 抵抗 (điện trở), コイル (cuộn cảm), và コンデンサ (tụ điện), rồi lựa chọn công thức tính công suất phù hợp cho trường hợp một pha và ba pha. Điện áp và dòng điện trong bài toán thường được cho dưới dạng 実効値 (giá trị hiệu dụng).",
+  "subject": "電気に関する基礎理論",
+  "chapter": "交流回路と三相交流"
+ },
+ "three-phase": {
+  "title": "【Tiêu đề】",
+  "body": "Điện áp giữa các pha và công suất của dòng điện xoay chiều ba pha\n【Nội dung】\nCông suất tác dụng (有効電力) của tải ba pha cân bằng (平衡三相負荷) được tính bằng √3VIcosφ, trong đó V là điện áp giữa các pha (線間電圧), I là dòng điện pha dây dẫn (線電流). Ở đấu sao (スター結線), điện áp giữa các pha bằng √3 lần điện áp pha (相電圧); ở đấu tam giác (デルタ結線), dòng điện pha dây dẫn bằng √3 lần dòng điện pha (相電流). Với tải ba pha 200V, điều quan trọng là không luôn coi điện áp pha bằng 200V.\nTrong dòng điện xoay chiều, ngoài giá trị lớn nhỏ còn phải xét đến pha (位相). Phân biệt tính chất của điện trở (抵抗), cuộn cảm (コイル) và tụ điện (コンデンサ), rồi chọn lại công thức công suất dùng cho đơn pha và ba pha. Điện áp, dòng điện trong bài toán thường được biểu thị dưới dạng giá trị hiệu dụng (実効値).",
+  "subject": "電気に関する基礎理論",
+  "chapter": "交流回路と三相交流"
+ },
+ "conductor-insulator": {
+  "title": "導体 (dẫn thể) và 絶縁体 (cách điện thể)",
+  "body": "Các kim loại như đồng (銅) và nhôm (アルミニウム) sở hữu các electron có thể di chuyển tự do, nên được sử dụng làm 導体 (dẫn thể) trong 電線 (dây dẫn điện). Vinyl, cao su, sứ (磁器) v.v. được sử dụng làm vật liệu cách điện (絶縁材料), nhưng khả năng cách điện không phải là vô hạn. Khi điện áp quá cao, hoặc khi vật liệu bị suy giảm do nhiệt và trầy xước, 絶縁破壊 (phá vỡ điện môi) có thể xảy ra. Hãy nối tên vật liệu với vai trò tương ứng của chúng.\n導体 (dẫn thể) có tính chất dẫn điện dễ, còn 絶縁体 (cách điện thể) dẫn điện khó — ta lợi dụng các tính chất này. 電線 (dây dẫn điện), 機器 (thiết bị), và vật liệu bảo vệ được tạo thành từ sự kết hợp các tính chất này, và hiệu năng của chúng cũng thay đổi theo điều kiện sử dụng như nhiệt độ và độ ẩm.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "導体・絶縁体と電磁気"
+ },
+ "current-density": {
+  "title": "電流密度 (mật độ dòng điện) と発熱 (phát nhiệt)",
+  "body": "電流密度 (mật độ dòng điện) là đại lượng được tính bằng cách chia điện cho diện tích mặt cắt của dẫn thể (dây dẫn). Khi dòng điện 10A chạy qua dẫn thể có diện tích mặt cắt 2mm² thì mật độ dòng điện là 5A/mm². Với cùng một cường độ dòng điện, dẫn thể càng nhỏ thì mật độ dòng điện càng lớn, do đó cần chú ý đến phát nhiệt (phát nhiệt) và sự tăng nhiệt độ. Tuy nhiên, 許容電流 (dòng điện cho phép) còn chịu ảnh hưởng bởi điều kiện tản nhiệt (điều kiện tản nhiệt), nên không thể chỉ quyết định dựa trên mật độ dòng điện alone.\n\nDẫn thể có tính chất dễ cho dòng điện đi qua, còn 絶縁体 (vật liệu cách điện) thì khó đi qua — ta lợi dụng các tính chất này. 電線 (dây điện), 機器 (thiết bị), và 保護材料 (vật liệu bảo vệ) đều được chế tạo bằng cách kết hợp các tính chất này, và hiệu năng cũng thay đổi theo các điều kiện như nhiệt độ sử dụng và độ ẩm.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "導体・絶縁体と電磁気"
+ },
+ "capacitance": {
+  "title": "静電容量 (điện dung) と電荷 (điện tích)",
+  "body": "コンデンサ (tụ điện) là bộ phận đặt chất cách điện (絶縁体) giữa các dẫn thể (導体) đối diện nhau để tích trữ điện tích (電荷). Điện tích Q tích trữ được được tính bằng tích của điện dung C (静電容量) và điện áp V (電圧). Đơn vị của điện dung là F (farad), μF (microfarad) bằng 1/1.000.000 đơn vị đó. Vì sau khi ngắt nguồn điện vẫn có thể còn điện tích dư, nên cần kiểm tra xác nhận không có điện áp (無電圧確認) và phóng điện (放電) thích hợp.\n\nDẫn thể có tính chất dễ cho dòng điện đi qua, còn chất cách điện có tính chất khó cho dòng điện đi qua — ta利用利用 những tính chất này. Dây dẫn điện (電線), thiết bị (機器), vật liệu bảo vệ (保護材料) được chế tạo bằng cách kết hợp các tính chất này, và hiệu năng cũng thay đổi theo các điều kiện như nhiệt độ sử dụng và độ ẩm.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "導体・絶縁体と電磁気"
+ },
+ "magnetic-induction": {
+  "title": "【Tiêu đề】",
+  "body": "磁界 (từ trường) と電磁誘導 (cảm ứng điện từ)\n# 【Nội dung】\n電線 (dây dẫn điện) に電流 (dòng điện) が流れると周囲に磁界 (từ trường) が生じ、コイル (cuộn dây) では各巻線 (vòng dây) の磁界が重なり合う。コイルを貫く磁束 (từ thông) が変化すると電圧 (điện áp) が誘導され、変圧器 (máy biến áp) や発電機 (máy phát điện) の動作に利用される。磁束が一定であることと、変化していることを区別し、交流機器 (thiết bị xoay chiều) の仕組みと結び付けて理解する。\n導体 (vật dẫn điện) は電流を通しやすく、絶縁体 (vật cách điện) は通しにくいという性質を利用する。電線、機器、保護材料はこれらの性質を組み合わせてできており、使用温度や湿気などの条件でも性能が変わる。",
+  "subject": "電気に関する基礎理論",
+  "chapter": "導体・絶縁体と電磁気"
+ },
+ "capacitor-correction": {
+  "title": "進相コンデンサ (tụ bù) và 力率 (hệ số công suất) 改善 (cải thiện)",
+  "body": "誘導電動機 (động cơ cảm ứng)などの遅れ無効電力 (công suất phản kháng trễ)を持つ負荷には、進相コンデンサを並列接続 (nối song song)して力率を改善する方法がある。有効電力 (công suất tác dụng)をほぼ変えずに電源から流れる電流を減らせるため、電線の損失や電圧降下 (sụt áp)の低減につながる。コンデンサは有効電力そのものを発生する装置ではない。\n\n導体 (dẫn thể)は電流を通しやすく、絶縁体 (vật liệu cách điện)は通しにくいという性質を利用する。電線、機器、保護材料はこれらの性質を組み合わせてできており、使用温度や湿気などの条件でも性能が変わる。",
+  "subject": "電気に関する基礎理論",
+  "chapter": "導体・絶縁体と電磁気"
+ },
+ "specific-heat": {
+  "title": "Nhiệt dung riêng và điện năng cần thiết cho gia nhiệt",
+  "body": "Lượng nhiệt để tăng nhiệt độ của một vật thể được tính bằng tích của khối lượng m, nhiệt dung riêng c và độ chênh lệch nhiệt độ ΔT. Nếu nâng 60 kg nước lên 20 K, với nhiệt dung riêng là 4.2 kJ/(kg・K) (キロジュール毎キログラム・ケルビン), thì được 5040 kJ, tức là 1.4 kWh. Nếu hiệu suất nhiệt (熱効率) dưới 100 %, điện năng đầu vào cần thiết được tính bằng cách chia lượng nhiệt này cho hiệu suất.\n\nDẫn thể (導体) là vật liệu dễ cho dòng điện đi qua, còn cách điện thể (絶縁体) là vật liệu khó cho dòng điện đi qua — ta利用利用利用 (tận dụng) các tính chất này. Dây dẫn điện (電線), thiết bị (機器), vật liệu bảo vệ đều được chế tạo bằng cách kết hợp các tính chất này, và hiệu năng cũng thay đổi theo các điều kiện như nhiệt độ sử dụng và độ ẩm.",
+  "subject": "電気に関する基礎理論",
+  "chapter": "導体・絶縁体と電磁気"
+ },
+ "single-two": {
+  "title": "単相2線式 (một pha hai dây)",
+  "body": "単相2線式 (một pha hai dây) là phương thức cấp nguồn xoay chiều (交流) cho tải (負荷) bằng 2 dây dẫn điện (電線), được sử dụng cho các mạch 100V v.v. Trong hai dây dẫn, cùng một cường độ dòng điện (電流) chạy theo cả hai chiều. Nếu điện trở (抵抗) của một dây dẫn là r thì điện trở của đường đi và đường về là 2r. Khi chiều dài đường dây (配線長) được ghi là khoảng cách một chiều, không được quên tính cả phần đường về.\n\nPhương thức phân phối điện (配電方式) không chỉ được hiểu qua số lượng dây dẫn mà còn qua vai trò của từng dây và mối quan hệ với điện áp. Cần phân biệt một pha 100V・200V với ba pha 200V, và không xử lý trung tính tuyến (中性線) và dây nối đất (接地線) là cùng một thứ.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "配電方式と引込線"
+ },
+ "single-three": {
+  "title": "【Tiêu đề】",
+  "body": "単相3線式 (hệ một pha ba dây)\n【Nội dung】\n単相3線式 (hệ một pha ba dây) sử dụng 2本 (hai) dây điện áp và 1本 (một) dây trung tính, lấy ra 100V giữa dây điện áp và dây trung tính, và 200V giữa hai dây điện áp với nhau. Khi phân bố đều tải 100V ở hai phía thì dòng điện dây trung tính sẽ nhỏ lại. Tải 200V được đấu nối giữa các dây điện áp, dòng tải đó không chảy qua dây trung tính.\nPhương thức phân phối điện không chỉ được hiểu qua số lượng dây dẫn mà còn qua vai trò của từng dây và mối quan hệ điện áp. Cần phân biệt một pha 100V・200V với ba pha 200V, và không xử lý dây trung tính và dây nối đất là cùng một loại.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "配電方式と引込線"
+ },
+ "neutral": {
+  "title": "中性線 (dây trung tính) の電流と断線 (dòng điện và đứt dây trung tính)",
+  "body": "単相3線式 (hệ 3 dây một pha) で両側の100V抵抗負荷の力率が等しければ、中性線電流は両側電流の差になる。12Aと7Aなら5Aである。中性線が断線すると不平衡負荷 (tải mất cân bằng) に過電圧 (quá áp) が加わるおそれがあるため、中性線の接続と保護は特に重要になる。\n\n配電方式 (phương thức phân phối điện) は電線の本数だけでなく、各線の役割と電圧の関係で理解する。単相の100V・200Vと三相の200Vを区別し、中性線と接地線 (dây nối đất) を同じものとして扱わない。",
+  "subject": "配電理論及び配線設計",
+  "chapter": "配電方式と引込線"
+ },
+ "three-wire": {
+  "title": "三相3線式 (hệ ba pha ba dây dẫn)",
+  "body": "三相3線式 (hệ ba pha ba dây dẫn) chủ yếu được sử dụng để cấp điện cho 三相誘導電動機 (động cơ cảm ứng ba pha) và các thiết bị tương tự. Khi là 平衡負荷 (tải cân bằng), độ lớn dòng điện trên mỗi dây dẫn là bằng nhau, và tổng tổn hao trên 3 dây dẫn là 3I²r. Không nhầm lẫn mạch ba pha điện áp giữa các pha 200V với 単相3線式 (hệ một pha ba dây dẫn) 100/200V, cần kiểm tra số pha của nguồn điện và cách đấu dây.\n\nPhương thức phân phối điện không chỉ được hiểu qua số lượng dây dẫn mà còn qua vai trò của từng dây dẫn và mối quan hệ với điện áp. Phân biệt một pha 100V・200V với ba pha 200V, và không xử lý 中性線 (dây trung tính) và 接地線 (dây nối đất) là cùng một loại.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "配電方式と引込線"
+ },
+ "service": {
+  "title": "引込線 (đường dây dẫn vào) と責任分界点 (điểm ranh giới trách nhiệm)",
+  "body": "引込線 (đường dây dẫn vào) là phần dẫn điện từ 電力系統 (hệ thống điện lực) đến nơi tiêu thụ. 架空引込線 (đường dây dẫn vào trên không), 引込口配線 (đường dây tại điểm xuyên vào) và 屋内配線 (đường dây trong nhà) có vị trí và vai trò quản lý khác nhau. Khi xác định phạm vi thi công, cần kiểm tra 責任分界点 (điểm ranh giới trách nhiệm) và 供給条件 (điều kiện cung cấp). Trong hình vẽ, lần theo đường đi từ bên ngoài tòa nhà đến 分電盤 (bảng phân phối điện) và phân loại các đoạn đường dây.\n\n配電方式 (phương thức phân phối điện) không chỉ được hiểu qua số lượng dây dẫn mà còn qua vai trò của từng dây và mối quan hệ điện áp. Phân biệt 単相 (một pha) 100V・200V với 三相 (ba pha) 200V, không xử lý 中性線 (dây trung tính) và 接地線 (dây nối đất) là cùng một thứ.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "配電方式と引込線"
+ },
+ "load-balance": {
+  "title": "Cân bằng tải và kế hoạch phân phối điện",
+  "body": "単相3線式 (hệ đơn pha 3 dây) thì phân chia tải 100V ra cả hai phía, tránh tập trung tải lớn chỉ vào một phía. Nếu phân bố tải đồng đều thì có thể giảm được 中性線電流 (dòng trung tính) và sự lệch áp. Trong các bài toán có điều kiện về 需要率 (hệ số nhu cầu) và đồng thời sử dụng, cần phân biệt giữa tổng dung lượng thiết bị đơn giản và nhu cầu cực đại thực tế.\n\nPhương thức phân phối điện không chỉ hiểu qua số dây dẫn mà còn phải hiểu qua vai trò của từng dây và mối quan hệ điện áp. Phân biệt đơn pha 100V・200V với ba pha 200V, không xử lý 中性線 (dây trung tính) và 接地線 (dây nối đất) là cùng một thứ.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "配電方式と引込線"
+ },
+ "voltage-drop": {
+  "title": "【Tiêu đề】",
+  "body": "単相2線式 (hệ một pha hai dây) – Điện áp giảm (sụt áp)\n【Nội dung】\nKhi điện trở dây dẫn một chiều đến tải là r, dòng điện tải là I, thì điện áp giảm của hệ 単相2線式 (hệ một pha hai dây) tải điện trở là 2Ir. Nếu một chiều là 1Ω, dòng điện 5A thì điện áp giảm là 10V, và điện áp tại tải đối với nguồn 100V sẽ là 90V. Trước tiên cần xác nhận xem điện trở trong đề bài là điện trở của một dây hay là điện trở của cả hai dây (khứ hồi).\nTiết diện dây dẫn được xét dựa trên cả hai điều kiện: dòng điện an toàn có thể chảy qua dây, và đảm bảo điện áp tại đầu tải. Bảng 許容電流 (dòng điện cho phép) cần được đọc cùng với các điều kiện như loại dây dẫn, nhiệt độ môi trường xung quanh, số dây xếp chung, v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "電圧降下と許容電流"
+ },
+ "drop-rate": {
+  "title": "電圧降下率 (tỉ lệ sụt áp)",
+  "body": "電圧降下率 (tỉ lệ sụt áp) là lấy 電圧降下 (sụt áp) chia cho điện áp chuẩn, biểu thị bằng phần trăm. Nếu mạch 100V bị sụt 2V thì là 2%. Dây dẫn càng dài, dòng điện càng lớn thì 電圧降下 (sụt áp) càng tăng. Khi giá trị cho phép được nêu trong đề bài thì tuân theo điều kiện đó, cân nhắc các biện pháp như tăng 断面積 (diện tích mặt cắt) của dây dẫn.\n\nTiết diện dây dẫn được xem xét từ cả hai phương diện: cho phép 電流 (dòng điện) đi qua an toàn, và đảm bảo điện áp tại phía 負荷端 (đầu tải). Bảng 許容電流 (dòng điện cho phép) cần đọc cùng với các điều kiện như loại dây dẫn, 周囲温度 (nhiệt độ môi trường), số dây xếp chung ống, v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "電圧降下と許容電流"
+ },
+ "ampacity": {
+  "title": "【Tiêu đề】",
+  "body": "許容電流 (Dòng điện cho phép) của dây dẫn điện\n# 【Nội dung】\n許容電流 (Dòng điện cho phép) là dòng điện mà dây dẫn điện có thể carrying liên tục mà không vượt quá 許容温度 (nhiệt độ cho phép) của nó. Nói chung, 導体断面積 (tiết diện dẫn thể) càng lớn thì dòng điện cho phép càng lớn, nhưng cũng còn phụ thuộc vào lớp 被覆 (vỏ bọc) và điều kiện tản nhiệt. Đường kính mm của dây đơn (単線) và tiết diện mm² của dây bện (より線) là hai cách ghi khác nhau, nên cần kiểm tra tiêu đề của bảng để chọn đúng giá trị tương ứng.\nĐộ lớn của dây dẫn điện được xem xét từ cả hai phương diện: cho phép dẫn dòng điện một cách an toàn, và đảm bảo điện áp tại phía tải (負荷端). Bảng 許容電流 (dòng điện cho phép) cần được đọc cùng với các điều kiện như loại dây dẫn điện, nhiệt độ môi trường xung quanh, và số dây dẫn được xếp chung trong ống conduits (収める本数 – số dây luồn chung).",
+  "subject": "配電理論及び配線設計",
+  "chapter": "電圧降下と許容電流"
+ },
+ "derating": {
+  "title": "【Tiêu đề】",
+  "body": "電流減少係数 (hệ số giảm dòng điện)\n【Nội dung】\nKhi đặt nhiều dây dẫn điện vào cùng một ống hoặc vật chứa, nhiệt khó thoát ra ngoài nên cần giảm 許容電流 (dòng điện cho phép). Cách tính là nhân 基準の許容電流 (dòng điện cho phép cơ sở) với 電流減少係数 (hệ số giảm dòng điện) được cho trong đề bài. Ví dụ: nhân 27A với 0.7 thì được 18,9A. Cách đếm số dây và điều kiện áp dụng cũng cần kiểm tra qua ghi chú trong bảng.\nTiết diện dây dẫn được xem xét từ cả hai phương diện: đảm bảo dẫn dòng điện an toàn và đảm bảo điện áp tại phía tải. Bảng 許容電流 (dòng điện cho phép) cần được đọc cùng với các điều kiện như loại dây dẫn, nhiệt độ môi trường xung quanh và số lượng dây dẫn trong ống.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "電圧降下と許容電流"
+ },
+ "temperature": {
+  "title": "Mối quan hệ giữa điện trở và nhiệt độ",
+  "body": "Ở các kim loại như đồng (銅), khi nhiệt độ tăng thì điện trở (抵抗) tăng. Trong phạm vi biến thiên nhiệt độ bị giới hạn, có thể xấp xỉ sự thay đổi điện trở bằng hệ số nhiệt độ (温度係数). So sánh với điện trở tại nhiệt độ chuẩn R₀, ta biểu diễn: R = R₀(1 + αΔT). Cần phân biệt xử lý trường hợp điện trở thay đổi do phát nhiệt và trường hợp điện trở không đổi với vai trò điều kiện tính toán.\nTiết diện dây dẫn (電線) được xét từ cả hai phương diện: cho phép dòng điện đi qua an toàn và bảo đảm điện áp tại phía tải. Bảng điện cho phép (許容電流) cần được đọc cùng với các điều kiện như loại dây dẫn, nhiệt độ môi trường xung quanh, số dây luồn chung trong ống, v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "電圧降下と許容電流"
+ },
+ "wire-size": {
+  "title": "【Tiêu đề】",
+  "body": "Quy trình chọn tiết diện dây dẫn điện\n【Nội dung】\nKhi chọn dây dẫn điện, trước tiên phải tính dòng điện thiết kế (設計電流), rồi chọn dây dẫn có tiết diện lớn hơn hoặc bằng dòng điện cho phép (許容電流) đã phản ánh các điều kiện thi công. Tiếp theo, kiểm tra độ giảm điện áp (電圧降下), độ bền cơ học (機械的強度), và sự phối hợp với cầu dao cắt (遮断器). Chỉ đáp ứng dòng điện cho phép thì ở đường dây dài vẫn có thể bị thiếu điện áp. Phải đối chiếu từng tổ hợp giữa dây dẫn và thiết bị bảo vệ trong các phương án.\nTiết diện dây dẫn điện được xem xét từ cả hai phương diện: dẫn dòng điện an toàn và đảm bảo điện áp tại đầu tải (負荷端). Bảng tra dòng điện cho phép phải được đọc cùng với các điều kiện như loại dây dẫn, nhiệt độ môi trường xung quanh (周囲温度), số dây dẫn đặt chung (収める本数), v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "電圧降下と許容電流"
+ },
+ "branch-basic": {
+  "title": "【Tiêu đề】",
+  "body": "Vai trò của mạch nhánh (分岐回路)\n【Nội dung】\nMạch nhánh (分岐回路) là mạch tách ra từ đường dây chính (幹線) để truyền điện đến từng tải (負荷) và phích cắm (コンセント) riêng lẻ. Cầu dao cắt (遮断器) gần điểm phân nhánh sẽ bảo vệ dây dẫn điện (電線) và giới hạn phạm vi ảnh hưởng khi xảy ra sự cố. Thông số ghi 20A liên quan đến định mức (定格) của mạch, không có nghĩa là tất cả các thiết bị kết nối đều có thể sử dụng đồng thời ở công suất tối đa.\nTrong thiết kế mạch dây (配線設計), cần xem xét dây dẫn điện, phích cắm và cầu dao cắt quá dòng (過電流遮断器) như một thể thống nhất. Không chỉ quyết định dựa trên định mức của mạch, mà phải nắm bắt các điều kiện được chỉ định trong đề bài như loại cầu dao cắt, đường kính dây dẫn, sự hiện diện của tải chuyên dụng (専用負荷), v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "幹線・分岐回路と保護"
+ },
+ "breaker-wire": {
+  "title": "遮断器 (cắt điện) と電線 (dây dẫn) の協調 (sự phối hợp)",
+  "body": "過電流遮断器 (cầu dao cắt quá dòng) là thiết bị được lắp đặt để防止 (ngăn chặn) 電線 (dây dẫn) bị 過熱 (quá nhiệt). Nếu 定格電流 (dòng định mức) quá lớn thì sẽ không bảo vệ đầy đủ được 電線 (dây dẫn) tiết diện nhỏ. Trong câu hỏi, cần xác nhận xem đó là 配線用遮断器 (cầu dao tự động dùng cho đường dây) hay ヒューズ (cầu chì), rồi chọn 電線 (dây dẫn) có tiết diện nhỏ nhất tương ứng từ bảng. Cần hệ thống hóa các tổ hợp bao gồm cả 例外条件 (điều kiện ngoại lệ), chẳng hạn như 分岐回路 (mạch nhánh) của 配線用遮断器 (cầu dao tự động dùng cho đường dây) 20A.\n\nTrong thiết kế 配線 (đường dây), phải xem xét 電線 (dây dẫn), コンセント (ổ cắm), và 過電流遮断器 (cầu dao cắt quá dòng) như một thể thống nhất. Không chỉ quyết định dựa trên 定格 (định mức) của mạchalone, mà phải nắm bắt các điều kiện được chỉ định trong đề bài, bao gồm 遮断器 (cắt điện) loại gì, tiết diện 電線 (dây dẫn), có hay không 専用負荷 (tải chuyên dụng), v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "幹線・分岐回路と保護"
+ },
+ "outlet-rating": {
+  "title": "Định mức của ổ cắm (コンセント)",
+  "body": "Ổ cắm (コンセント) có điện áp sử dụng và dòng điện định mức, cần dùng loại phù hợp với mạch và phụ tải kết nối. Tùy theo loại mạch phân nhánh (分岐回路) mà định mức có thể lắp đặt được được quy định riêng. Trong mạch dùng cầu dao tự động 20A (配線用遮断器), có trường hợp được phép dùng ổ cắm 15A, do đó con số của cầu dao và ổ cắm không phải lúc nào cũng giống nhau.\n\nTrong thiết kế mạch dây (配線設計), cần xem xét dây dẫn điện (電線), ổ cắm và máy cắt quá dòng (過電流遮断器) như một thể thống nhất. Không quyết định chỉ dựa trên định mức của mạch, mà phải nắm bắt các điều kiện được chỉ định trong đề bài như loại cầu dao, đường kính dây dẫn, có hay không phụ tải chuyên dụng (専用負荷), v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "幹線・分岐回路と保護"
+ },
+ "motor-feeder": {
+  "title": "【Tiêu đề】",
+  "body": "線 nguồn chính bao gồm động cơ điện (電動機を含む幹線)\n【Nội dung】\nĐộng cơ điện (電動機) khi khởi động sẽ có dòng điện lớn chảy qua, do đó việc lựa chọn dây nguồn chính (幹線) và máy cắt (遮断器) có những điều kiện đặc thù riêng của động cơ điện. Cần phân biệt và tổng hợp riêng dòng điện động cơ điện và dòng điện của các tải khác. Lần lượt áp dụng các hệ số và điều kiện phán định đã cho trong đề bài, không quyết định dung lượng máy cắt chỉ dựa trên dòng điện vận hành thông thường.\nTrong thiết kế mạch dây, cần xem xét dây dẫn điện (電線), phích cắm (コンセント), và máy cắt quá dòng (過電流遮断器) như một thể thống nhất. Không quyết định chỉ dựa trên định mức của mạch, mà phải nắm bắt các điều kiện được chỉ định trong câu hỏi như loại máy cắt, tiết diện dây dẫn, sự hiện diện của tải chuyên dụng, v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "幹線・分岐回路と保護"
+ },
+ "demand": {
+  "title": "【Tiêu đề】",
+  "body": "需要率 (tỷ lệ nhu cầu) và 不等率 (tỷ lệ bất đẳng)\n【Nội dung】\n需要率 (tỷ lệ nhu cầu) là tỷ lệ của 最大需要電力 (công suất nhu cầu cực đại) so với 設備容量 (dung lượng thiết bị), phản ánh việc không phải tất cả thiết bị đều hoạt động đồng thời ở tải cực đại. 不等率 (tỷ lệ bất đẳng) là phép chia tổng công suất nhu cầu cực đại của từng tải cho công suất nhu cầu cực đại tổng hợp. Không đảo ngược tử số và mẫu số trong định nghĩa, và chuyển 需要率 (tỷ lệ nhu cầu) biểu thị theo % sang số thập phân rồi mới tính toán.\nTrong thiết kế 配線 (đường dây), cần xem xét 電線 (dây dẫn), コンセント (ổ cắm), 過電流遮断器 (cầu dao chống quá dòng) như một thể thống nhất. Không quyết định chỉ dựa trên 定格 (định mức) của mạch, mà phải nắm bắt các điều kiện được chỉ định trong đề bài như loại cầu dao, tiết diện dây dẫn, sự hiện hữu của tải chuyên dụng, v.v.",
+  "subject": "配電理論及び配線設計",
+  "chapter": "幹線・分岐回路と保護"
+ },
+ "dedicated": {
+  "title": "【Tiêu đề】",
+  "body": "専用回路 (mạch riêng biệt) と 分電盤 (bảng phân phối điện)\n# 【Nội dung】\n大きな電力を使う機器は 専用回路 (mạch riêng biệt) で給電し、ほかの負荷と同じ回路へ集中させないよう計画する。分電盤では 主幹 (cầu dao tổng)、分岐遮断器 (cầu dao nhánh)、中性線端子 (đầu cực dây trung tính)、接地端子 (đầu cực nối đất) の役割を区別する。回路数と負荷の配置を照合し、100V用器具 (thiết bị dùng 100V) を200V回路につながないことも確認する。\n配線設計では 電線 (dây dẫn)、コンセント (ổ cắm)、過電流遮断器 (cầu dao chống quá dòng) を一体として考える。回路の定格だけで決めず、遮断器の種類、電線の太さ、専用負荷の有無など、設問で指定された条件を拾う。",
+  "subject": "配電理論及び配線設計",
+  "chapter": "幹線・分岐回路と保護"
+ },
+ "motor": {
+  "title": "【Tiêu đề】",
+  "body": "三相誘導電動機 (động cơ cảm ứng ba pha)\n# 【Nội dung】\n三相誘導電動機 (động cơ cảm ứng ba pha) là thiết bị dùng 回転磁界 (từ trường quay) để làm quay 回転子 (rotor), được sử dụng cho bơm và quạt thông gió. Tốc độ đồng bộ được tính theo công thức 120f/p, còn tốc độ quay thực tế thường thấp hơn một chút so với giá trị đó. Nếu đổi vị trí 2 trong 3 dây nguồn thì chiều quay sẽ đảo ngược. Việc thay đổi đấu dây cực (端子) phải thực hiện trong trạng thái mất điện.\nKhông chỉ ghi nhớ tên gọi thiết bị mà cần phân loại rõ: thiết bị phát hiện cái gì, đóng cắt cái gì, và ngăn ngừa sự cố nào. Ngay cả những thiết bị có hình dạng bên ngoài tương tự nhau thì chức năng vẫn khác nhau, vì vậy trên ảnh chụp cần dựa vào cực đấu dây (端子), ký hiệu hiển thị và bộ phận thao tác để nhận dạng.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電気機器と配線器具"
+ },
+ "transformer": {
+  "title": "Tỉ số biến áp của máy biến áp (変圧器)",
+  "body": "Máy biến áp (変圧器) là thiết bị dùng để thay đổi điện áp xoay chiều. Ở máy biến áp lý tưởng (理想変圧器), tỉ số điện áp bằng với tỉ số vòng dây (巻数比). Nếu số vòng dây sơ cấp (一次巻数) gấp đôi số vòng dây thứ cấp (二次巻数) thì điện áp thứ cấp (二次電圧) sẽ bằng một nửa điện áp sơ cấp (一次電圧). Bỏ qua tổn hao (損失), công suất điện ở phía sơ cấp và thứ cấp bằng nhau, do đó tỉ số dòng điện (電流比) là nghịch đảo của tỉ số điện áp. Máy biến áp không được sử dụng trong trường hợp cho dòng điện một chiều (直流) trực tiếp vào.\nKhông chỉ ghi nhớ tên gọi thiết bị, cần hệ thống hóa việc xác định thiết bị đó phát hiện cái gì, đóng/cắt cái gì, và ngăn ngừa sự cố nào. Ngay cả những thiết bị có hình dạng bên ngoài (外観) tương tự nhau vẫn có chức năng khác nhau, vì vậy trên ảnh chụp cần phân biệt bằng cách dựa vào các đầu cực (端子), ký hiệu hiển thị (表示), và bộ phận vận hành (操作部) làm cứ liệu.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電気機器と配線器具"
+ },
+ "lighting": {
+  "title": "# 【タイトル】\nThiết bị chiếu sáng và nguồn sáng\n\n#",
+  "body": "LED, 蛍光ランプ (đèn huỳnh quang), 白熱電球 (bóng đèn sợi đốt) có nguyên lý phát sáng và mạch điểm đèn (点灯回路) khác nhau. Một số thiết bị LED có bộ nguồn (電源装置), cần kiểm tra sự tương thích với bộ điều quang (調光器). Phân biệt quang thông (光束) đo bằng lm, độ chiếu sáng (照度) đo bằng lx, và điện năng tiêu thụ (消費電力) đo bằng W. Khi lựa chọn thiết bị, ngoài nguồn sáng còn cần xem xét điện áp định mức (定格電圧) và môi trường lắp đặt.\n\nKhông chỉ ghi nhớ tên thiết bị, cần sắp xếp rõ thiết bị phát hiện cái gì, đóng cắt cái gì, và ngăn ngừa sự cố nào. Ngay cả những thiết bị có hình dáng bên ngoài tương tự nhau thì chức năng cũng khác nhau, do đó trên hình ảnh cần dựa vào terminal (端子), ký hiệu hiển thị, và bộ phận thao tác để phân biệt.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電気機器と配線器具"
+ },
+ "mccb": {
+  "title": "配線用遮断器 (cầu dao tự động dùng cho đường dây)",
+  "body": "配線用遮断器 (cầu dao tự động dùng cho đường dây) có chức năng cắt dòng điện quá tải do quá tải (過負荷) hoặc ngắn mạch (短絡) gây ra, bảo vệ đường dây dẫn điện. Các ký hiệu như 2P1E, 2P2E thể hiện số cực (極数) và số phần tử bảo vệ (素子数), trong đó chỉ số cực biểu thị số cực đóng/cắt mạch và số cực dùng để phát hiện dòng quá tải. Tùy thuộc vào mạch có bao gồm dây trung tính (中性線) hay cả hai dây đều là dây pha (電圧線) mà chọn loại phù hợp.\nKhông chỉ ghi nhớ tên thiết bị, cần hệ thống hóa: thiết bị phát hiện cái gì, đóng/cắt cái gì, và ngăn ngừa sự cố nào. Vì các thiết bị có ngoại hình tương tự nhau nhưng chức năng khác nhau, khi quan sát qua hình ảnh, hãy dựa vào端子 (đầu cực), ký hiệu trên thân, và bộ phận thao tác để phân biệt.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電気機器と配線器具"
+ },
+ "elcb": {
+  "title": "漏電遮断器 (EARTH Leakage Circuit Interrupter)",
+  "body": "漏電遮断器は行きと帰りの電流の差などから漏電を検出して回路を遮断する。定格感度電流mAと動作時間を確認する。過電流保護機能を持つものと持たないものがあるため、漏電遮断器なら短絡保護もできると一律に考えない。テストボタンは動作確認用である。\n機器の名称だけでなく、何を検出し、何を開閉し、どの事故を防ぐものかを整理する。外観が似た器具でも機能が異なるため、写真では端子、表示、操作部を手掛かりに判別する。\n---\n**Bản dịch:**\n漏電遮断器 (máy cắt rò điện) phát hiện rò điện dựa trên sự chênh lệch giữa dòng điện chiều đi và dòng điện chiều về, rồi cắt mạch. Cần kiểm tra dòng định mức nhạy (定格感度電流) tính bằng mA và thời gian tác động. Có loại có chức năng bảo vệ quá dòng và có loại không có, nên không thể đồng loạt cho rằng cứ là 漏電遮断器 thì cũng bảo vệ được ngắn mạch. Nút test dùng để kiểm tra xác nhận hoạt động.\nKhông chỉ ghi nhớ tên thiết bị, cần hệ thống hóa: thiết bị phát hiện cái gì, đóng cắt cái gì, và ngăn ngừa sự cố nào. Ngay cả những thiết bị có hình thức bên ngoài tương tự nhau thì chức năng vẫn khác nhau, vì vậy trên ảnh chụp cần dựa vào端子 (đầu cực), ký hiệu hiển thị, và bộ phận thao tác để phân biệt.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電気機器と配線器具"
+ },
+ "switch-outlet": {
+  "title": "スイッチとコンセント (Công tắc và Ổ cắm)",
+  "body": "Công tắc (スイッチ) đóng mở dòng điện tải (負荷電流), còn ổ cắm (コンセント) cung cấp nguồn điện thông qua phích cắm (プラグ). Các loại công tắc gồm 片切 (công tắc đơn), 3路 (công tắc ba đường), 4路 (công tắc bốn đường) có cấu tạo tiếp điểm (接点構成) khác nhau. Ổ cắm có cực nối đất (接地極付きコンセント) và ổ cắm có端子 nối đất (接地端子付きコンセント) cũng cần đọc tách biệt theo từng chức năng. Nhận biết bằng cách kết hợp các thông số 定格電圧 (điện định mức), 定格電流 (dòng định mức) và ký hiệu nối đất (接地).\nKhông chỉ ghi nhớ tên thiết bị, cần sắp xếp rõ thiết bị đó phát hiện cái gì, đóng mở cái gì, và ngăn ngừa sự cố nào. Vì các thiết bị có hình dạng bên ngoài tương tự nhau nhưng chức năng khác nhau, trên ảnh chụp cần dựa vào端子 (chân端子), ký hiệu hiển thị (表示), và bộ phận thao tác (操作部) để phân biệt.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電気機器と配線器具"
+ },
+ "vvf": {
+  "title": "VVF Cable (cáp VVF)",
+  "body": "VVF là loại 平形のビニル絶縁ビニルシースケーブル (cáp cách điện PVC vỏ PVC dạng dẹt), thường được sử dụng cho 低圧屋内配線 (điện trong nhà điện áp thấp). Phần 絶縁被覆 (lớp cách điện) là phần bọc quanh từng 心線 (lõi dây), còn シース (vỏ bọc) là phần bao phủ toàn bộ bên ngoài. Các số 1.6mm và 2.0mm biểu thị đường kính dẫn suất (導体) đơn dây thông thường, còn 2心・3心 (2 lõi / 3 lõi) biểu thị số lượng lõi. Khi剥く (bóc) lớp 被覆 (vỏ bọc), cần chú ý không làm xước 導体 (dẫn suất).\nVề 材料 (vật liệu), phải chọn loại phù hợp với vị trí sử dụng và phương pháp thi công. Không chỉ học thuộc các 略号 (ký hiệu viết tắt) một cách máy móc, mà nên phân loại thành: nhóm bảo vệ 導体 (dẫn suất), nhóm 電線を接続する (nối dây điện), và nhóm 配管を支持する (hỗ trợ ống dẫn). Cách phân loại này giúp dễ dàng giải quyết dạng bài 写真問題 (câu hỏi hình ảnh).",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電線・管・接続材料"
+ },
+ "iv": {
+  "title": "IV電線 (điện dây cách điện IV) và 絶縁電線 (dây dẫn cách điện)",
+  "body": "IV電線 (dây điện cách điện IV) là 600Vビニル絶縁電線 (dây dẫn cách điện vinyl 600V), thường được sử dụng bằng cách luồn vào 管 (ống) hoặc lớp bảo vệ thích hợp. Không có 外装シース (vỏ bọc ngoài) giống như cable (cáp). Cần phân biệt giữa ký hiệu mm của 単線 (dây đơn) và ký hiệu mm² của より線 (dây dẫn nhiều sợi) để chọn đúng 許容電流表 (bảng dòng điện cho phép). Không nên quyết định chức năng chỉ dựa trên màu sắc của dây điện mà phải kiểm tra điểm đấu nối qua 端末表示 (ký hiệu ở đầu dây) hoặc 回路図 (sơ đồ mạch).\nVề vật liệu, cần chọn loại phù hợp với vị trí sử dụng và phương pháp thi công. Không chỉ học thuộc lòng các 略号 (ký hiệu viết tắt) một cách máy móc, mà hãy phân loại thành: nhóm bảo vệ dẫn thể (導体), nhóm kết nối dây điện (電線), và nhóm đỡ ống dẫn (配管) — thì sẽ dễ dàng giải quyết các câu hỏi dạng hình ảnh (写真問題) hơn.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電線・管・接続材料"
+ },
+ "metal-conduit": {
+  "title": "# 【タイトル】\n金属管と附属品 (Ống kim loại và phụ kiện đi kèm)\n\n#",
+  "body": "金属管 (ống kim loại) có vai trò bảo vệ dây dẫn điện (電線) về mặt cơ học. カップリング (copppling – ống nối ống) dùng để nối ống với ống, コネクタ (connector – đầu nối) dùng để nối ống với hộp (ボックス) và các thiết bị khác. ロックナット (locknut – đai ốc khóa) và ブッシング (bushing – vòng cách dây) liên quan đến việc cố định và bảo vệ dây dẫn điện. ねじなし電線管の接続器具 (phụ kiện nối ống điện không ren) và ねじ付き管用器具 (phụ kiện dùng cho ống có ren) cần phân biệt dựa trên phương pháp cố định và hình dạng bên ngoài.\n\nVề vật liệu, cần chọn loại phù hợp với vị trí sử dụng và phương pháp thi công. Không chỉ học thuộc các ký hiệu viết tắt (略号) bằng cách nhớ máy móc, nếu chia thành ba nhóm: nhóm bảo vệ dây dẫn (導体), nhóm nối dây điện, và nhóm đỡ hệ thống ống, thì sẽ dễ dàng giải quyết các câu hỏi dạng hình ảnh (写真問題) hơn.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電線・管・接続材料"
+ },
+ "plastic-conduit": {
+  "title": "ống nhựa tổng hợp (合成樹脂管)",
+  "body": "Ống điện nhựa PVC cứng (硬質ポリ塩化ビニル電線管), ống PF (合成樹脂製可とう電線管 – ống luồn dây điện bằng nhựa tổng hợp có độ mềm dẻo), ống CD (硬質ビニル電線管 – ống điện nhựa PVC cứng) có tính chất và điều kiện sử dụng khác nhau. Ống PF là một loại ống luồn dây điện bằng nhựa tổng hợp có độ mềm dẻo, ống CD chủ yếu được dùng trong điều kiện chôn trong bê tông. Không phán đoán chỉ bằng màu sắc mà phải xem ký hiệu ghi trên ống và cấu trúc của ống. Lựa chọn phương pháp thi công tùy theo điều kiện như lộ thiên (露出 – lắp đặt lộ ra ngoài), chôn ngầm (埋設 – chôn dưới đất), ẩm ướt (湿気) v.v.\nVật liệu phải được chọn phù hợp với vị trí sử dụng và phương pháp thi công. Không chỉ học thuộc lòng các ký hiệu viết tắt, mà hãy phân loại thành: loại bảo vệ dẫn điện (導体 – dây dẫn), loại đấu nối dây điện (電線), loại đỡ hệ thống ống (配管 – ống dẫn) thì sẽ dễ phán đoán các câu hỏi dạng hình ảnh.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電線・管・接続材料"
+ },
+ "connectors": {
+  "title": "Ring Sleeve (vòng ống ép) và Cắm형 Connector (connector dạng cắm)",
+  "body": "Ring Sleeve (vòng ống ép) là phương pháp đưa dây dẫn điện phù hợp (適合する電線) vào bên trong, rồi dùng dụng cụ chuyên dụng (指定工具) để ép chặt (圧着) nhằm tạo mối nối. Connector dạng cắm (差込形コネクタ) thì剥去 lớp cách điện (被覆) một đoạn đúng bằng chiều dài quy định, sau đó cắm dây đơn (単線) phù hợp vào cho đến tận đáy. Cả hai đều bị giới hạn về vật liệu dây dẫn (電線の材質), đường kính (太さ), và số lượng sợi dây (本数). Cần phân biệt rõ giữa việc \"vừa khít khi nhìn bằng mắt\" và \"đạt định mức cho phép sử dụng\" (定格上使える).\nVề vật tư, phải chọn loại phù hợp với vị trí sử dụng và phương pháp thi công. Thay vì học thuộc lòng các ký hiệu viết tắt (略号) một cách máy móc, hãy phân loại theo chức năng: nhóm bảo vệ dẫn điện (導体を保護するもの), nhóm nối dây dẫn (電線を接続するもの), nhóm đỡ ống dẫn (配管を支持するもの). Cách phân loại này giúp dễ dàng giải quyết các câu hỏi dạng hình ảnh (写真問題) trong kỳ thi.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電線・管・接続材料"
+ },
+ "boxes": {
+  "title": "【Tiêu đề】",
+  "body": "Hộp và vật liệu phụ trợ\n# 【Nội dung】\nアウトレットボックス (hộp nối chờ) và ジョイントボックス (hộp nối ống) được sử dụng để chứa các phần nối dây. サドル (yên đỡ ống) dùng để đỡ ống hoặc cáp, còn ステップル (ghim cố định) được dùng để cố định cáp phù hợp. Dựa vào hình dạng hộp, vị trí lỗ bắt vít và có hay không có nắp đậy để xác định công dụng. Việc giữ cho điểm nối được che kín nhưng vẫn không trở nên khó kiểm tra cũng là điều quan trọng.\nVề vật liệu, cần chọn loại phù hợp với vị trí sử dụng và phương pháp thi công. Không chỉ học thuộc lòng các ký hiệu viết tắt, nếu phân loại thành nhóm vật liệu bảo vệ dây dẫn, nhóm vật liệu nối dây điện, và nhóm vật liệu đỡ ống thì sẽ dễ giải quyết các câu hỏi dạng hình ảnh hơn.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "電線・管・接続材料"
+ },
+ "stripper": {
+  "title": "【Tiêu đề】",
+  "body": "ワイヤストリッパ (kéo tuốt dây) và ケーブルストリッパ (kéo tuốt cáp)\n【Nội dung】\nワイヤストリッパ (kéo tuốt dây) dùng để loại bỏ 絶縁被覆 (lớp vỏ cách điện) của 電線 (dây dẫn điện), còn ケーブルストリッパ (kéo tuốt cáp) dùng để loại bỏ シース (vỏ bọc) v.v. Cần kiểm tra độ dày dây dẫn và loại cáp tương ứng rồi mới sử dụng. Nếu cài đặt lưỡi dao không phù hợp, sẽ gây trầy xước 導体 (dẫn thể), dẫn đến 折損 (gãy đứt) hoặc 接触不良 (tiếp xúc kém) về sau. Phải tương ứng đúng tên công cụ với phần cần loại bỏ.\nCác bài tập về dụng cụ yêu cầu tương ứng đối tượng gia công với nội dung thao tác. Phân biệt 切断 (cắt), 被覆除去 (bóc vỏ cách điện), 曲げ (uốn), 穴あけ (khoan lỗ), ねじ切り (tarô/ren), 圧着 (ép cos). Đối với 測定器 (dụng cụ đo), cần nhớ trước lượng đo được và phương pháp kết nối.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "工具と測定器の識別"
+ },
+ "crimper": {
+  "title": "圧着工具 (dụng cụ ép cos)",
+  "body": "リングスリーブ用圧着工具 (dụng cụ ép cos cho ống bọc ring) là dụng cụ ép cos bằng die (khuôn ép) phù hợp với kích thước ống bọc và cấu trúc dây dẫn điện cần nối. Các ký hiệu khắc trên dụng cụ như ○・小・中・大 (nhỏ・trung・lớn) cần được ghi nhớ cùng với điều kiện sử dụng. Dụng cụ này có công dụng khác với dụng cụ dùng cho 絶縁被覆付き圧着端子 (cos có lớp cách điện), do đó không chỉ dựa vào màu cán mà còn phải kiểm tra ký hiệu trên dụng cụ và phạm vi tương thích.\n\nBài tập về dụng cụ là xác định sự tương ứng giữa đối tượng gia công và nội dung thao tác. Cần phân biệt 切断 (cắt), 被覆除去 (bóc lớp cách điện), 曲げ (uốn), 穴あけ (khoan lỗ), ねじ切り (ta ren) và 圧着 (ép cos). Đối với các thiết bị đo, cần nhớ trước những đại lượng đo được và phương pháp kết nối.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "工具と測定器の識別"
+ },
+ "pipe-tools": {
+  "title": "リーマ (dao nong ba)・パイプベンダ (máy uốn ống)・ねじ切り器 (máy taro ren)",
+  "body": "リーマ (dao nong ba) dùng để loại bỏ phần ba (giò) ở mặt trong của ống đã cắt, パイプベンダ (máy uốn ống) dùng để uốn ống kim loại, ねじ切り器 (máy taro ren) dùng để gia công ren ở đầu ống. Nếu để lại phần ba có thể làm trầy xước lớp bọc dây điện. Trong ảnh, khi quan sát hình dạng của lưỡi dao và bộ phận giữ ống, ta dễ phân biệt được sự khác biệt với dụng cụ cắt hoặc dụng cụ khoan lỗ.\n\nVấn đề về dụng cụ là phải tương thích giữa đối tượng gia công và nội dung công việc. Phân biệt rõ: 切断 (cắt), 被覆除去 (bóc lớp bọc), 曲げ (uốn), 穴あけ (khoan lỗ), ねじ切り (taro ren), 圧着 (ép cos). Đối với thiết bị đo, cần nhớ trước lượng đo được và phương pháp kết nối.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "工具と測定器の識別"
+ },
+ "drill-tools": {
+  "title": "【Tiêu đề】",
+  "body": "Dụng cụ khoan lỗ (穴あけ工具) và dụng cụ luồn dây (通線工具)\n【Nội dung】\nホルソ (khoan lỗ trục vít) dùng để khoan các lỗ tròn lớn, ノックアウトパン치 (đục lỗ rời) dùng để đục lỗ trên các tấm thép của bảng phân phối (盤) và các loại tương tự. フィッシュテープ (băng luồn dây) được dùng cho công việc luồn dây dẫn điện (電線) vào bên trong ống. Ngay cả khi hình dạng bên ngoài có vẻ tương tự nhau, dụng cụ dùng để cắt gọt vật liệu và dụng cụ dùng để kéo luồn có công dụng khác nhau. Phải giải thích được bằng lời về vật liệu gia công và công đoạn thi công tương ứng.\nCác bài tập về dụng cụ là gắn đối tượng gia công với nội dung thi công cho đúng. Phân biệt 切断 (cắt), 被覆除去 (bóc vỏ cách điện), 曲げ (uốn), 穴あけ (khoan lỗ), ねじ切り (taroa ren), 圧着 (ép cos). Đối với thiết bị đo, nhớ trước các đại lượng đo được và phương thức đấu nối.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "工具と測定器の識別"
+ },
+ "meters": {
+  "title": "電圧計 (volt kế)・電流計 (ampe kế)・抵抗計 (ome kế)",
+  "body": "電圧計 (volt kế) đấu song song với điểm cần đo, 電流計 (ampe kế) đấu nối tiếp trong mạch. 抵抗計 (ome kế) dùng để đo đối tượng đã ngắt điện, không đấu nối vào mạch đang có điện. Ở đa năng kế, để chuyển đổi dải đo và cực đo, không đấu song song với nguồn điện khi vẫn để nguyên cực đo dòng điện. Liên kết ký hiệu dụng cụ đo với đối tượng đo tương ứng.\nBài tập về dụng cụ: xác định mối tương ứng giữa đối tượng gia công và nội dung thao tác. Phân biệt 切断 (cắt), 被覆除去 (bóc vỏ cách điện), 曲げ (uốn), 穴あけ (khoan), ねじ切り (tarau ren), 圧着 (ép cos). Đối với dụng cụ đo, nhớ trước đại lượng đo được và phương pháp đấu nối.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "工具と測定器の識別"
+ },
+ "clamp": {
+  "title": "クランプ形電流計 (Ampe kìm / đồng hồ đo dòng điện dạng kìm)",
+  "body": "クランプ形電流計 (đồng hồ đo dòng điện dạng kìm) có thể đo dòng điện mà không cần cắt rời dây dẫn. Khi đo phụ tải 전流 (dòng tải), về nguyên tắc phải kẹp một dây dẫn đơn lẻ; nếu kẹp cả dây về và dây đi (往復線 (cặp dây dẫn một chiều)) lại với nhau thì từ trường sẽ triệt tiêu nhau. Trong đo 漏れ電流 (dòng điện rò), tùy theo mục đích mà có phương pháp kẹp tất cả các dây dẫn của mạch lại với nhau. Cần xác nhận mục đích đo và số dây dẫn cần kẹp.\n\nVấn đề về dụng cụ là phải tương ứng giữa đối tượng gia công và nội dung công việc. Phân biệt 切断 (cắt), 被覆除去 (bóc lớp cách điện), 曲げ (uốn), 穴あけ (khoan), ねじ切り (tao ren), 圧着 (ép cos/ép nối), và đối với thiết bị đo thì học trước các đại lượng đo được cùng phương pháp kết nối.",
+  "subject": "電気機器、配線器具並びに電気工事用の材料及び工具",
+  "chapter": "工具と測定器の識別"
+ },
+ "splice": {
+  "title": "Điều kiện cơ bản của việc nối dây dẫn điện",
+  "body": "部的分 (bộ phận nối) được thi công sao cho không làm tăng điện trở, không bị lỏng trong quá trình sử dụng thông thường, và duy trì được hiệu năng cách điện cần thiết. Ngoài ra, nếu sợi dây dẫn bị đứt hoặc dây đơn bị trầy sâu sẽ làm suy giảm độ bền và hiệu năng dẫn điện. Chỉ xoắn dây dẫn lại với nhau chưa thể gọi là một mối nối thích đáng. Cần biết sử dụng đúng loại connector (cổ nối) hoặc phương pháp ép bấm (圧着) được chỉ định cho từng trường hợp.\nPhương pháp thi công được đánh giá trên cả hai phương diện: tính năng điện của mối nối và độ chắc chắn về mặt cơ học. Không chỉ kiểm tra kích thước trên bản vẽ, mà còn lần lượt xác nhận tình trạng lớp bọc cách điện, độ siết chặt, phần dẫn thể lộ ra, và có hay không có lớp bảo vệ.",
+  "subject": "電気工事の施工方法",
+  "chapter": "電線接続と器具取付け"
+ },
+ "sleeve-size": {
+  "title": "# 【タイトル】\nSelection of Ring Sleeve (링슬리브 / vòng ép đầu dây)\n\n#",
+  "body": "Kích thước của ring sleeve được lựa chọn bằng cách kết hợp đường kính và số lượng dây dẫn (電線) cần nối. Ví dụ như 2 sợi dây đơn (単線) đường kính 1.6 mm, cần kiểm tra các tổ hợp điển hình và dấu ép (圧着刻印) qua bảng tra. Sleeve quá lớn hoặc quá nhỏ đều không tạo ra mối ép (圧着) phù hợp. Việc xác định kích thước và việc xác định dấu trên die (ダイス) được tiến hành tách biệt nhau.\n\nPhương pháp thi công được đánh giá trên cả hai mặt: tính năng điện (電気的性能) và độ chắc chắn cơ học (機械的な確実さ) của mối nối. Không chỉ dựa vào kích thước trên bản vẽ (図面), mà cần lần lượt kiểm tra tình trạng lớp cách điện (被覆), độ siết chặt (締付け), phần dẫn thể (導体) lộ ra, và có hay không lớp bảo vệ (保護).",
+  "subject": "電気工事の施工方法",
+  "chapter": "電線接続と器具取付け"
+ },
+ "terminal": {
+  "title": "Kết nối vào cực vít (ねじ端子)",
+  "body": "Vào cực vít (ねじ端子), phải lắp đặt dẫn điện tử (導体) theo đúng hướng và chiều dài quy định, siết chặt một cách chắc chắn. Khi tạo vòng dây (輪作り), phải theo chiều xiết của vít, không để kẹp phải lớp cách điện (被覆) hoặc để dẫn điện tử lộ ra quá mức. Khi nối thêm dây, phải xử lý sao cho phù hợp với cấu tạo của cực, ngăn chặn các sợi dây riêng lẻ (素線) nhô ra ngoài.\n\nPhương pháp thi công được đánh giá trên cả hai mặt: tính năng điện và độ chắc chắn cơ học của mối nối. Không chỉ kiểm tra kích thước trên bản vẽ, mà còn lần lượt xác nhận tình trạng lớp cách điện, độ siết chặt, phần dẫn điện tử lộ ra, và có hay không lớp bảo vệ.",
+  "subject": "電気工事の施工方法",
+  "chapter": "電線接続と器具取付け"
+ },
+ "polarity": {
+  "title": "極性 (dực tính / cực tính) と器具端子 (cụ tử cụ / terminal thiết bị)",
+  "body": "接地側電線 (điện dây phía đất / dây pha) へ指定端子 (chỉ định 단자 / terminal chỉ định) へ接続する器具では、Wなどの端子表示を確認する。ランプレセプタクル (ổ cắm đèn / lamp socket / lamp holder) は受金ねじ部 (thụ kim 나사부 / phần vít tiếp xúc) へ接地側、中心接触片 (tâm tiếp xúc phiến / tiếp điểm trung tâm) へ非接地側を接続する。片切スイッチ (công tắc đơn / công tắc một cực) は非接地側に設ける。電線の色を手掛かりにしつつ、器具の構造と端子表示で確かめる。\n\n施工方法は接続の電気的性能と機械的な確実さの両面で判断する。図面の寸法だけでなく、被覆の状態、締付け、露出した導体、保護の有無を順に確認する。",
+  "subject": "電気工事の施工方法",
+  "chapter": "電線接続と器具取付け"
+ },
+ "cord": {
+  "title": "コード (dây điện mềm) とキャブタイヤケーブル (cáp bọc vải)",
+  "body": "コードやキャブタイヤケーブルは柔軟性があり、移動機器への接続などに用いるが、適用条件は種類により異なる。器具への引込口には張力止め (thiết bị chống kéo căng) や保護を設け、端子へ直接引張力がかからないようにする。コードを通常の固定配線用電線と同じ感覚で使わない。\n\n施工方法は接続の電気的性能と機械的な確実さの両面で判断する。図面の寸法だけでなく、被覆の状態、締付け、露出した導体、保護の有無を順に確認する。",
+  "subject": "電気工事の施工方法",
+  "chapter": "電線接続と器具取付け"
+ },
+ "waterproof": {
+  "title": "器具 ở ngoài trời và nơi ẩm ướt (屋外・湿気のある場所の器具)",
+  "body": "Ở ngoài trời hoặc nơi có hơi nước, cần kiểm tra khả năng chống mưa・chống nước (防雨・防水性能) và phương pháp lắp đặt của thiết bị. Chỉ có vỏ ngoài (外箱) thôi chưa chắc đã chống nước, mà còn cần thi công cả cổng vào dây dẫn (電線の引込口) và nắp đậy. Tránh lắp đặt theo hướng dễ tích nước và tránh các mối nối mà lớp vỏ bọc (被覆) chịu lực quá mức. Trong câu hỏi, cần đối chiếu điều kiện địa điểm với thông số kỹ thuật của thiết bị.\n\nPhương pháp thi công được đánh giá trên cả hai phương diện: tính năng điện của mối nối và độ chắc chắn về mặt cơ học. Không chỉ dựa vào kích thước trên bản vẽ, mà cần kiểm tra lần lượt tình trạng lớp vỏ bọc, độ siết chặt (締付け), phần dẫn thể lộ ra (露出した導体) và có hay không lớp bảo vệ.",
+  "subject": "電気工事の施工方法",
+  "chapter": "電線接続と器具取付け"
+ },
+ "cable-work": {
+  "title": "# 【タイトル】\nケーブル工事 (Công trình cáp)\n\n#",
+  "body": "ケーブル工事では適合するケーブルを支持し、損傷を受けるおそれがある箇所を保護する。曲げ半径 (bán kính uốn) や支持間隔 (khoảng cách đỡ) は種類と施設条件に応じて確認する。接続部は適切なボックスなどへ収め、ケーブルを強く押しつぶす支持をしない。シース (vỏ bọc) の保護機能を損なわない施工が基本である。\n\n工事方法を選ぶときは、露出 (bố trí lộ thiên) か隠ぺい (bố trí ẩn) か、点検できるか、湿気や外力があるかを確認する。同じ材料でも施設場所によって使える方法が変わるため、条件を省いて覚えない。",
+  "subject": "電気工事の施工方法",
+  "chapter": "配線工事の種類と施工条件"
+ },
+ "metal-work": {
+  "title": "金属管工事 (thi công ống kim loại)",
+  "body": "Trong 金属管工事 (thi công ống kim loại), phải loại bỏ phần ba via ở đầu ống (管端のばり), tạo kết cấu không làm tổn thương dây dẫn điện rồi mới tiến hành xỏ dây (通線). Không nối dây dẫn điện bên trong ống, mà thực hiện nối tại vị trí thích hợp như hộp nối (ボックス). Việc nối giữa ống và hộp phải đảm bảo chắc chắn cả về mặt cơ học lẫn mặt điện, đồng thời thực hiện nối đất (接地) cần thiết. Cũng cần kiểm tra các biện pháp xử lý chống ẩm và chống ăn mòn.\n\nKhi chọn phương pháp thi công, cần xác nhận xem ống để lộ (露出) hay ống ẩn (隠ぺい), có thể kiểm tra được hay không, có độ ẩm hay ngoại lực tác động hay không. Vì cùng một loại vật liệu nhưng tùy theo vị trí lắp đặt mà phương pháp sử dụng thay đổi, nên không được học bỏ qua các điều kiện.",
+  "subject": "電気工事の施工方法",
+  "chapter": "配線工事の種類と施工条件"
+ },
+ "plastic-work": {
+  "title": "Công trình ống nhựa tổng hợp (合成樹脂管工事)",
+  "body": "Trong công trình ống nhựa tổng hợp (合成樹脂管工事), cần kết hợp đúng loại ống và phụ kiện (附属品) để đảm bảo việc nối và đỡ ống được chắc chắn. Đồng thời cũng phải lưu ý đến sự co giãn do biến đổi nhiệt độ, va đập, và ảnh hưởng của nguồn nhiệt. Điểm tương đồng giữa ống nhựa tổng hợp và ống kim loại (金属管) là không nối dây dẫn điện bên trong ống. Ống CD và ống PF có điều kiện sử dụng khác nhau, nên không thay thế lẫn nhau chỉ vì lý do có tính mềm dẻo (可とう性).\nKhi chọn phương pháp thi công, cần xác nhận xem ống được lắp lộ thiên (露出) hay lắp âm (隠ぺい), có thể kiểm tra được hay không, và có độ ẩm hay ngoại lực tác động hay không. Ngay cả khi cùng loại vật liệu, phương pháp sử dụng được phép thay đổi tùy theo vị trí lắp đặt, do đó không nên học thuộc mà bỏ qua các điều kiện.",
+  "subject": "電気工事の施工方法",
+  "chapter": "配線工事の種類と施工条件"
+ },
+ "flexible-work": {
+  "title": "金属可とう電線管工事 (thi công ống điện mềm bằng kim loại)",
+  "body": "金属可とう電線管 (ống điện mềm bằng kim loại) dễ uốn, được sử dụng để kết nối với thiết bị. Loại 種1 (thể loại 1) và 種2 (thể loại 2) khác nhau về cấu tạo và điều kiện vị trí sử dụng. Khi nối ống với nhau hoặc nối với ボックス (hộp đấu dây), phải sử dụng 附属品 (phụ kiện) phù hợp để đảm bảo 電気的連続性 (tính liên tục điện) cần thiết. Dù có tính mềm dẻo, không phải lúc nào cũng được phép uốn hoặc kéo không giới hạn.\n\nKhi chọn phương pháp thi công, cần xác nhận xem ống được 露出 (bố trí lộ thiên) hay 隠ぺい (đối âm tường), có thể kiểm tra được hay không, có độ ẩm hoặc ngoại lực tác động hay không. Cùng một vật liệu nhưng tùy theo vị trí lắp đặt mà phương pháp sử dụng thay đổi, do đó không nên học thuộc mà bỏ qua các điều kiện.",
+  "subject": "電気工事の施工方法",
+  "chapter": "配線工事の種類と施工条件"
+ },
+ "duct-work": {
+  "title": "【Tiêu đề】",
+  "body": "金属線ぴ (ống luồn kim loại) とダクト (rãnh ống dẫn dây)\n【Nội dung】\n金属線ぴ (ống luồn kim loại) やダクト (rãnh ống dẫn dây) là phương pháp配線 (đấu dây) dùng để chứa và bảo vệ電線 (dây dẫn điện), cần kiểm tra từng điều kiện収容 (chứa đựng) và cách xử lý接続部 (phần tiếp nối) của mỗi loại. 金属線ぴ1種 (ống luồn kim loại loại 1) và 金属線ぴ2種 (ống luồn kim loại loại 2) có尺寸 (kích thước) và構造 (cấu tạo) khác nhau. Nhồi quá nhiều dây sẽ cản trở放熱 (tản nhiệt) và bảo dưỡng. Cần kiểm tra đồng thời việc lắpふた (nắp),支持 (giá đỡ) và電気的接続 (kết nối điện) của các phần kim loại.\nKhi chọn工事方法 (phương pháp thi công), cần xác nhận xem là露出 (bố trí lộ thiên) hay隠ぺい (bố trí ẩn), có thể点検 (kiểm tra) được hay không, có độ ẩm hay外力 (ngoại lực) tác động hay không. Cùng một vật liệu nhưng tùy theo施設場所 (vị trí công trình) mà phương pháp sử dụng được phép thay đổi, do đó không học thuộc mà bỏ qua điều kiện.",
+  "subject": "電気工事の施工方法",
+  "chapter": "配線工事の種類と施工条件"
+ },
+ "fire-stop": {
+  "title": "Quan thông bộ (vị trí xuyên qua) và mối quan hệ với các thiết bị khác",
+  "body": "Tại các vị trí xuyên qua tường và sàn, thực hiện bảo vệ lớp bọc điện导线 (電線被覆 – dây dẫn có lớp cách điện) và xử lý chống cháy cần thiết. Đồng thời kiểm tra các điều kiện bảo vệ phần tiếp xúc với thân kim loại, và khoảng cách ly với ống dẫn khác cùng dây dẫn dòng điện yếu (弱電流電線 – dây tín hiệu, truyền thông). Việc có thể xuyên qua được và việc thi công hợp pháp là hai vấn đề khác nhau. Không bỏ qua kết cấu công trình, vị trí và thiết bị tiếp cận nêu trong đề bài.\nKhi chọn phương pháp thi công, cần xác nhận: lộ thiên (露出 – đi nổi) hay ẩn (隠ぺい – đi âm), có thể kiểm tra được hay không, có độ ẩm hay ngoại lực tác động hay không. Cùng một vật liệu nhưng tùy theo vị trí lắp đặt mà phương pháp sử dụng thay đổi, do đó không học thuộc mà bỏ qua các điều kiện.",
+  "subject": "電気工事の施工方法",
+  "chapter": "配線工事の種類と施工条件"
+ },
+ "d-earth": {
+  "title": "Công trình nối đất loại D (D種接地工事)",
+  "body": "Đối với vỏ kim loại bên ngoài của máy móc thiết bị (機械器具) có điện áp thấp từ 300V trở xuống, về nguyên tắc phải thực hiện công trình nối đất loại D (D種接地工事). Điện trở nối đất (接地抵抗) về nguyên tắc phải từ 100Ω trở xuống. Trường hợp có thiết bị tự động cắt nguồn trong vòng 0,5 giây khi xảy ra sự cố chạm đất (地絡), giới hạn được nới lỏng xuống 500Ω trở xuống — cần nhớ con số này kèm theo điều kiện áp dụng. Ngoài ra còn có các điều kiện được miễn thực hiện, nên cần kiểm tra điện áp và vị trí lắp đặt.\nNối đất là biện pháp nhằm ngăn chặn điện vị (電位) tăng cao nguy hiểm khi xảy ra rò rỉ điện (漏電). Cần kiểm tra điện áp của thiết bị, vị trí lắp đặt và điều kiện của thiết bị bảo vệ, không chỉ dựa vào giá trị điện trở nối đất để đánh giá mức độ an toàn.",
+  "subject": "電気工事の施工方法",
+  "chapter": "接地工事と感電防止"
+ },
+ "c-earth": {
+  "title": "C種接地工事 (thi công nối đất loại C)",
+  "body": "Vỏ kim loại của máy móc, thiết bị có điện áp thấp vượt quá 300V thì về nguyên tắc phải thực hiện C種接地工事 (thi công nối đất loại C). Điện trở nối đất (接地抵抗) về nguyên tắc phải từ 10Ω trở xuống. Có các điều kiện giảm nhẹ nhờ thiết bị tự động cắt mạch chạm đất (地絡自動遮断装置) quy định. Giới hạn giữa loại C và loại D là 300V, cần xác nhận rằng mức đúng bằng 300V được tính vào \"từ 300V trở xuống\".\n\nNối đất là biện pháp nhằm ngăn chặn điện vị tăng cao nguy hiểm khi xảy ra rò điện (漏電). Cần kiểm tra điện áp của thiết bị, vị trí lắp đặt và điều kiện của thiết bị bảo vệ, không chỉ dựa vào giá trị điện trở nối đất để phán đoán mức an toàn.",
+  "subject": "電気工事の施工方法",
+  "chapter": "接地工事と感電防止"
+ },
+ "earth-wire": {
+  "title": "【Tiêu đề】",
+  "body": "接地線 (dây nối đất) と 接地極 (cực nối đất)\n【Nội dung】\n接地線 (dây nối đất) phải được nối chắc chắn từ cực nối đất của thiết bị đến 接地極 (cực nối đất), đồng thời được bảo vệ khỏi đứt gãy và ăn mòn. Dây nối đất tiêu biểu của 種接地 (nối đất loại D) là dây đồng mềm có đường kính từ 1.6 mm trở lên, tuy nhiên đối với thiết bị di động và một số trường hợp khác có các điều kiện riêng. 接地極 (cực nối đất) cần tiếp xúc với đất để phát huy vai trò, nên chỉ đặt đơn giản kim loại lên mặt đất là chưa đủ.\nNối đất là biện pháp nhằm ngăn chặn sự tăng thế nguy hiểm khi xảy ra rò điện. Cần kiểm tra điện áp của thiết bị, vị trí lắp đặt và điều kiện của thiết bị bảo vệ, không chỉ dựa vào giá trị điện trở nối đất để phán đoán mức độ an toàn.",
+  "subject": "電気工事の施工方法",
+  "chapter": "接地工事と感電防止"
+ },
+ "earth-omit": {
+  "title": "接地工事 (thi công nối đất) の省略条件 (điều kiện miễn thi công nối đất)",
+  "body": "接地工事 có các điều kiện miễn thi công liên quan đến cấu trúc cách ly kép (二重絶縁構造) của thiết bị, điện áp và vị trí khô ráo. Không chỉ ghi nhớ một phần điều kiện rồi áp dụng cho tất cả các thiết bị. Đối với thiết bị có ký hiệu cách ly kép, không thực hiện cải tạo làm hỏng cấu trúc đó. Trong câu hỏi, lần lượt kiểm tra định mức (定格), điện áp đối đất (対地電圧), vị trí lắp đặt và phương thức bảo vệ (保護方式).\n\nNối đất là biện pháp nhằm ngăn chặn điện vị (電位) tăng cao nguy hiểm khi bị rò điện. Kiểm tra các điều kiện về điện áp của thiết bị, vị trí lắp đặt và thiết bị bảo vệ, không chỉ dựa vào giá trị điện trở nối đất (接地抵抗) để phán đoán mức an toàn.",
+  "subject": "電気工事の施工方法",
+  "chapter": "接地工事と感電防止"
+ },
+ "leak-protection": {
+  "title": "# 【タイトル】\n漏電遮断器 (machin cắt điện chống rò điện) và 接地 (nối đất) kết hợp\n\n#",
+  "body": "漏電遮断器 (machin cắt điện chống rò điện) phát hiện dòng rò điện rồi cắt mạch, còn 接地 (nối đất) nhằm ngăn mức điện thế tăng nguy hiểm ở vỏ ngoài và các bộ phận khác. Hai thiết bị này có chức năng khác nhau, nên khi đã lắp đặt 漏電遮断器 (machin cắt điện chống rò điện) thì không phải tất cả các điểm 接地 (nối đất) đều trở nên cần thiết nữa. Cần kiểm tra dòng điện nhạy (感度電流) và thời gian tác động (動作時間) của thiết bị bảo vệ, rồi chỉ áp dụng đúng những điều kiện bỏ qua hoặc giảm nhẹ được nêu trong đề bài.\n\n接地 (Nối đất) là biện pháp nhằm ngăn mức điện thế tăng nguy hiểm trong các trường hợp như khi có rò điện. Cần kiểm tra điện áp của thiết bị, vị trí lắp đặt và điều kiện của thiết bị bảo vệ, không chỉ dựa vào giá trị điện trở nối đất (接地抵抗) để phán đoán mức an toàn.",
+  "subject": "電気工事の施工方法",
+  "chapter": "接地工事と感電防止"
+ },
+ "shock": {
+  "title": "感電防止 (chống giật điện) と停電作業 (thi công khi mất điện)",
+  "body": "感電 (giật điện) の危険 (mức độ nguy hiểm) は人体に流れる電流、その経路、通電時間などで変わる。作業は停電を基本とし、開路 (cắt mạch)、誤投入防止 (chống đóng điện nhầm)、検電 (kiểm tra điện áp) を順に行う。濡れた手や足場では危険が増す。電源を切ったつもりでも別回路からの給電があり得るため、作業対象で無電圧 (voltage tự do / không có điện áp) を確かめる。\n\n接地 (nối đất) は漏電时などの危険な電位上昇を抑えるための措置である。機器の電圧、設置場所、保護装置の条件を確認し、接地抵抗 (điện trở nối đất) の数値だけで安全性を判断しない。",
+  "subject": "電気工事の施工方法",
+  "chapter": "接地工事と感電防止"
+ },
+ "visual": {
+  "title": "目視点検 (kiểm tra bằng mắt)",
+  "body": "目視点検 (kiểm tra bằng mắt) thì xác nhận các hạng mục như sự hư hỏng của 器具 (thiết bị điện), vết xước của 電線 (dây dẫn), độ lỏng hoặc quá nhiệt tại các mối nối, tình trạng của 接地線 (dây nối đất), và tính phù hợp của biển báo. Ngoài ra cũng kiểm tra xem môi trường sử dụng và phương pháp thi công có khớp với điều kiện thiết kế hay không. Vết cháy hoặc đổi màu là dấu hiệu gợi ý về tiếp xúc kém, nhưng ngay cả khi ngoại quan bình thường vẫn có thể tồn tại 絶縁不良 (hư hỏng cách điện) chẳng hạn.\nViệc kiểm tra được chia thành các hạng mục xác nhận bằng mắt và các hạng mục đo bằng thiết bị đo, đồng thời đối chiếu bản vẽ với hiện trạng để tiến hành. Không chỉ quyết định đạt hay không đạt dựa riêng giá trị đo mà còn ghi chép lại điều kiện đo, tình trạng của thiết bị đo, và điểm đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "点検と測定の基本"
+ },
+ "continuity": {
+  "title": "導通試験 (thử nghiệm thông mạch)",
+  "body": "導通試験 (thử nghiệm thông mạch) là thử nghiệm để xác nhận rằng dây dẫn và các phần nối đã được liên kết điện với nhau. Thực hiện đo lường trong trạng thái mất điện, và tách khỏi các mạch khác khi cần thiết. Chỉ có 導通 (thông mạch) thôi thì chưa thể bảo đảm được 許容電流 (dòng điện cho phép) và hiệu suất cách điện của phần nối. Đối chiếu bản vẽ để kiểm tra kết quả đo thay đổi như thế nào khi đóng mở switch (công tắc).\n\nChia việc kiểm tra thành hạng mục có thể xác nhận bằng mắt thường và hạng mục đo bằng thiết bị đo, sau đó tiến hành đối chiếu bản vẽ với hiện trạng thực tế. Không chỉ quyết định đạt hay không đạt dựa riêng giá trị đo, mà còn ghi lại điều kiện đo, tình trạng thiết bị đo, và điểm nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "点検と測定の基本"
+ },
+ "tester": {
+  "title": "Cách sử dụng 回路計 (đồng hồ đo điện)",
+  "body": "回路計 (đồng hồ đo điện) có thể đo 電圧 (điện áp), 電流 (dòng điện), 抵抗 (điện trở) v.v., nhưng ở mỗi lần đo cần chọn đúng レンジ (vùng đo) và 端子 (cực đo). 電圧 (Điện áp) chưa biết thì kiểm tra bắt đầu từ vùng đo cao phù hợp. Khi đo 抵抗 (điện trở), phải cắt nguồn điện và loại bỏ ảnh hưởng của 残留電荷 (điện tích dư). Với đồng hồ kim (アナログ計), không được đọc sai 目盛 (thang chia), 倍率 (hệ số nhân) và có hay không 零位調整 (nút chỉnh không).\n\nViệc kiểm tra được chia thành các hạng mục xác nhận bằng mắt thường và các hạng mục đo bằng thiết bị, tiến hành đối chiếu bản vẽ với hiện vật. Không chỉ dựa vào giá trị đo để quyết định đạt hay không đạt, mà còn ghi lại cả điều kiện đo, tình trạng thiết bị đo và điểm đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "点検と測定の基本"
+ },
+ "voltage-measure": {
+  "title": "Kiểm tra điện áp và cực tính (電圧と極性の確認)",
+  "body": "Đo điện áp (電圧測定) được thực hiện bằng cách đấu nối song song (並列接続) thiết bị đo vào hai điểm cần đo. Với hệ thống đơn pha ba dây (単相3線式), xác nhận cấu tạo trong đó điện áp giữa dây pha (電圧線) và dây trung tính (中性線) là 100V, điện áp giữa các dây pha là 200V. Ở phích cắm (コンセント), cực tính (極性) và terminal nối đất (接地端子) cũng thuộc đối tượng kiểm tra. Không chỉ dựa vào phản ứng của bút thử điện (検電器) để phán đoán giá trị điện áp hoặc chất lượng cách điện.\n\nTách phần kiểm tra có thể xác nhận bằng mắt thường (目視) và phần đo bằng thiết bị đo, đối chiếu bản vẽ (図面) với hiện trạng thực tế để tiến hành. Không quyết định đạt hay không đạt chỉ dựa vào giá trị đo, mà còn ghi chép điều kiện đo, tình trạng thiết bị đo và điểm đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "点検と測定の基本"
+ },
+ "current-measure": {
+  "title": "Đo lường dòng điện và công suất (電流と電力の測定)",
+  "body": "Trong đo dòng điện tải (負荷電流の測定), đặt 電流計 (am kế kế) nối tiếp vào mạch, hoặc dùng 適合するクランプ形計器 (đồng hồ kẹp tương thích) để kẹp vào một dây dẫn. Đối với công suất tác dụng chiều交流 (有効電力 - công suất hữu dụng AC), hệ số công suất (力率) có liên quan, do đó chỉ lấy tích của điện áp và dòng điện đôi khi chưa cho ra giá trị công suất tiêu thụ (消費電力) đúng. Trong mạch ba pha (三相回路), cần kiểm tra phương thức của thiết bị đo và sơ đồ đấu nối (接続図), sử dụng điện áp giữa các dây (線間電圧) và dòng điện dây (線電流).\n\nKhi kiểm tra, phân tách các hạng mục có thể xác nhận bằng mắt thường (目視) và các hạng mục đo bằng thiết bị đo, đối chiếu bản vẽ (図面) với hiện vật để tiến hành. Không chỉ quyết định đạt hay không đạt dựa duy nhất vào giá trị đo được, mà còn phải ghi chép lại điều kiện đo lường, tình trạng thiết bị đo, và điểm đấu nối (接続先).",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "点検と測定の基本"
+ },
+ "sequence": {
+  "title": "# 【タイトル】\n検査の順序と記録 (Trình tự kiểm tra và ghi chép)\n\n#",
+  "body": "施工後 (Sau khi thi công) là đối chiếu bản vẽ (図面照合), kiểm tra bằng mắt (目視点検), đo thông mạch (導通), đo điện trở cách điện (絶縁抵抗), đo điện trở nối đất (接地抵抗) v.v. theo trình tự thích hợp, xác nhận an toàn rồi mới cấp điện (通電). Ghi lại tên thiết bị đo (計器の名称), vị trí đo (測定箇所), điều kiện đo (測定条件) và giá trị đo (測定値). Ngay cả khi cùng một giá trị, ý nghĩa cũng thay đổi tùy theo thiết bị đã kết nối và trạng thái đóng/mở của thiết bị đóng cắt (開閉器), do đó ghi chép không chỉ dừng lại ở con số.\n\n検査 (Kiểm tra) được chia thành hạng mục xác nhận bằng mắt (目視) và hạng mục đo bằng thiết bị đo (計器), tiến hành đối chiếu bản vẽ với hiện trạng thực tế. Không chỉ dựa vào giá trị đo để quyết định đạt hay không đạt, mà còn ghi lại cả điều kiện đo, trạng thái thiết bị đo và điểm kết nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "点検と測定の基本"
+ },
+ "megger": {
+  "title": "Nguyên lý của 絶縁抵抗計 (vật kế đo điện trở cách điện)",
+  "body": "絶縁抵抗計 (vật kế đo điện trở cách điện) gia tăng 直流 (một chiều) 試験電圧 (điện áp thử nghiệm) và đo điện trở cao thông qua dòng điện nhỏ trôi qua. Thang đo thường biểu thị bằng MΩ (mega ôm), giá trị càng lớn thì tình trạng rò rỉ điện càng kém. Mục đích khác với việc đo điện trở thấp bằng 回路計 (thông kế) thông thường. Chọn 定格測定電圧 (điện áp đo định mức) phù hợp với đối tượng đo, và không sử dụng cho mạch đang có điện.\nTrong việc đo cách điện, xác nhận tình trạng giữa 電路 (đường dây) và 大地 (đất), cũng như giữa các dây dẫn với nhau. Chú ý đến ảnh hưởng lên thiết bị điện tử và 残留電荷 (điện tích dư), xác định trạng thái của các 開閉器 (khảo quan / thiết bị đóng cắt) cần thiết cho việc đo rồi mới tiến hành đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "絶縁抵抗と漏れ電流"
+ },
+ "insulation-limit": {
+  "title": "【Tiêu đề】",
+  "body": "Tiêu chuẩn điện trở cách điện của mạch điện hạ áp (低圧電路の絶縁抵抗基準)\n【Nội dung】\nĐiện trở cách điện của mạch điện hạ áp (低圧電路) căn bản như sau: điện áp sử dụng từ 300V trở xuống và điện áp so với đất (対地電圧) từ 150V trở xuống thì từ 0.1MΩ trở lên, các trường hợp còn lại từ 300V trở xuống thì từ 0.2MΩ trở lên, điện áp sử dụng trên 300V thì từ 0.4MΩ trở lên. Điện áp sử dụng (使用電圧) và điện áp so với đất (対地電圧) là hai giá trị khác nhau. Trước tiên phải xác định phân loại mạch điện rồi mới so sánh tiêu chuẩn với giá trị đo được.\nKhi đo cách điện (絶縁の測定), ta kiểm tra trạng thái giữa mạch điện và đại địa (大地) cũng như trạng thái giữa các dây dẫn với nhau. Do cần lưu ý đến ảnh hưởng lên thiết bị điện tử và điện tích dư thừa (残留電荷), phải xác định trạng thái của các thiết bị đóng cắt (開閉器) cần thiết cho việc đo rồi mới tiến hành đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "絶縁抵抗と漏れ電流"
+ },
+ "megger-setup": {
+  "title": "準備 cho việc đo điện trở cách điện (絶縁抵抗測定)",
+  "body": "Trước khi đo điện trở cách điện (絶縁抵抗), cần xác nhận đã cắt điện và không còn điện áp (無電圧), đồng thời tách rời đúng cách các thiết bị điện tử và những vật có nguy cơ bị hư hại bởi điện áp thử nghiệm (試験電圧). Khi đo từ phía nguồn điện về phía tải (電源側から負荷側), cần đóng công tắc phạm vi đo để đảm bảo điện áp thử nghiệm truyền đến toàn bộ đối tượng cần đo. Tránh chỉ đọc số liệu mà không xác định trước điều kiện đấu nối.\n\nViệc đo cách điện (絶縁) là kiểm tra trạng thái giữa đường dây và đất, cũng như trạng thái giữa các dây dẫn với nhau. Cần cân nhắc đến ảnh hưởng lên thiết bị điện tử và điện tích dư thừa (残留電荷), xác định trạng thái đóng/mở của các thiết bị đóng cắt (開閉器) cần thiết cho việc đo rồi mới tiến hành đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "絶縁抵抗と漏れ電流"
+ },
+ "megger-terminals": {
+  "title": "Các端子 của đồng hồ đo điện trở cách điện (絶縁抵抗計)",
+  "body": "Chữ L trên đồng hồ đo điện trở cách điện (絶縁抵抗計) biểu thị đường dây (ライン), chữ E biểu thị vỏ nối đất (アース), và loại máy có端子 G (chữ G) thì được sử dụng để loại bỏ ảnh hưởng của dòng điện rò bề mặt (表面漏れ電流). Khi đo giữa đường dây (電路) và đất, cần nối đúng cực vào đường dây cần đo và phía nối đất. Dù tên端子 có vẻ tương tự, đồng hồ đo điện trở cách điện (絶縁抵抗計) và đồng hồ đo điện trở nối đất (接地抵抗計) có nguyên lý đo khác nhau. Cũng không được quên tiến hành phóng điện (放電) sau khi đo.\nKhi đo cách điện (絶縁), xác nhận trạng thái giữa đường dây (電路) và đất, cũng như trạng thái giữa các dây dẫn điện (電線) với nhau. Chú ý đến ảnh hưởng lên thiết bị điện tử và điện tích dư thừa (残留電荷), quyết định trạng thái đóng/mở của các thiết bị đóng cắt (開閉器) cần thiết cho phép đo rồi mới tiến hành đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "絶縁抵抗と漏れ電流"
+ },
+ "leak-current": {
+  "title": "【Tiêu đề】",
+  "body": "Kiểm tra bằng dòng điện rò\n【Nội dung】\nỞ các tuyến điện áp thấp (低圧電路) mà việc cắt điện gặp khó khăn, có phương pháp kiểm tra hiệu suất cách điện (絶縁性能) bằng dòng điện rò (漏えい電流) trong các điều kiện xác định. Dùng đồng hồ đo dòng điện rò dạng kìm (クランプ形漏れ電流計) kẹp chung hai dây dẫn đi và về của mạch, rồi đo thành phần còn lại không bị triệt tiêu. Vì độ nhạy khác với loại đồng hồ đo dòng tải, cần chọn机型 (dòng máy) đo được dòng điện cực nhỏ.\nKhi đo cách điện, kiểm tra trạng thái giữa tuyến điện và đất (大地), cũng như trạng thái giữa các dây dẫn với nhau. Lưu ý đến ảnh hưởng lên thiết bị điện tử và điện tích dư thừa (残留電荷), xác định trạng thái đóng/mở của các thiết bị đóng cắt (開閉器) cần thiết cho việc đo rồi mới tiến hành đấu nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "絶縁抵抗と漏れ電流"
+ },
+ "fault-location": {
+  "title": "Phân loại khoanh vùng vị trí cách điện kém (絶縁不良箇所の切り分け)",
+  "body": "Khi kiểm tra tình trạng cách điện kém (絶縁不良), ta lần lượt tách các mạch nhánh (分岐回路) và thiết bị kết nối ra, rồi thu hẹp phạm vi dựa trên sự thay đổi của giá trị đo. Nguyên nhân có thể do hơi ẩm, lớp bọc bị hư hỏng, hoặc khiếm khuyết bên trong thiết bị. Không nên kết luận thiết bị hỏng chỉ từ một lần đo, mà phải tách riêng đường dây dẫn (配線) và tải (負荷) ra để kiểm tra. Khi phục hồi, cũng phải kiểm tra lại tình trạng kết nối và thiết bị bảo vệ (保護装置).\n\nTrong việc đo cách điện, ta kiểm tra trạng thái giữa đường dây (電路) và đất (大地), cũng như trạng thái giữa các dây dẫn với nhau (電線相互). Cần lưu ý đến ảnh hưởng lên thiết bị điện tử và điện tích dư thừa (残留電荷), quyết định trạng thái đóng/mở của các thiết bị đóng cắt (開閉器) cần thiết cho phép đo rồi mới tiến hành kết nối.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "絶縁抵抗と漏れ電流"
+ },
+ "earth-meter": {
+  "title": "接地抵抗計 (máy đo điện trở nối đất)",
+  "body": "接地抵抗計 (máy đo điện trở nối đất) là dụng cụ đo điện trở giữa 接地極 (cực nối đất) và 大地 (đất), trong đó phương pháp 3極法 (phương pháp ba cực) điển hình sử dụng các cực E・P・C. Kết nối E vào 被測定接地極 (cực nối đất cần đo), P vào 電位補助極 (cực trợ giúp điện thế), C vào 電流補助極 (cực trợ giúp dòng điện). Các cực trợ giúp được bố trí cách xa cực cần đo một cách hợp lý, đồng thời kiểm tra tình trạng dưới lòng đất và ảnh hưởng của các cực nối đất khác.\nĐiện trở nối đất thể hiện tình trạng giữa cực nối đất và đất, khác với 導通抵抗 (điện trở dẫn) của dây dẫn và 絶縁抵抗 (điện trở cách điện). Cần kiểm tra vị trí bố trí của cực trợ giúp, 地電圧 (điện thế đất), tình trạng pin của dụng cụ đo, v.v. để giảm sai số do điều kiện đo lường gây ra.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "接地抵抗と故障診断"
+ },
+ "earth-layout": {
+  "title": "補助接地極 (cực phụ trợ nối đất) の配置 (Bố trí cực phụ trợ nối đất)",
+  "body": "3極法 (phương pháp 3 cực) では被測定接地極E (cực nối đất cần đo)、電位補助極P (cực phụ trợ điện thế)、電流補助極C (cực phụ trợ dòng điện)を原則として一直線上に配置する。PとCを近づけすぎると測定結果へ影響しやすい。間隔は計器の取扱条件 (điều kiện sử dụng thiết bị đo) に従い、Pの位置を変えて値の安定を確認する方法もある。端子記号の順序と役割を混同しない。\n\n接地抵抗 (điện trở nối đất) は接地極と大地の間の状態を表し、電線の導通抵抗 (điện trở dẫn điện của dây dẫn) や絶縁抵抗 (điện trở cách điện) とは異なる。補助極の配置、地電圧 (điện thế đất)、計器の電池状態などを確認して、測定条件による誤差を減らす。",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "接地抵抗と故障診断"
+ },
+ "earth-voltage": {
+  "title": "地電圧 (điện áp đất) và sai số đo lường",
+  "body": "Trước khi đo 接地抵抗 (điện trở nối đất), cần kiểm tra 地電圧 (điện áp đất). Khi 地電圧 (điện áp đất) lớn có thể cản trở việc đo điện trở chính xác. 電池不足 (hết pin), 補助極 (cực phụ) tiếp xúc kém, và đấu nối dây đo sai cũng là nguyên nhân gây ra sai số hoặc không đo được. Khi giá trị chỉ thị bất ổn định, không nên vội kết luận do bản thân hệ thống nối đất kém mà hãy kiểm tra từ hệ thống đo lường.\n\n接地抵抗 (điện trở nối đất) biểu thị trạng thái giữa 接地極 (cực nối đất) và đại địa, khác với 導通抵抗 (điện trở dẫn điện) của dây dẫn và 絶縁抵抗 (điện trở cách điện). Cần kiểm tra bố trí 補助極 (cực phụ), 地電圧 (điện áp đất), tình trạng pin của thiết bị đo, v.v. để giảm sai số do điều kiện đo lường gây ra.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "接地抵抗と故障診断"
+ },
+ "earth-result": {
+  "title": "判定 điện trở tiếp đất (接地抵抗値の判定)",
+  "body": "Điện trở tiếp đất đã đo được sẽ được đánh giá dựa trên loại công trình tiếp đất cần thiết và điều kiện của thiết bị tự động cắt mạch (自動遮断装置). Nếu là loại D (D種接地工事 – công trình tiếp đất loại D) thì về nguyên tắc phải từ 100Ω trở xuống, nếu là loại C (C種接地工事 – công trình tiếp đất loại C) thì về nguyên tắc phải từ 10Ω trở xuống. Việc có áp dụng được mức nới lỏng lên 500Ω hay không cần kiểm tra qua thời gian cắt mạch khi xảy ra sự cố chạm đất (地絡) và các yếu tố liên quan. Thống nhất đơn vị của giá trị đo và tiêu chuẩn về Ω.\n\nĐiện trở tiếp đất thể hiện trạng thái giữa cực tiếp đất (接地極) và đại địa, khác với điện trở dẫn của dây dẫn (導通抵抗) và điện trở cách điện (絶縁抵抗). Cần kiểm tra vị trí bố trí cực phụ (補助極), điện áp đất (地電圧), tình trạng pin của thiết bị đo,... để giảm sai số do điều kiện đo lường gây ra.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "接地抵抗と故障診断"
+ },
+ "phase-check": {
+  "title": "相順 (trình tự pha) và hướng quay của động cơ điện",
+  "body": "三相電源 (nguồn điện ba pha) 的相順 được kiểm tra bằng 検相器 (dụng cụ kiểm tra trình tự pha) hoặc các thiết bị tương tự. Khi hướng quay của 誘導電動機 (động cơ cảm ứng) bị ngược, chỉ cần đổi vị trí 2 trong 3 dây nguồn là hướng quay sẽ đảo lại. Vì phía máy móc có nguy cơ quay ngược, nên trong 試運転 (chạy thử) cần kiểm tra tải và hướng quay. Việc kiểm tra相順 và việc đo điện áp, 絶縁抵抗 (điện trở cách điện) là hai phép kiểm tra khác nhau.\n\n接地抵抗 (điện trở nối đất) biểu thị trạng thái giữa 接地極 (cực nối đất) và đại địa, khác với điện trở dẫn điện của dây dẫn và điện trở cách điện. Cần kiểm tra vị trí bố trí 補助極 (cực phụ), 地電圧 (điện thế đất), tình trạng pin của thiết bị đo, v.v. để giảm sai số do điều kiện đo lường gây ra.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "接地抵抗と故障診断"
+ },
+ "troubleshoot": {
+  "title": "Phân biệt nguyên nhân mất điện, ngắn mạch, rò điện",
+  "body": "遮断器 (cầu dao cắt) 동작 thì phân biệt nguyên nhân như 過負荷 (quá tải), 短絡 (ngắn mạch), 漏電 (rò điện). Xác nhận bằng quy trình an toàn xem giảm tải vẫn 동작 hay không, hay tháo thiết bị cụ thể ra thì thay đổi. Không đóng lại liên tục khi chưa rõ nguyên nhân. Ghi nhớ rằng 接続不良 (đấu nối kém) gây 局部過熱 (nóng cục bộ) dù dòng điện dưới 定格 (định mức).\n\n接地抵抗 (điện trở nối đất) biểu thị trạng thái giữa 接地極 (cực nối đất) và đại địa, khác với 導通抵抗 (điện trở dẫn) của dây dẫn và 絶縁抵抗 (điện trở cách điện). Kiểm tra bố trí 補助極 (cực phụ), 地電圧 (điện thế đất), tình trạng pin thiết bị đo để giảm sai số do điều kiện đo.",
+  "subject": "一般用電気工作物等の検査方法",
+  "chapter": "接地抵抗と故障診断"
+ },
+ "symbol-light": {
+  "title": "Ký hiệu bản vẽ của thiết bị chiếu sáng (照明器具)",
+  "body": "Thiết bị chiếu sáng được chỉ dẫn phương pháp lắp đặt như gắn trần (天井付け), gắn tường (壁付け), âm trần (埋込形) v.v. bằng ký hiệu bản vẽ và chỉ số phụ (添字). DL được dùng trong các ký hiệu thể hiện như đèn âm trần (ダウンライト). Loại thiết bị và sự tương ứng với công tắc nhấp nháy là thông tin riêng biệt, vì vậy cần đọc tách phần hình dạng ký hiệu và phần chữ chú thích. Nếu bản vẽ có bảng chú giải (凡例), hãy kiểm tra định nghĩa của chúng trước tiên.\nTrong sơ đồ đấu dây (配線図), đọc kết hợp giữa ký hiệu mô phỏng hình dạng thiết bị và phần chữ hoặc chỉ số phụ bổ sung thông số kỹ thuật. Với các ký hiệu tương tự nhau, hãy chú ý đến phần khác biệt, đồng thời đối chiếu thêm bảng chú giải và điều kiện thi công nếu có.",
+  "subject": "配線図",
+  "chapter": "図記号と配線表示"
+ },
+ "symbol-switch": {
+  "title": "【Tiêu đề】",
+  "body": "Ký hiệu hình vẽ của công tắc (スイッチ)\n【Nội dung】\nCác ký hiệu công tắc có thêm chỉ số (添字) biểu thị loại đơn chuyển mạch (片切), loại 3 đường (3路), loại 4 đường (4路), loại có đèn báo xác nhận (確認表示灯付き), v.v. Công tắc 3 đường cho phép điều khiển từ 2 vị trí; kết hợp công tắc 3 đường và 4 đường có thể điều khiển cùng một đèn chiếu sáng bật/tắt từ 3 vị trí trở lên. Con số trong chỉ số không nhất thiết phản ánh số lượng thiết bị. Hãy ghi nhớ bằng cách liên kết ký hiệu với cấu trúc tiếp điểm (接点構成).\nTrong sơ đồ đấu dây (配線図), đọc bằng cách kết hợp ký hiệu mô phỏng hình dạng thiết bị với phần bổ sung thông số kỹ thuật bằng chữ cái và chỉ số. Đối với các ký hiệu tương tự nhau, chú ý đến phần khác biệt, đồng thời đối chiếu thêm bảng chú giải (凡例) hoặc điều kiện thi công (施工条件) nếu có.",
+  "subject": "配線図",
+  "chapter": "図記号と配線表示"
+ },
+ "symbol-outlet": {
+  "title": "Ký hiệu hình vẽ của phích cắm (コンセント)",
+  "body": "Ký hiệu phích cắm (コンセント) được ghi chú thêm các thông số kỹ thuật như số cực, định mức (定格), cực nối đất (接地極),端子 nối đất (接地端子), chống nước mưa (防雨) v.v. Các ký hiệu như E, ET, WP cần được kiểm tra kết hợp với chú giải (凡例) của bản vẽ. Cực nối đất (接地極) và端子 nối đất (接地端子) không có hình dạng giống nhau. Ở dạng câu hỏi hình ảnh, cần đối chiếu vị trí bố trí các lỗ cắm và sự có mặt hay không của端子 nối đất với thông số kỹ thuật của ký hiệu hình vẽ.\n\nTrong sơ đồ đấu dây (配線図), đọc kết hợp giữa ký hiệu mô phỏng hình dạng thiết bị và ký hiệu bổ sung thông số bằng chữ cái hoặc chỉ số. Với các ký hiệu tương tự nhau, chú ý đến điểm khác biệt, đồng thời đối chiếu thêm với chú giải (凡例) hoặc điều kiện thi công nếu có.",
+  "subject": "配線図",
+  "chapter": "図記号と配線表示"
+ },
+ "symbol-route": {
+  "title": "【Tiêu đề】",
+  "body": "Loại đường dây và vị trí敷設 (lắp đặt)\n【Nội dung】\nLoại nét trong bản vẽ配線 (bản vẽ đấu dây) biểu thị phương pháp敷設 (lắp đặt) như 天井隠ぺい (ẩn trong trần), 床隠ぺい (ẩn trong sàn), 露出 (để lộ). Không đọc 実線 (nét liền), 破線 (nét đứt), 一点鎖線 (nét gạch dài) là cùng một loại nét. Ngoài ra còn có ký hiệu chỉ đường đi lên・xuống hoặc 管路 (đường ống), bổ sung hướng thẳng đứng mà chỉ nhìn bản vẽ mặt bằng không thấy được. Phải kiểm tra 凡例 (bảng chú giải) rồi mới phán đoán phương pháp thi công cần thiết.\nTrong bản vẽ đấu dây, kết hợp đọc ký hiệu mô phỏng hình dạng器具 (thiết bị) với các ký hiệu bổ sung thông số kỹ thuật bằng chữ cái và chỉ số. Với các ký hiệu tương tự nhau, chú ý đến phần khác biệt, đồng thời đối chiếu cả 凡例 (bảng chú giải) và điều kiện thi công nếu có.",
+  "subject": "配線図",
+  "chapter": "図記号と配線表示"
+ },
+ "symbol-wire": {
+  "title": "【Tiêu đề】",
+  "body": "Ký hiệu dây dẫn điện・cáp・ống\n【Nội dung】\nCác ký hiệu như VVF 2.0-3C biểu thị loại cáp, độ dày dẫn thể (導体) và số lõi (心数). Ký hiệu đường kính ống và số lượng cũng liên quan đến thông số đấu dây. Không nhầm lẫn giữa đường kính dây đơn (単線) và diện tích mặt cắt của dây bện (より線). Khi có ký hiệu viết tắt, cần đọc điều kiện chung của bản vẽ, không lập tức kết luận là chưa rõ thông số chỉ vì gần ký hiệu không có số.\nTrong sơ đồ đấu dây, kết hợp đọc ký hiệu mô phỏng hình dạng thiết bị với ký tự và chỉ số bổ sung thông số. Các ký hiệu tương tự nhau thì tập trung vào phần khác biệt, đồng thời đối chiếu thêm chú giải ký hiệu (凡例) và điều kiện thi công nếu có.",
+  "subject": "配線図",
+  "chapter": "図記号と配線表示"
+ },
+ "symbol-machine": {
+  "title": "Biểu thị thiết bị・bảng phân phối・tiếp địa",
+  "body": "Trong sơ đồ đấu dây (配線図), động cơ điện (電動機), bảng phân phối (分電盤), đồng hồ đo điện năng (電力量計), tiếp địa (接地) v.v. cũng được biểu thị bằng ký hiệu chuyên dụng. Tên của bảng và số mạch (回路番号) là dấu hiệu để lần theo điểm nối. Biểu thị tiếp địa được xử lý riêng biệt so với biểu thị dây trung tính (中性線) của nguồn điện. Không chỉ đọc tên của ký hiệu thiết bị, mà còn phải đọc được cả điện áp cần thiết, số pha (相数), điều kiện tiếp địa.\nTrong sơ đồ đấu dây, ta kết hợp đọc ký hiệu mô phỏng hình dạng thiết bị với biểu thị bổ sung thông số kỹ thuật bằng chữ cái và chỉ số phụ (添字). Đối với các ký hiệu tương tự nhau, hãy chú ý đến phần khác biệt, và nếu có bảng chú giải (凡例) hoặc điều kiện thi công thì đối chiếu thêm cả những nội dung đó.",
+  "subject": "配線図",
+  "chapter": "図記号と配線表示"
+ },
+ "multi-basic": {
+  "title": "Từ sơ đồ đơn tuyến sang sơ đồ đa tuyến",
+  "body": "Trước tiên, nối phía接地側 (tiếp đất) của nguồn điện đến cực chỉ định của tải, phía phi接地側 (không tiếp đất) đi qua công tắc, rồi từ công tắc trở về tải. Những thiết bị cần dây接地 (dây nối đất) thì nối riêng. Không đếm số đường trên sơ đồ đơn tuyến theo đúng số lượng đường vẽ. Gom các dẫn thể cùng điện vị tại từng điểm nối thì việc đấu dây trong khung đấu nối sẽ dễ hệ thống hóa hơn.\nSơ đồ đơn tuyến là bản rút gọn đường đi dây, một đường vẽ chưa chắc biểu thị một dây dẫn. Khi chuyển sang sơ đồ đa tuyến, cần xác định lần lượt từng cực của nguồn điện, tải và công tắc, rồi hệ thống hóa các điểm nối.",
+  "subject": "配線図",
+  "chapter": "複線図と接続点"
+ },
+ "multi-single": {
+  "title": "片切スイッチ (công tắc đơn) の結線 (đấu dây)",
+  "body": "片切スイッチ (công tắc đơn) đặt vào phía dây điện phi tiếp đất (非接地側電線 – dây không tiếp đất), đóng/ngắt dòng điện đi tới tải. Trong cách đấu dây chỉ cắt phía tiếp đất (接地側 – phía tiếp đất), dù đèn đã tắt vẫn có nguy cơ điện áp còn tồn tại bên trong tải. Vẽ ba điểm gồm nguồn điện, công tắc và đèn chiếu sáng, rồi kiểm tra đường dòng điện ở cả trạng thái đóng và trạng thái ngắt. Không đấu phía tiếp đất và dây về công tắc (スイッチ返り – dây hồi công tắc) về cùng một điểm.\n\nĐơn tuyến đồ (単線図 – sơ đồ đơn tuyến) là bản đơn giản hóa đường đi dây, một đường vẽ chưa chắc biểu thị một dây dẫn. Khi chuyển sang song tuyến đồ (複線図 – sơ đồ song tuyến), phải xác định lần lượt các cực của nguồn điện, tải và công tắc, rồi sắp xếp các điểm nối.",
+  "subject": "配線図",
+  "chapter": "複線図と接続点"
+ },
+ "multi-three": {
+  "title": "【Tiêu đề】",
+  "body": "Đấu dây công tắc 3 đường (3路スイッチ – công tắc 3 nấc)\n【Nội dung】\nKết nối cực chung (共通端子) của hai công tắc 3 đường (3路スイッチ – công tắc 3 nấc) lần lượt vào phía phi tiếp đất (非接地側) của nguồn điện và phía tải (負荷側), rồi nối hai cực còn lại với nhau bằng hai dây nhảy (渡り線). Cực chung được xác nhận qua ký hiệu \"0\" trên thiết bị. Theo cấu hình này, dù thao tác công tắc nào thì mạch cũng đóng/ngắt. Cần tránh sai lầm nối dây nhảy vào dây trung tính (中性線).\nSơ đồ đơn tuyến (単線図) là bản rút gọn đường đi dây, một đường vẽ chưa chắc biểu thị một dây dẫn. Khi chuyển sang sơ đồ song tuyến (複線図), phải xác định lần lượt các cực của nguồn điện, tải và công tắc, rồi sắp xếp các điểm nối.",
+  "subject": "配線図",
+  "chapter": "複線図と接続点"
+ },
+ "multi-four": {
+  "title": "【Tiêu đề】",
+  "body": "đấu dây công tắc 4 đường (4路スイッチ)\n【Nội dung】\nTrong mạch điều khiển đèn nhấp nháy từ 3 vị trí trở lên, đặt công tắc 3 đường (3路スイッチ) ở hai đầu và lắp công tắc 4 đường (4路スイッチ) vào đoạn dây nối giữa (渡り線). Công tắc 4 đường có chức năng nối trực tiếp hoặc bắt chéo 2 dây nối. Không có cực chung (共通端子) nối trực tiếp nguồn điện và tải. Kiểm tra cặp số cực (端子番号) bằng cách xem ký hiệu trên thiết bị.\nSơ đồ đơn tuyến (単線図) là bản rút gọn đường đi dây, một đường vẽ chưa chắc đại diện cho một dây dẫn. Khi chuyển sang sơ đồ đa tuyến (複線図), cần xác định lần lượt từng cực của nguồn điện, tải và công tắc, rồi sắp xếp các điểm nối.",
+  "subject": "配線図",
+  "chapter": "複線図と接続点"
+ },
+ "multi-count": {
+  "title": "Số lượng đường dây bên trong hộp nối (ボックス)",
+  "body": "Số dây dẫn (電線) bên trong hộp nối được xác định bằng cách vẽ sơ đồ đa tuyến (複線図) rồi đếm theo từng điểm nối. Cần tách riêng phần dây cấp nguồn đi, dây cấp vào công tắc (スイッチ), dây hồi từ công tắc, và dây nối đến tải (負荷). Số đường đi vào hộp nối trên sơ đồ đơn tuyến (単線図) không trùng với số lõi dây thực tế. Số lượng ống lót nối (リングスリーブ) được quyết định theo số nhóm nối, còn kích thước ống lót được quyết định theo cấu tạo dây dẫn của từng nhóm.\n\nSơ đồ đơn tuyến là bản rút gọn đường đi dây, một đường trên sơ đồ không hẳn biểu thị một dây dẫn. Khi chuyển sang sơ đồ đa tuyến, cần xác định lần lượt các cực của nguồn, tải và công tắc, rồi sắp xếp lại các điểm nối.",
+  "subject": "配線図",
+  "chapter": "複線図と接続点"
+ },
+ "multi-earth": {
+  "title": "Sơ đồ đa dây (複線図) bao gồm dây nối đất (接地線)",
+  "body": "Dây nối đất (接地線) được đấu nối vào cực nối đất (接地端子) của thiết bị hoặc các điểm tương tự, phân biệt với dây trung tính (中性線) vốn dẫn dòng điện tải thông thường. Ngay cả trong cáp 3 lõi (3心ケーブル), không phải lúc nào cả ba lõi đều là dây nguồn — có thể có một lõi được sử dụng làm dây nối đất. Cần kiểm tra điểm đấu nối của cực nối đất (接地極) của thiết bị, cực nối đất (接地端子), và vỏ kim loại (金属外箱), rồi cấu thành mạch sao cho dây nối đất không bị đóng/cắt bởi công tắc (スイッチ).\n\nSơ đồ đơn dây (単線図) là bản rút gọn đường đi dây, một đường vẽ đại diện cho một dây dẫn không phải lúc nào cũng tương ứng với đúng một sợi dây điện. Khi chuyển sang sơ đồ đa dây (複線図), cần xác định lần lượt từng cực của nguồn điện (電源), tải (負荷), và công tắc (スイッチ), rồi sắp xếp các điểm đấu nối một cách có hệ thống.",
+  "subject": "配線図",
+  "chapter": "複線図と接続点"
+ },
+ "drawing-notes": {
+  "title": "【Tiêu đề】",
+  "body": "Đọc hiểu các lưu ý chung (共通注意事項)\n【Nội dung】\nCác lưu ý ở đầu câu hỏi tổng hợp những nội dung như loại dây dẫn, phương pháp thi công, nối đất, và điều kiện rút gọn số dây dẫn. Ngay cả khi phần câu hỏi không ghi lại thì các lưu ý này vẫn được áp dụng cho từng câu. Khi điều kiện chung và điều kiện riêng biệt khác nhau, cần kiểm tra chỉ định trong câu hỏi. Sắp xếp điều kiện trước tiên sẽ giúp tránh lặp lại cùng một lỗi đọc hiểu ở nhiều câu hỏi.\nBài tập sơ đồ đấu dây có bản vẽ chung và các lưu ý chung. Không chỉ nhìn vào số vòng tròn trong câu hỏi, mà cần kiểm tra toàn bộ bản vẽ về điều kiện nguồn điện, kết cấu công trình, và phạm vi rút gọn thi công rồi mới giải từng câu hỏi cụ thể.",
+  "subject": "配線図",
+  "chapter": "配線図問題の解き方"
+ },
+ "drawing-route": {
+  "title": "# 【タイトル】\nTracing vị trí chỉ định và mạch điện\n\n#",
+  "body": "Tìm các vị trí được chỉ định bằng số tròn v.v. trên bản vẽ chung (共通図面), rồi lần theo đường đi từ thiết bị được kết nối đến nguồn điện. Ngay cả khi các đường dây cắt nhau, nếu không có ký hiệu điểm nối (接続点) thì chưa chắc đã thuộc cùng một mạch. Tên tầng hay tên khu vực, số hiệu mạch (回路番号) cũng là manh mối quan trọng. Để tránh nhầm lẫn vị trí chỉ định, nên tách riêng việc xử lý số câu hỏi và số bản vẽ.\n\nBài tập sơ đồ đấu dây (配線図問題) có bản vẽ chung và các lưu ý cần chú ý. Không chỉ nhìn mỗi số tròn trong câu hỏi, mà phải kiểm tra điều kiện nguồn điện, kết cấu công trình (建物構造), phạm vi thi công rút gọn (施工省略) của toàn bộ bản vẽ trước khi giải từng câu hỏi riêng lẻ.",
+  "subject": "配線図",
+  "chapter": "配線図問題の解き方"
+ },
+ "drawing-material": {
+  "title": "【Tiêu đề】",
+  "body": "対応 với ảnh chụp vật liệu (材料写真との対応)\n【Nội dung】\nỞ dạng bài chọn vật liệu, cần đọc trước phương pháp đấu dây (配線方法) và đối tượng kết nối được chỉ định. Tùy thuộc là ống kim loại nối với ống kim loại (金属管相互), ống nối với hộp (ボックス), hay kéo cáp vào (ケーブルの引込み) mà phụ kiện (附属品) sử dụng sẽ thay đổi. Kiểm tra ren (ねじ), vít siết (止めねじ), hình dạng miệng của phụ kiện. Không chỉ loại trừ các tên gọi tương tự nhau, mà còn phải phán đoán xem chúng có đáp ứng được chức năng thi công cần thiết hay không.\nBài tập bản vẽ đấu dây (配線図) có bản vẽ chung và các lưu ý thi công. Không chỉ nhìn vào số vòng tròn (丸数字) của câu hỏi, mà phải kiểm tra điều kiện nguồn điện, kết cấu công trình, phạm vi thi công rút gọn của toàn bộ bản vẽ rồi mới giải từng câu hỏi riêng lẻ.",
+  "subject": "配線図",
+  "chapter": "配線図問題の解き方"
+ },
+ "drawing-tool": {
+  "title": "Dụng cụ cần thiết cho thi công",
+  "body": "Chia nhỏ các công việc thực hiện tại vị trí chỉ định trên bản vẽ thành các thao tác như cắt, bóc lớp cách điện (被覆除去), ép cos (圧着), uốn ống, khoan lỗ, v.v. Ví dụ, với kết nối ống cos (リングスリーブ接続) thì dùng dụng cụ ép cos (圧着工具) phù hợp, còn để去除 ba via thành phẩm kim loại (金属管のばり取り) thì dùng taroát ba via (リーマ). Khi đề bài hỏi \"dụng cụ **không** sử dụng đến\", cần phân biệt giữa khả năng được dùng trong toàn bộ công trình và sự cần thiết cho thao tác cụ thể được chỉ định.\nCác bài tập bản vẽ sơ đồ dây dẫn (配線図) đều có bản vẽ chung và mục lưu ý. Không chỉ nhìn vào số vòng tròn (丸数字) của câu hỏi mà phải kiểm tra toàn bộ bản vẽ trước khi giải từng câu hỏi riêng lẻ, bao gồm: điều kiện nguồn điện (電源条件), cấu trúc công trình (建物構造), và phạm vi thi công được rút gọn (施工省略の範囲).",
+  "subject": "配線図",
+  "chapter": "配線図問題の解き方"
+ },
+ "drawing-count": {
+  "title": "Cách đếm số lượng thiết bị và số tim dây",
+  "body": "Số lượng thiết bị được đếm bằng cách phân biệt ký hiệu trên bản vẽ (図記号) và số cổng (口数). Một cái phích cắm 2 cổng (2口コンセント) tính là 1 thiết bị, nhưng số cổng cắm là 2 cổng. Số tim dây (心線数) được xác định từ tải (負荷) và phương thức đóng cắt nháy (点滅方式) để xác định dẫn thể cần thiết, đồng thời kiểm tra điều kiện có bao gồm dây nối đất (接地線) hay không. Không chỉ đếm số đường kẻ trên bản vẽ mà phải đối chiếu với sơ đồ đa tuyến (複線図) rồi mới đếm.\nCác bài toán bản vẽ bố trí dây dẫn (配線図) có bản vẽ chung và các lưu ý chung. Không chỉ nhìn vào số vòng tròn đánh số của câu hỏi, mà phải kiểm tra điều kiện nguồn điện, kết cấu công trình, và phạm vi thi công giản lược của toàn bộ bản vẽ rồi mới giải từng câu hỏi.",
+  "subject": "配線図",
+  "chapter": "配線図問題の解き方"
+ },
+ "drawing-review": {
+  "title": "【Tiêu đề】",
+  "body": "Kiểm tra sau khi giải bài sơ đồ đấu dây (配線図)\n【Nội dung】\nSau khi giải xong, cần kiểm tra lại vị trí chỉ định (指定場所), tính khẳng định – phủ định của câu hỏi (問いの肯定・否定), và thông số kỹ thuật của thiết bị (器具の仕様). Không nhầm lẫn giữa \"thứ thích hợp\" (適切なもの) và \"thứ không thích hợp\" (不適切なもの). Đối với bài toán về số đường dây nối (接続本数), hãy lần theo lại đường đi từ nguồn điện (電源) đến tải (負荷). Ở các câu hỏi sử dụng bản vẽ chung (共通図面), việc đọc sai bản vẽ có thể dẫn đến chuỗi đáp án sai liên tiếp, do đó cần xác nhận từng căn cứ một.\nBài tập sơ đồ đấu dây có bản vẽ chung và các lưu ý về thi công (注意事項). Không chỉ nhìn vào số vòng tròn đánh dấu câu hỏi (丸数字) mà phải kiểm tra điều kiện nguồn điện của toàn bộ bản vẽ, kết cấu công trình (建物構造), và phạm vi thi công rút gọn (施工省略の範囲) rồi mới giải từng câu hỏi cụ thể.",
+  "subject": "配線図",
+  "chapter": "配線図問題の解き方"
+ },
+ "law-purpose": {
+  "title": "【Tiêu đề】",
+  "body": "Mục đích của 電気工事士法 (Luật Kỹ sư Điện)\n【Nội dung】\n電気工事士法 (Luật Kỹ sư Điện) quy định tư cách và nghĩa vụ của những người tham gia thi công điện, với mục đích ngăn ngừa thiên tai phát sinh do khiếm khuyết trong thi công điện. Luật này có vai trò khác với luật quản lý sản xuất và bán 電気用品 (dụng cụ điện). Trong kỳ thi, cần ghép nối tên luật với đối tượng quản lý tương ứng, phân biệt đây là nói về tư cách của người thi công hay nói về biểu thị an toàn của sản phẩm.\nCác văn bản pháp luật được học bằng cách phân biệt mục đích và đối tượng của từng tên luật. Không chỉ dựa vào điện áp để quyết định phạm vi tư cách, mà phải kết hợp phân loại 電気工作物 (vật dụng điện), nội dung thi công, cùng với sự hiện diện hoặc không có tư cách và chứng nhận để phán đoán.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気工事士法と工事範囲"
+ },
+ "work-category": {
+  "title": "一般用電気工作物等の区分 (Phân loại thiết bị điện dùng cho mục đích thông thường v.v.)",
+  "body": "一般用電気工作物等 (thiết bị điện dùng cho mục đích thông thường v.v.) là phân loại theo quy định pháp luật, bao gồm 一般用電気工作物 (thiết bị điện dùng cho mục đích thông thường) và 小規模事業用電気工作物 (thiết bị điện dùng cho mục đích kinh doanh quy mô nhỏ) gộp lại. Thiết bị nhận điện hạ áp (低圧受電設備) của nhà ở là ví dụ tiêu biểu, nhưng thiết bị phát điện (発電設備) có các điều kiện về loại và quy mô. Không chỉ dựa vào thuật ngữ 低圧 (hạ áp) để phán đoán tất cả là 一般用 (dùng cho mục đích thông thường), mà cần kiểm tra điều kiện của cả 受電 (nhận điện) và 発電 (phát điện).\n\nCác quy định pháp luật được học bằng cách phân biệt mục đích và đối tượng theo từng tên luật. Không quyết định phạm vi chứng chỉ chỉ dựa trên điện áp, mà phải kết hợp phân loại thiết bị điện (電気工作物の区分), nội dung thi công (工事の内容), và sự có mặt hay không của chứng chỉ hoặc sự công nhận (資格や認定の有無) để phán đoán.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気工事士法と工事範囲"
+ },
+ "second-scope": {
+  "title": "【Tiêu đề】",
+  "body": "Phạm vi công việc của Kỹ sư Điện hạng 2 (第二種電気工事士)\n【Nội dung】\nKỹ sư Điện hạng 2 (第二種電気工事士) có thể thực hiện các công trình điện quy định liên quan đến thiết bị điện dùng chung v.v. (一般用電気工作物等). Không phải cứ vì đó là phần hạ áp (低圧) trong cơ sở nhận điện cao áp (高圧受電) thì chỉ cần chứng chỉ hạng 2 (第二種免状) là có thể thi công. Đối với công trình điện đơn giản (簡易電気工事) thuộc thiết bị điện tự dùng (自家用電気工作物), còn có các chế độ cấp phép khác như người hành nghề công trình điện được chứng nhận (認定電気工事従事者) liên quan.\nCác quy định pháp luật (法令) được học bằng cách phân biệt mục đích và đối tượng của từng tên luật. Không chỉ dựa vào điện áp để quyết định phạm vi chứng chỉ, mà phải kết hợp phân loại thiết bị điện (電気工作物の区分), nội dung công trình, và sự hiện diện của chứng chỉ hoặc sự chứng nhận để phán đoán.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気工事士法と工事範囲"
+ },
+ "minor-work": {
+  "title": "【Tiêu đề】",
+  "body": "Công trình nhỏ và các công việc yêu cầu chứng chỉ\n# 【Nội dung】\n電気工事士法 (Luật Kỹ sư điện) quy định những công trình nhỏ (軽微な工事) được miễn khỏi các công việc điện cần có chứng chỉ. Cần phân biệt giữa công việc đấu dây dẫn (コード) vào các thiết bị như 差込接続器 (bộ nối cắm) và việc đấu nối 屋内固定配線 (đây cố định trong nhà). Việc thiết bị nhỏ hay thời gian thi công ngắn không phải là tiêu chí đánh giá công trình nhỏ. Phải đánh giá dựa trên các nội dung được liệt kê trong văn bản pháp luật.\nVăn bản pháp luật được học bằng cách phân biệt mục đích và đối tượng áp dụng của từng tên luật. Không chỉ dựa vào điện áp để quyết định phạm vi chứng chỉ, mà phải kết hợp nhiều yếu tố: phân loại 電気工作物 (vật dụng điện), nội dung công trình, và sự hiện diện của chứng chỉ hoặc sự công nhận (認定).",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気工事士法と工事範囲"
+ },
+ "license-duty": {
+  "title": "【Tiêu đề】",
+  "body": "Mang theo và xuất trình chứng chỉ (免状)\n【Nội dung】\nKhi tham gia thi công điện (電気工事) thuộc phạm vi phụ trách, người thi công điện (電気工事士) có nghĩa vụ mang theo chứng chỉ (免状) và xuất trình khi được yêu cầu. Thông báo đạt kỳ thi (合格通知) không phải là bản thân chứng chỉ, mà sau khi đạt cần hoàn tất thủ tục cấp phát chứng chỉ (免状交付). Cần phân biệt rõ hai giai đoạn: đạt kỳ thi và có được chứng chỉ để thực sự tham gia thi công.\nCác quy định pháp luật (法令) được học bằng cách phân biệt mục đích và đối tượng áp dụng của từng văn bản luật. Không quyết định phạm vi 자격 chỉ dựa duy nhất vào điện áp, mà phải kết hợp phân loại cấu trúc điện (電気工作物), nội dung thi công, và sự hiện diện của tư cách hoặc chứng nhận (認定) để phán đoán.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気工事士法と工事範囲"
+ },
+ "first-recognized": {
+  "title": "Chứng chỉ Loại Nhất và Chế độ Chứng nhận",
+  "body": "第一種電気工事士 (kỹ sư điện loại nhất), 第二種電気工事士 (kỹ sư điện loại hai), 認定電気工事従事者 (người hành nghề điện được chứng nhận) có phạm vi công việc không giống nhau. Đối với loại nhất, phạm vi 自家用電気工作物 (thiết bị điện dùng cho mục đích tự dùng) là đối tượng áp dụng được quy định riêng, còn chế độ chứng nhận thì xử lý 簡易電気工事 (điện công trình đơn giản). Việc chỉ đạt được 第二種免状 (chứng chỉ loại hai) không tự động kèm theo tư cách chứng nhận, mà cần có các điều kiện và thủ tục quy định.\n法令 (văn bản pháp luật) được học bằng cách phân biệt mục đích và đối tượng áp dụng của từng đạo luật. Không quyết định phạm vi chứng chỉ chỉ dựa trên điện áp, mà phải kết hợp phân loại thiết bị điện, nội dung thi công, và sự hiện diện hoặc không có của chứng chỉ và chứng nhận để phán đoán.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気工事士法と工事範囲"
+ },
+ "voltage-class": {
+  "title": "低圧・高圧・特別高圧 (thế thấp – thế cao – siêu cao thế)",
+  "body": "低圧 (thế thấp) là điện một chiều từ 750V trở xuống, điện xoay chiều từ 600V trở xuống. 高圧 (thế cao) là điện vượt quá mức đó nhưng từ 7000V trở xuống, 特別高圧 (siêu cao thế) là điện vượt quá 7000V. Điện xoay chiều 600V thuộc loại thấp áp, nhưng điện xoay chiều 601V đã trở thành cao áp. Các giá trị nằm ở ranh giới phân loại cần chú ý phân biệt \"以下 (từ xuống/trở xuống)\" và \"超える (vượt quá)\", đồng thời không được quên sự khác biệt giữa điện một chiều và điện xoay chiều.\n\n電気設備の技術基準 (tiêu chuẩn kỹ thuật thiết bị điện) quy định các yêu cầu về hiệu năng mà thiết bị phải đạt được nhằm phòng chống điện giật và hỏa hoạn. Việc diễn giải tiêu chuẩn là cơ sở để judgment khi xác định phương pháp lắp đặt cụ thể. Trong phần thi lý thuyết, cần ghi nhớ điều kiện và số liệu thành từng cặp.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気設備の技術基準"
+ },
+ "ground-voltage": {
+  "title": "使用電圧と対地電圧 (Điện áp sử dụng và điện áp đối địa)",
+  "body": "使用電圧 (điện áp sử dụng) là điện áp được dùng giữa các dây dẫn trong mạch điện, 対地電圧 (điện áp đối địa) là điện áp giữa dây dẫn và đất. Trong hệ 単相3線式100/200V (hệ một pha ba dây 100/200V), có cấu tạo mà dù mạch điện giữa các dây dẫn là 200V thì 対地電圧 (điện áp đối địa) vẫn là 100V. Khi gặp câu hỏi về 絶縁抵抗 (điện trở cách điện) và các vấn đề liên quan đến nối đất, không chỉ quyết định điều kiện dựa trên 使用電圧 (điện áp sử dụng) mà còn phải kiểm tra cả 対地電圧 (điện áp đối địa).\n\n電気設備の技術基準 (tiêu chuẩn kỹ thuật thiết bị điện) quy định các性能 (tính năng) mà thiết bị phải đáp ứng để phòng chống 感電 (giật điện) và 火災 (cháy). Cách diễn giải các tiêu chuẩn này trở thành cơ sở khi phán đoán phương pháp lắp đặt cụ thể. Trong phần thi lý thuyết, hãy ghi nhớ điều kiện và số liệu thành từng cặp.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気設備の技術基準"
+ },
+ "technical-safety": {
+  "title": "絶縁 (cách điện) と過電流保護 (bảo vệ quá dòng) の原則 (nguyên tắc)",
+  "body": "電路 (đường dây điện) は必要な絶縁性能 (hiệu năng cách điện) を保ち、過電流 (quá dòng) による過熱 (quá nhiệt) を防ぐために適切な遮断器 (cầu dao tự động) などを設ける。絶縁は漏電 (dòng rò) を抑え、過電流保護は過負荷 (quá tải) や短絡 (ngắn mạch) による電線の損傷を防ぐ。両者の役割を取り違えない。電線の太さ (tiết diện dây dẫn)、器具の定格 (định mức thiết bị)、保護装置 (thiết bị bảo vệ) を一つの回路 (mạch điện) として照合 (đối chiếu, so khớp) する。\n\n電気設備の技術基準 (tiêu chuẩn kỹ thuật thiết bị điện) は、感電 (giật điện) や火災 (cháy) などを防ぐために設備へ求める性能を定める。解釈は具体的な施設方法 (phương pháp lắp đặt) を判断する際の基準となる。学科 (thi lý thuyết) では条件と数値を一組にして覚える。",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気設備の技術基準"
+ },
+ "technical-earth": {
+  "title": "【Tiêu đề】",
+  "body": "Cách đọc các quy định về nối đất (接地)\n# 【Nội dung】\nThi công nối đất (接地工事 – thi công nối đất) thì mức độ cần thiết và loại nối đất được quyết định dựa trên các điều kiện như điện áp của thiết bị, vật liệu vỏ ngoài, vị trí lắp đặt. Cần đọc tách biệt giá trị số 100Ω (オーム) trở xuống đối với D종 (D種 – loại D, thiết bị điện áp thấp) và trường hợp được giảm nhẹ khi có thiết bị tự động cắt nguồn quy định (所定の自動遮断装置). Nếu chỉ thỏa mãn một phần các điều kiện được phép bỏ qua nối đất thì vẫn không áp dụng được. Phải kiểm tra đồng thời phần nội dung chính của quy định và phần \"ただし書\" (khoản ngoại lệ).\nKỹ thuật tiêu chuẩn thiết bị điện (電気設備の技術基準) quy định các yêu cầu về tính năng mà thiết bị phải đạt được nhằm phòng chống điện giật (感電) và hỏa hoạn (火災). Cách diễn giải là cơ sở để phán đoán khi xác định phương pháp lắp đặt cụ thể. Trong phần thi lý thuyết, hãy ghi nhớ các điều kiện và giá trị số thành từng cặp.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気設備の技術基準"
+ },
+ "technical-location": {
+  "title": "【Tiêu đề】",
+  "body": "Giới hạn theo vị trí lắp đặt (施設場所による制限)\n【Nội dung】\nPhương pháp thi công dây dẫn và thiết bị (配線や機器の施工方法) có giới hạn khác nhau tùy theo nơi khô ráo (乾燥場所), nơi có nhiều hơi ẩm (湿気の多い場所), nơi có nước (水気のある場所), hoặc nơi ẩn bên trong không thể kiểm tra được (点検できない隠ぺい場所) v.v. Cần xem xét cả ăn mòn kim loại (金属腐食), bắt cháy vào vật liệu dễ cháy (可燃物への着火), và tổn thương cơ học của dây dẫn (電線の機械的損傷). Trong câu hỏi, không chỉ nhìn vào tên vật liệu mà phải chú ý đến các từ chỉ vị trí lắp đặt, rồi chọn phương pháp thi công áp dụng được.\nTiêu chuẩn kỹ thuật thiết bị điện (電気設備の技術基準) quy định các yêu cầu về tính năng mà thiết bị phải đạt được nhằm phòng chống điện giật (感電) và hỏa hoạn (火災) v.v. Việc diễn giải tiêu chuẩn là cơ sở khi phán đoán phương pháp lắp đặt cụ thể. Trong phần thi lý thuyết (学科), cần học thuộc các điều kiện và số liệu theo từng cặp.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気設備の技術基準"
+ },
+ "technical-version": {
+  "title": "【Tiêu đề】",
+  "body": "法令・規格 (luật lệnh và tiêu chuẩn) và thời điểm của đề thi quá khứ\n【Nội dung】\nĐề thi quá khứ (過去問) được biên soạn dựa trên 法令 (luật lệnh) và 規格 (tiêu chuẩn) tại thời điểm ra đề, do đó có thể khác với ký hiệu hoặc chế độ hiện tại. Khi học tập, cần ghi lại năm ra đề và giữ đáp án chính thức (公式正解) đúng theo thời điểm đó. Khi bổ sung giải thích theo chế độ hiện hành, không viết lại nội dung gốc mà trình bày dưới dạng chú thích độc lập. Cũng cần kiểm tra phạm vi áp dụng ghi trong 受験案内 (hướng dẫn dự thi) của Trung tâm thi.\n技術基準 (tiêu chuẩn kỹ thuật) thiết bị điện (電気設備) quy định các yêu cầu về性能 (hi năng) mà thiết bị phải đạt được nhằm phòng chống 感電 (điện giật) và 火災 (cháy). Cách diễn giải tiêu chuẩn trở thành cơ sở khi đánh giá các phương pháp lắp đặt cụ thể. Trong phần thi lý thuyết (学科), cần ghi nhớ điều kiện và số liệu thành từng cặp.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気設備の技術基準"
+ },
+ "pse-purpose": {
+  "title": "【Tiêu đề】\n電気用品安全法 (Luật An toàn Điện用品) の目的 (Mục đích của Luật An toàn Điện用品)",
+  "body": "電気用品安全法 (Luật An toàn Điện用品) là bộ luật quy định về việc sản xuất, nhập khẩu, bán hàng v.v. 電気用品 (điện用品 – dụng cụ điện), nhằm ngăn ngừa sự phát sinh nguy hiểm và trở ngại do điện用品 gây ra. Đây không phải là bộ luật quy định về tư cách 工事士 (kỹ sư điện). Đối với dạng câu hỏi về 製品の表示 (nhãn ghi trên sản phẩm), cần kiểm tra sản phẩm đối tượng có thuộc 電気用品 hay không, và 事業者 (thương nhân/chủ thể kinh doanh) có nghĩa vụ gì.\n\n製品 (sản phẩm) 安全表示 (nhãn an toàn), 設備 (thiết bị) 保安 (an toàn vận hành), và 工事業 (ngành thi công) là những chế độ riêng biệt. Ngay cả khi xuất hiện các thuật ngữ tương tự nhau, không nên coi chúng thuộc cùng một bộ luật, mà cần phân loại theo chủ ngữ và mục đích: ai có nghĩa vụ thực hiện điều gì.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気用品安全法と保安の制度"
+ },
+ "pse-mark": {
+  "title": "Phân biệt dấu PSE",
+  "body": "Dấu PSE (PSEマーク) có hai loại: hình thoi (ひし形) dùng cho 特定電気用品 (điện用品 đặc định – sản phẩm điện đặc thù) và hình tròn (丸形) dùng cho các điện用品 (電気用品 – sản phẩm điện) còn lại. Hình dạng dấu hiệu thể hiện liên quan đến phân loại sản phẩm, không đơn thuần chỉ sự ưu việt hay kém hơn về chất lượng. Tên sản phẩm và phân loại cần được xác nhận bằng bảng đối tượng áp dụng trong văn bản pháp luật (法令の対象表). Chỉ dựa vào dấu hiệu thôi thì chưa xác định được sự phù hợp về điện áp hay dòng điện.\nHiển thị an toàn của sản phẩm (製品の安全表示), quản lý an toàn của thiết bị (設備の保安), và quản lý hành nghề thi công (工事業の管理) là những chế độ riêng biệt. Ngay cả khi xuất hiện thuật ngữ tương tự nhau, không nên coi là cùng một bộ luật, mà cần sắp xếp theo chủ ngữ và mục đích để xác định ai có nghĩa vụ thực hiện những gì.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気用品安全法と保安の制度"
+ },
+ "pse-business": {
+  "title": "【Tiêu đề】",
+  "body": "Doanh nghiệp thông báo (届出事業者) và xác nhận phù hợp (適合確認)\n【Nội dung】\nCác doanh nghiệp thông báo về sản xuất và nhập khẩu (製造・輸入の届出事業者) có nghĩa vụ tuân thủ tiêu chuẩn kỹ thuật (技術基準), kiểm tra (検査), ghi chép hồ sơ (記録), v.v. Đối với 特定電気用品 (sản phẩm điện khí cụ chỉ định), còn có các chế độ như kiểm tra tính phù hợp (適合性検査). Ở tình huống kỹ sư điện (工事士) lựa chọn sản phẩm, cần kiểm tra các ký hiệu đánh dấu (表示) và định mức (定格) cần thiết. Không nên ghi nhớ nghĩa vụ của nhà sản xuất (製造者) và nghĩa vụ của nhà bán (販売者) là cùng một nội dung.\nKý hiệu an toàn của sản phẩm (製品の安全表示), bảo đảm an toàn của thiết bị (設備の保安), và quản lý ngành thi công (工事業の管理) là các chế độ riêng biệt. Ngay cả khi xuất hiện thuật ngữ tương tự nhau, không nên coi là cùng một luật, mà cần sắp xếp theo chủ ngữ và mục đích: ai có nghĩa vụ thực hiện những gì.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気用品安全法と保安の制度"
+ },
+ "pse-rating": {
+  "title": "Biển hiệu sản phẩm và điều kiện sử dụng",
+  "body": "Ngoài PSE (表示制度 – hệ thống biển hiệu sản phẩm điện), việc hiển thị trên sản phẩm điện còn liên quan đến tên doanh nghiệp (事業者名) và định mức (定格). Cần kiểm tra điện áp định mức (定格電圧), dòng điện định mức (定格電流), tần số (周波数) và môi trường sử dụng (使用環境) để chọn sản phẩm phù hợp với mạch điện (回路) và tải (負荷). Ngay cả sản phẩm có biển hiệu PSE cũng không phải lúc nào được phép sử dụng vượt quá định mức hoặc thi công ngoài phạm vi chỉ định (指定外の施工). Phải đọc kết hợp giữa biển hiệu an toàn (安全表示) và điều kiện sử dụng.\nBiển hiệu an toàn của sản phẩm (製品の安全表示), bảo đảm an toàn của thiết bị (設備の保安) và quản lý ngành thi công (工事業の管理) là các chế độ riêng biệt. Kể cả khi xuất hiện thuật ngữ tương tự nhau, không nên coi chúng là cùng một luật, mà cần phân loại theo chủ ngữ và mục đích: ai có nghĩa vụ thực hiện những gì.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気用品安全法と保安の制度"
+ },
+ "business-law": {
+  "title": "# 【タイトル】\n電気工事業 (ngành nghề thi công điện) と作業者の資格 (chứng chỉ của người thi công)\n\n#",
+  "body": "電気工事業の登録 (đăng ký ngành nghề thi công điện) や届出 (thông báo) などを扱う制度と、個々の作業者の資格を扱う電気工事士法 (Luật Kỹ sư điện) は目的と対象が異なる。免状 (bằng chứng chỉ) を持つだけで事業に必要なすべての手続きが完了するとは限らない。学科対策ではまず公式科目に挙がる法律を優先し、関連制度は区別のために整理する。\n\n製品の安全表示 (nhãn an toàn sản phẩm)、設備の保安 (an toàn thiết bị)、工事業の管理 (quản lý ngành nghề thi công) は別々の制度である。似た用語が出ても同じ法律と考えず、誰が何を行う義務なのかを主語と目的で整理する。",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気用品安全法と保安の制度"
+ },
+ "safety-system": {
+  "title": "【Tiêu đề】",
+  "body": "Bảo vệ an toàn trang thiết bị và trách nhiệm quản lý (設備保安と管理責任)\n# 【Nội dung】\nTrong chế độ bảo vệ an toàn (保安制度) của Luật Điện lực (電気事業法), việc duy trì tiêu chuẩn kỹ thuật và nộp đăng ký sẽ được xử lý khác nhau tùy theo phân loại của thiết bị điện (電気工作物). Không nhầm lẫn giữa các thuật ngữ: 一般用 (dùng cho mục đích chung), 小規模事業用 (dùng cho kinh doanh quy mô nhỏ), và 自家用 (dùng cho mục đích riêng). Khi xem xét phạm vi 자격 công trình (工事の資格範囲), cũng phải xác nhận trước thiết bị thuộc phân loại nào. Dù tên gọi có tương tự nhau thì yêu cầu theo chế độ vẫn không đồng nhất.\nHiển thị an toàn của sản phẩm (製品の安全表示), bảo vệ an toàn của trang thiết bị (設備の保安), và quản lý ngành thi công điện (工事業の管理) là những chế độ tách biệt. Ngay cả khi xuất hiện thuật ngữ giống nhau, không nên coi là cùng một luật, mà cần hệ thống hóa bằng cách xác định ai có nghĩa vụ thực hiện điều gì thông qua chủ ngữ và mục đích.",
+  "subject": "一般用電気工作物等の保安に関する法令",
+  "chapter": "電気用品安全法と保安の制度"
+ }
+}
