@@ -35,8 +35,8 @@ class ReleaseAssetsTest {
         assertFalse(java.io.File("../data/questions.json").exists())
         assertFalse(java.io.File("../data/figures").exists())
     }
-    @Test fun allThreeTranslationsLoad132Points() {
-        for(lang in listOf("zh","vi")) {
+    @Test fun allTranslationsLoad132Points() {
+        for(lang in listOf("zh","vi","my")) {
             val json=org.json.JSONObject(context.assets.open("concepts_$lang.json").bufferedReader().use { it.readText() })
             assertEquals(lang,132,json.length())
             json.keys().forEach { id ->

@@ -207,7 +207,8 @@ class RepositoryTest {
             Importer(migrated,context.assets).run()
             assertEquals(132,migrated.dao().allConceptsZh().size)
             assertEquals(132,migrated.dao().allConceptsVi().size)
-            assertEquals(132,migrated.dao().allConceptsVi().size)  // my/ne は翻訳完了後に追加
+            assertEquals(132,migrated.dao().allConceptsVi().size)
+            assertEquals(132,migrated.dao().allConceptsMy().size)
             // The only new rows in old tables are the separate translation markers.
             migrated.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=2")
             migrated.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=3")
