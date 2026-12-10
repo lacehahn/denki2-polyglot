@@ -324,13 +324,14 @@ fun date(ms: Long) = SimpleDateFormat("MM/dd HH:mm",Locale.JAPAN).format(Date(ms
     }
 }
 
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable fun TranslationSection(m: AppModel, conceptId: String) {
-    val langs = listOf("zh" to "中文", "vi" to "Tiếng Việt", "hi" to "हिन्दी")
+    val langs = listOf("zh" to "中文", "vi" to "Tiếng Việt", "my" to "မြန်မာ", "ne" to "नेपाली")
     val available = langs.filter { m.translationOf(conceptId, it.first) != null }
     if (available.isEmpty()) return
     Column(Modifier.fillMaxWidth(),verticalArrangement=Arrangement.spacedBy(8.dp)) {
         HorizontalDivider()
-        Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+        FlowRow(horizontalArrangement=Arrangement.spacedBy(8.dp), verticalArrangement=Arrangement.spacedBy(4.dp)) {
             available.forEach { (code,label) ->
                 val isCurrent = m.lang == code
                 OutlinedButton(

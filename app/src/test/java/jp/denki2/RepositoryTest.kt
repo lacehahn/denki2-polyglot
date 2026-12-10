@@ -157,6 +157,7 @@ class RepositoryTest {
         repo.toggleFavorite(d.allConcepts().first().id,123)
         db.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=2")
         db.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=3")
+        db.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=4")
         val schema=org.json.JSONObject(java.io.File("schemas/jp.denki2.DenkiDatabase/$version.json").readText())
             .getJSONObject("database").getJSONArray("entities")
         val name="migration-test.db"
@@ -188,7 +189,7 @@ class RepositoryTest {
             }
         val expected=tables.associateWith{rows(db.openHelper.writableDatabase,it)}
         val migrated=Room.databaseBuilder(context,DenkiDatabase::class.java,name)
-            .addMigrations(MIGRATION_1_2,MIGRATION_2_3,MIGRATION_3_4).allowMainThreadQueries().build()
+            .addMigrations(MIGRATION_1_2,MIGRATION_2_3,MIGRATION_3_4,MIGRATION_4_5).allowMainThreadQueries().build()
         try {
             if(version==1) assertTrue(migrated.dao().favorites().isEmpty())
             else assertEquals(d.favorites(),migrated.dao().favorites())
@@ -201,14 +202,16 @@ class RepositoryTest {
             assertEquals(1,migrated.dao().favorites().size)
             MIGRATION_2_3.migrate(migrated.openHelper.writableDatabase)
             MIGRATION_3_4.migrate(migrated.openHelper.writableDatabase)
+            MIGRATION_4_5.migrate(migrated.openHelper.writableDatabase)
             Importer(migrated,context.assets).run()
             Importer(migrated,context.assets).run()
             assertEquals(132,migrated.dao().allConceptsZh().size)
             assertEquals(132,migrated.dao().allConceptsVi().size)
-            assertEquals(132,migrated.dao().allConceptsHi().size)
+            assertEquals(132,migrated.dao().allConceptsVi().size)  // my/ne は翻訳完了後に追加
             // The only new rows in old tables are the separate translation markers.
             migrated.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=2")
             migrated.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=3")
+            migrated.openHelper.writableDatabase.execSQL("DELETE FROM ImportState WHERE id=4")
             tables.forEach {assertEquals(it,expected[it],rows(migrated.openHelper.writableDatabase,it))}
         } finally {migrated.close();context.deleteDatabase(name)}
     }

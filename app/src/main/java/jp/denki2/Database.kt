@@ -13,8 +13,10 @@ data class Concept(@PrimaryKey val id: String, val chapterId: String, val title:
 data class ConceptZh(@PrimaryKey val conceptId: String, val titleZh: String, val bodyZh: String)
 @Entity(tableName="concept_vi")
 data class ConceptVi(@PrimaryKey val conceptId: String, val title: String, val body: String)
-@Entity(tableName="concept_hi")
-data class ConceptHi(@PrimaryKey val conceptId: String, val title: String, val body: String)
+@Entity(tableName="concept_my")
+data class ConceptMy(@PrimaryKey val conceptId: String, val title: String, val body: String)
+@Entity(tableName="concept_ne")
+data class ConceptNe(@PrimaryKey val conceptId: String, val title: String, val body: String)
 @Entity data class Exam(@PrimaryKey val id: String, val year: Int, val session: String, val variant: String?, val questionCount: Int, val durationSec: Int, val passScore: Int) {
     fun label() = "${year}年${session}${variant?.let { "・$it" } ?: ""}"
 }
@@ -54,6 +56,15 @@ val MIGRATION_3_4 = object : Migration(3, 4) {
     }
 }
 
+/** ヒンディー語を外し、ミャンマー語・ネパール語を追加する。 */
+val MIGRATION_4_5 = object : Migration(4, 5) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL("CREATE TABLE IF NOT EXISTS `concept_my` (`conceptId` TEXT NOT NULL, `title` TEXT NOT NULL, `body` TEXT NOT NULL, PRIMARY KEY(`conceptId`))")
+        db.execSQL("CREATE TABLE IF NOT EXISTS `concept_ne` (`conceptId` TEXT NOT NULL, `title` TEXT NOT NULL, `body` TEXT NOT NULL, PRIMARY KEY(`conceptId`))")
+        db.execSQL("DROP TABLE IF EXISTS `concept_hi`")
+    }
+}
+
 @Entity data class ImportState(@PrimaryKey val id: Int=1, val version: Int)
 
 @Dao interface DenkiDao {
@@ -62,9 +73,12 @@ val MIGRATION_3_4 = object : Migration(3, 4) {
     @Query("SELECT * FROM concept_zh WHERE conceptId=:id") fun conceptZh(id: String): ConceptZh?
     @Insert(onConflict=OnConflictStrategy.REPLACE) fun conceptsVi(rows: List<ConceptVi>)
     @Query("SELECT * FROM concept_vi ORDER BY conceptId") fun allConceptsVi(): List<ConceptVi>
-    @Insert(onConflict=OnConflictStrategy.REPLACE) fun conceptsHi(rows: List<ConceptHi>)
-    @Query("SELECT * FROM concept_hi ORDER BY conceptId") fun allConceptsHi(): List<ConceptHi>
+    @Insert(onConflict=OnConflictStrategy.REPLACE) fun conceptsMy(rows: List<ConceptMy>)
+    @Query("SELECT * FROM concept_my ORDER BY conceptId") fun allConceptsMy(): List<ConceptMy>
+    @Insert(onConflict=OnConflictStrategy.REPLACE) fun conceptsNe(rows: List<ConceptNe>)
+    @Query("SELECT * FROM concept_ne ORDER BY conceptId") fun allConceptsNe(): List<ConceptNe>
     @Query("SELECT * FROM ImportState WHERE id=3") fun importStateViHi(): ImportState?
+    @Query("SELECT * FROM ImportState WHERE id=4") fun importStateMyNe(): ImportState?
     @Query("SELECT * FROM favorites ORDER BY createdAt DESC, conceptId") fun favorites(): List<Favorite>
     @Insert(onConflict=OnConflictStrategy.REPLACE) fun saveFavorite(row: Favorite)
     @Query("DELETE FROM favorites WHERE conceptId=:id") fun removeFavorite(id: String)
@@ -103,5 +117,5 @@ val MIGRATION_3_4 = object : Migration(3, 4) {
     }
 }
 
-@Database(entities=[Subject::class,Chapter::class,Concept::class,Exam::class,Question::class,Choice::class,QuestionConcept::class,Attempt::class,AttemptAnswer::class,WrongAnswer::class,Source::class,ImportState::class,Favorite::class,ConceptZh::class,ConceptVi::class,ConceptHi::class],version=4,exportSchema=true)
+@Database(entities=[Subject::class,Chapter::class,Concept::class,Exam::class,Question::class,Choice::class,QuestionConcept::class,Attempt::class,AttemptAnswer::class,WrongAnswer::class,Source::class,ImportState::class,Favorite::class,ConceptZh::class,ConceptVi::class,ConceptMy::class,ConceptNe::class],version=5,exportSchema=true)
 abstract class DenkiDatabase: RoomDatabase() { abstract fun dao(): DenkiDao }

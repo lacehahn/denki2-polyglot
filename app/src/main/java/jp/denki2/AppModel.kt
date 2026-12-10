@@ -10,7 +10,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 
 class AppModel(app: Application): AndroidViewModel(app) {
-    val db=Room.databaseBuilder(app,DenkiDatabase::class.java,"denki2.db").addMigrations(MIGRATION_1_2,MIGRATION_2_3,MIGRATION_3_4).build()
+    val db=Room.databaseBuilder(app,DenkiDatabase::class.java,"denki2.db").addMigrations(MIGRATION_1_2,MIGRATION_2_3,MIGRATION_3_4,MIGRATION_4_5).build()
     private val repo=Repository(db)
     private val learningProgress=LearningProgress(app)
     var studied by mutableStateOf(learningProgress.studied)
@@ -37,7 +37,8 @@ class AppModel(app: Application): AndroidViewModel(app) {
     fun translationOf(id: String, code: String): Pair<String,String>? = when(code) {
         "zh" -> conceptsZh[id]?.let { it.titleZh to it.bodyZh }
         "vi" -> conceptsVi[id]?.let { it.title to it.body }
-        "hi" -> conceptsHi[id]?.let { it.title to it.body }
+        "my" -> conceptsMy[id]?.let { it.title to it.body }
+        "ne" -> conceptsNe[id]?.let { it.title to it.body }
         else -> null
     }
     private val lock=Mutex()
@@ -54,7 +55,8 @@ class AppModel(app: Application): AndroidViewModel(app) {
         private set
     var conceptsZh by mutableStateOf(emptyMap<String,ConceptZh>())
     var conceptsVi by mutableStateOf(emptyMap<String,ConceptVi>())
-    var conceptsHi by mutableStateOf(emptyMap<String,ConceptHi>())
+    var conceptsMy by mutableStateOf(emptyMap<String,ConceptMy>())
+    var conceptsNe by mutableStateOf(emptyMap<String,ConceptNe>())
     var concepts by mutableStateOf(emptyList<Concept>()); var exams by mutableStateOf(emptyList<Exam>())
     var questions by mutableStateOf(emptyList<Question>()); var choices by mutableStateOf(emptyList<Choice>())
     var links by mutableStateOf(emptyList<QuestionConcept>()); var sources by mutableStateOf(emptyList<Source>())
@@ -92,7 +94,8 @@ class AppModel(app: Application): AndroidViewModel(app) {
         subjects=d.allSubjects(); chapters=d.allChapters(); concepts=d.allConcepts(); exams=d.allExams()
         conceptsZh=d.allConceptsZh().associateBy { it.conceptId }
         conceptsVi=d.allConceptsVi().associateBy { it.conceptId }
-        conceptsHi=d.allConceptsHi().associateBy { it.conceptId }
+        conceptsMy=d.allConceptsMy().associateBy { it.conceptId }
+        conceptsNe=d.allConceptsNe().associateBy { it.conceptId }
         conceptNavigation=ConceptNavigation(subjects,chapters,concepts)
         questions=d.allQuestions(); choices=d.allChoices(); links=d.allLinks(); sources=d.allSources()
         refresh(); active=d.active(); loading=false

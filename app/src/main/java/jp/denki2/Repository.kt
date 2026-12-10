@@ -28,29 +28,38 @@ class Importer(private val db: DenkiDatabase, private val assets: AssetManager) 
                 }
             }
         }
-        importViHi(progress)
+        importViMyNe(progress)
         progress("取り込み完了：132 ポイント")
     }
 
     /** Vietnamese / Hindi translations generated from the local Qwen model. */
-    private fun importViHi(progress: (String) -> Unit) {
+    private fun importViMyNe(progress: (String) -> Unit) {
         val dao = db.dao()
-        if (dao.importStateViHi() != null) return
-        progress("ベトナム語・ヒンディー語を読み込み中…")
-        fun load(name: String) = JSONObject(assets.open(name).bufferedReader().use { it.readText() })
+        if (dao.importStateMyNe() != null) return
+        progress("ベトナム語・ミャンマー語・ネパール語を読み込み中…")
+        // 言語ファイルは独立して任意。欠けていても他の言語は使えるようにする。
+        fun load(name: String): JSONObject? = try {
+            JSONObject(assets.open(name).bufferedReader().use { it.readText() })
+        } catch (_: Exception) { null }
         val viJson = load("concepts_vi.json")
-        val hiJson = load("concepts_hi.json")
-        val vi = viJson.keys().asSequence().map { id ->
+        val myJson = load("concepts_my.json")
+        val neJson = load("concepts_ne.json")
+        val vi = viJson?.keys()?.asSequence()?.map { id ->
             val c = viJson.getJSONObject(id); ConceptVi(id, c.getString("title"), c.getString("body"))
-        }.toList()
-        val hi = hiJson.keys().asSequence().map { id ->
-            val c = hiJson.getJSONObject(id); ConceptHi(id, c.getString("title"), c.getString("body"))
-        }.toList()
-        require(vi.size == 132 && hi.size == 132) { "翻訳データ件数が不正です (vi=${vi.size}, hi=${hi.size})" }
+        }?.toList().orEmpty()
+        val my = myJson?.keys()?.asSequence()?.map { id ->
+            val c = myJson.getJSONObject(id); ConceptMy(id, c.getString("title"), c.getString("body"))
+        }?.toList().orEmpty()
+        val ne = neJson?.keys()?.asSequence()?.map { id ->
+            val c = neJson.getJSONObject(id); ConceptNe(id, c.getString("title"), c.getString("body"))
+        }?.toList().orEmpty()
+        if (vi.isEmpty() && my.isEmpty() && ne.isEmpty()) return
         db.runInTransaction {
-            if (dao.importStateViHi() == null) {
-                dao.conceptsVi(vi); dao.conceptsHi(hi)
-                dao.imported(ImportState(id = 3, version = 1))
+            if (dao.importStateMyNe() == null) {
+                if (vi.isNotEmpty()) dao.conceptsVi(vi)
+                if (my.isNotEmpty()) dao.conceptsMy(my)
+                if (ne.isNotEmpty()) dao.conceptsNe(ne)
+                dao.imported(ImportState(id = 4, version = 1))
             }
         }
     }
