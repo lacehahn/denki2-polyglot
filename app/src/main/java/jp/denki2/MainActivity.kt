@@ -92,7 +92,7 @@ class MainActivity: ComponentActivity() {
         } else when(m.screen) {
             "home" -> Page(padding) {
                 Text("今日の学びを、確かな力に。",fontSize=24.sp,fontWeight=FontWeight.Bold)
-                Text("132 ポイント / 自作学習図 69 枚")
+                Text("${m.concepts.size} ポイント / 自作学習図 ${m.diagrams?.paths?.size ?: 0} 枚")
                 Action("学習　科目から学ぶ") {m.openTree(false)}
                 if(m.questions.isNotEmpty()) {
                     Action("演習　ポイント別に解く") {m.openTree(true)}
@@ -225,7 +225,7 @@ class MainActivity: ComponentActivity() {
                 Text("過去問の本文・解答・画像・PDFは同梱していません。公式PDFは外部のブラウザまたはPDFビューアで開きます。アプリはPDFをダウンロード・キャッシュ・保存しません。")
                 Text("独自の学習本文は校閲待ちです。")
                 Text("知識ポイントと翻訳・学習図はオフラインで利用できます。公式PDFの閲覧には外部アプリ側で通信が必要です。")
-                Text("収録：${m.subjects.size} 科目 / ${m.chapters.size} 章 / ${m.concepts.size} ポイント / 自作学習図 69 枚")
+                Text("収録：${m.subjects.size} 科目 / ${m.chapters.size} 章 / ${m.concepts.size} ポイント / 自作学習図 ${m.diagrams?.paths?.size ?: 0} 枚")
 
             }
         }
